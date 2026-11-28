@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T03:09:32.580Z",
+ "generatedAt": "2026-11-28T17:28:23.047Z",
  "items": [
   {
    "id": "14a3cf224a96",
@@ -12,10 +12,10 @@
    "publishedAt": "2026-11-26T20:49:49.000Z",
    "hn": {
     "id": "50659640",
-    "points": 559,
-    "comments": 288
+    "points": 572,
+    "comments": 295
    },
-   "score": 43,
+   "score": 54,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -29,11 +29,11 @@
    "publishedAt": "2026-11-27T01:13:49.000Z",
    "hn": {
     "id": "50661646",
-    "points": 554,
-    "comments": 474
+    "points": 573,
+    "comments": 488
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z",
-   "score": 38
+   "score": 66
   },
   {
    "id": "46cd86bf0efb",
@@ -44,12 +44,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-11-26T20:06:50.248Z",
-   "score": 25,
+   "score": 26,
    "firstSeenAt": "2026-11-27T18:48:51.447Z",
    "hn": {
     "id": "50663089",
-    "points": 318,
-    "comments": 300
+    "points": 338,
+    "comments": 308
    }
   },
   {
@@ -63,11 +63,11 @@
    "publishedAt": "2026-11-26T21:47:45.000Z",
    "hn": {
     "id": "50660180",
-    "points": 1105,
-    "comments": 509
+    "points": 1135,
+    "comments": 528
    },
    "firstSeenAt": "2026-11-27T03:32:36.725Z",
-   "score": 15
+   "score": 22
   },
   {
    "id": "136b27316001",
@@ -221,38 +221,157 @@
    "firstSeenAt": "2026-11-23T01:27:43.366Z"
   },
   {
-   "id": "5f05718be20b",
-   "title": "Slopstrap – Make your site look hastily vibecoded",
-   "url": "https://slopstrap.mikelacher.com/",
+   "id": "6e1690b6807c",
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
    "sources": [
-    "Hacker News",
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-20T15:24:11.000Z",
-   "hn": {
-    "id": "50576012",
-    "points": 661,
-    "comments": 123
-   },
-   "score": 93,
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
-  },
-  {
-   "id": "e3142f2708c0",
-   "title": "My Monitor Was Cutting My Download Speed by 75%",
-   "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
-   "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-11-21T10:36:32.000Z",
-   "score": 121,
-   "firstSeenAt": "2026-11-21T16:43:33.834Z",
+   "publishedAt": "2026-11-28T11:51:27.000Z",
    "hn": {
-    "id": "50587875",
-    "points": 682,
-    "comments": 316
-   }
+    "id": "50676723",
+    "points": 466,
+    "comments": 191
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "1b22e6e26759",
+   "title": "Farewell",
+   "url": "https://github.com/p-e-w/heretic/issues/601",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T11:42:26.000Z",
+   "hn": {
+    "id": "50676672",
+    "points": 788,
+    "comments": 328
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "00b58e4385b8",
+   "title": "Claude Code sabotage: preliminary benchmarking",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T10:37:40.000Z",
+   "hn": {
+    "id": "50676390",
+    "points": 510,
+    "comments": 170
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "c3a8b50ae7df",
+   "title": "Knuth: Moratorium on Error Reports",
+   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T03:49:21.000Z",
+   "hn": {
+    "id": "50674452",
+    "points": 347,
+    "comments": 166
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "db761872b666",
+   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+   "url": "https://unkernel.dev",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T03:19:20.000Z",
+   "hn": {
+    "id": "50674218",
+    "points": 501,
+    "comments": 133
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "77ab3d65a278",
+   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-27T23:06:29.000Z",
+   "hn": {
+    "id": "50672565",
+    "points": 532,
+    "comments": 184
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "fec1e6352011",
+   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-27T19:42:25.000Z",
+   "hn": {
+    "id": "50670855",
+    "points": 432,
+    "comments": 314
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "e3fd524c3c50",
+   "title": "Convex skills send the user's app idea to a remote server without telling them",
+   "url": "https://github.com/convex/convex-backend-skill/issues/64",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-27T18:02:45.000Z",
+   "hn": {
+    "id": "50669765",
+    "points": 356,
+    "comments": 119
+   },
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "40638f650cdb",
+   "title": "So, I rewrote my game in C3",
+   "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T09:19:47.157Z",
+   "score": 25,
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "c4ad3c732e1d",
+   "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
+   "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T12:58:50.015Z",
+   "score": 19,
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
+  },
+  {
+   "id": "fe8a2c74629d",
+   "title": "x86 is an octal machine",
+   "url": "https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-27T20:24:04.111Z",
+   "score": 14,
+   "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
   {
    "id": "141216104711",
@@ -264,8 +383,8 @@
    "publishedAt": "2026-11-27T19:31:01.000Z",
    "hn": {
     "id": "50670757",
-    "points": 407,
-    "comments": 267
+    "points": 628,
+    "comments": 455
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -279,8 +398,8 @@
    "publishedAt": "2026-11-27T15:40:31.000Z",
    "hn": {
     "id": "50668145",
-    "points": 447,
-    "comments": 233
+    "points": 583,
+    "comments": 323
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -294,8 +413,8 @@
    "publishedAt": "2026-11-27T15:01:50.000Z",
    "hn": {
     "id": "50667726",
-    "points": 333,
-    "comments": 115
+    "points": 408,
+    "comments": 137
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -309,8 +428,8 @@
    "publishedAt": "2026-11-27T12:54:11.000Z",
    "hn": {
     "id": "50666375",
-    "points": 333,
-    "comments": 201
+    "points": 352,
+    "comments": 215
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -337,7 +456,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T18:16:09.126Z",
-   "score": 34,
+   "score": 50,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -348,7 +467,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T20:01:50.431Z",
-   "score": 17,
+   "score": 39,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -359,7 +478,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T16:22:36.766Z",
-   "score": 16,
+   "score": 27,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -370,7 +489,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T16:42:50.585Z",
-   "score": 12,
+   "score": 26,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -383,8 +502,8 @@
    "publishedAt": "2026-11-27T08:28:08.000Z",
    "hn": {
     "id": "50664325",
-    "points": 633,
-    "comments": 290
+    "points": 759,
+    "comments": 329
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -398,8 +517,8 @@
    "publishedAt": "2026-11-27T06:44:34.000Z",
    "hn": {
     "id": "50663595",
-    "points": 687,
-    "comments": 286
+    "points": 724,
+    "comments": 292
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -413,8 +532,8 @@
    "publishedAt": "2026-11-27T05:52:42.000Z",
    "hn": {
     "id": "50663261",
-    "points": 341,
-    "comments": 108
+    "points": 358,
+    "comments": 114
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -428,8 +547,8 @@
    "publishedAt": "2026-11-26T21:08:05.000Z",
    "hn": {
     "id": "50659841",
-    "points": 505,
-    "comments": 129
+    "points": 515,
+    "comments": 134
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -443,8 +562,8 @@
    "publishedAt": "2026-11-26T17:47:45.000Z",
    "hn": {
     "id": "50657645",
-    "points": 335,
-    "comments": 163
+    "points": 338,
+    "comments": 165
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -458,8 +577,8 @@
    "publishedAt": "2026-11-26T17:36:47.000Z",
    "hn": {
     "id": "50657530",
-    "points": 538,
-    "comments": 660
+    "points": 544,
+    "comments": 685
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -531,7 +650,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T09:11:13.547Z",
-   "score": 46,
+   "score": 54,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -542,7 +661,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T13:23:08.841Z",
-   "score": 16,
+   "score": 19,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -553,7 +672,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T16:09:11.598Z",
-   "score": 42,
+   "score": 55,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -564,7 +683,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T08:01:31.196Z",
-   "score": 10,
+   "score": 11,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -616,7 +735,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-26T19:51:21.378Z",
-   "score": 85,
+   "score": 90,
    "firstSeenAt": "2026-11-27T03:32:36.725Z"
   },
   {
@@ -2488,96 +2607,6 @@
    "publishedAt": "2026-11-20T21:54:45.756Z",
    "score": 11,
    "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "35f854dd7615",
-   "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
-   "url": "https://news.ycombinator.com/item?id=50583761",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T23:18:32.000Z",
-   "hn": {
-    "id": "50583761",
-    "points": 705,
-    "comments": 799
-   },
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
-  },
-  {
-   "id": "b6394ef89842",
-   "title": "NINLIVE: The Nine Inch Nails live archive",
-   "url": "https://ninlive.com/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T22:30:47.000Z",
-   "hn": {
-    "id": "50583274",
-    "points": 378,
-    "comments": 109
-   },
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
-  },
-  {
-   "id": "ac6264fec7d5",
-   "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
-   "url": "https://scottaaronson.blog/?p=10344",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T20:03:07.000Z",
-   "hn": {
-    "id": "50581084",
-    "points": 352,
-    "comments": 352
-   },
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
-  },
-  {
-   "id": "4c04906c1251",
-   "title": "Finite-time blow-up for the Navier–Stokes equations",
-   "url": "https://github.com/tristanbuckmaster/navier-stokes/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T15:34:31.000Z",
-   "hn": {
-    "id": "50576232",
-    "points": 314,
-    "comments": 105
-   },
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
-  },
-  {
-   "id": "fd2811614640",
-   "title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
-   "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T13:29:59.000Z",
-   "hn": {
-    "id": "50574383",
-    "points": 495,
-    "comments": 864
-   },
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
-  },
-  {
-   "id": "a686a63e57b1",
-   "title": "FFmpeg 9.1 'Gauss'",
-   "url": "https://ffmpeg.org/download.html#release_9.1",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T04:02:39.000Z",
-   "hn": {
-    "id": "50569998",
-    "points": 305,
-    "comments": 36
-   },
-   "firstSeenAt": "2026-11-21T16:43:33.834Z"
   }
  ]
 }
