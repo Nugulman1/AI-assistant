@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-11-28T17:28:23.047Z",
+ "generatedAt": "2026-11-29T01:55:08.800Z",
  "items": [
+  {
+   "id": "51e0eb9f7901",
+   "title": "Moratorium",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T03:49:21.000Z",
+   "hn": {
+    "id": "50674452",
+    "points": 560,
+    "comments": 373
+   },
+   "score": 29,
+   "firstSeenAt": "2026-11-29T01:55:08.800Z"
+  },
   {
    "id": "14a3cf224a96",
    "title": "Company Culture = Slack Emoji ÷ √Headcount",
@@ -33,7 +50,7 @@
     "comments": 488
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z",
-   "score": 66
+   "score": 74
   },
   {
    "id": "46cd86bf0efb",
@@ -48,8 +65,8 @@
    "firstSeenAt": "2026-11-27T18:48:51.447Z",
    "hn": {
     "id": "50663089",
-    "points": 338,
-    "comments": 308
+    "points": 340,
+    "comments": 317
    }
   },
   {
@@ -221,6 +238,53 @@
    "firstSeenAt": "2026-11-23T01:27:43.366Z"
   },
   {
+   "id": "f222dfc6f0d8",
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T15:55:54.000Z",
+   "hn": {
+    "id": "50678901",
+    "points": 643,
+    "comments": 258
+   },
+   "firstSeenAt": "2026-11-29T01:55:08.800Z"
+  },
+  {
+   "id": "2734db335d86",
+   "title": "Atari Homebrew Awards Cancelled",
+   "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T15:50:53.770Z",
+   "score": 40,
+   "firstSeenAt": "2026-11-29T01:55:08.800Z"
+  },
+  {
+   "id": "8ee6fa50f0e4",
+   "title": "Optimistic Update vs. Immediate Intent",
+   "url": "https://romshark.github.io/ux-immediate-intent/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T14:14:55.705Z",
+   "score": 18,
+   "firstSeenAt": "2026-11-29T01:55:08.800Z"
+  },
+  {
+   "id": "71c7aad5f1d4",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "sources": [
+    "Simon Willison"
+   ],
+   "publishedAt": "2026-11-28T17:45:40.000Z",
+   "firstSeenAt": "2026-11-29T01:55:08.800Z"
+  },
+  {
    "id": "6e1690b6807c",
    "title": "Audible removes download option for purchased audiobooks",
    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
@@ -230,8 +294,8 @@
    "publishedAt": "2026-11-28T11:51:27.000Z",
    "hn": {
     "id": "50676723",
-    "points": 466,
-    "comments": 191
+    "points": 1099,
+    "comments": 430
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -245,8 +309,8 @@
    "publishedAt": "2026-11-28T11:42:26.000Z",
    "hn": {
     "id": "50676672",
-    "points": 788,
-    "comments": 328
+    "points": 1025,
+    "comments": 411
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -260,8 +324,8 @@
    "publishedAt": "2026-11-28T10:37:40.000Z",
    "hn": {
     "id": "50676390",
-    "points": 510,
-    "comments": 170
+    "points": 917,
+    "comments": 353
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -290,8 +354,8 @@
    "publishedAt": "2026-11-28T03:19:20.000Z",
    "hn": {
     "id": "50674218",
-    "points": 501,
-    "comments": 133
+    "points": 578,
+    "comments": 156
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -305,8 +369,8 @@
    "publishedAt": "2026-11-27T23:06:29.000Z",
    "hn": {
     "id": "50672565",
-    "points": 532,
-    "comments": 184
+    "points": 599,
+    "comments": 206
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -320,8 +384,8 @@
    "publishedAt": "2026-11-27T19:42:25.000Z",
    "hn": {
     "id": "50670855",
-    "points": 432,
-    "comments": 314
+    "points": 451,
+    "comments": 346
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -335,8 +399,8 @@
    "publishedAt": "2026-11-27T18:02:45.000Z",
    "hn": {
     "id": "50669765",
-    "points": 356,
-    "comments": 119
+    "points": 372,
+    "comments": 124
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -348,7 +412,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T09:19:47.157Z",
-   "score": 25,
+   "score": 33,
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
   {
@@ -359,7 +423,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T12:58:50.015Z",
-   "score": 19,
+   "score": 39,
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
   {
@@ -383,8 +447,8 @@
    "publishedAt": "2026-11-27T19:31:01.000Z",
    "hn": {
     "id": "50670757",
-    "points": 628,
-    "comments": 455
+    "points": 663,
+    "comments": 492
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -398,8 +462,8 @@
    "publishedAt": "2026-11-27T15:40:31.000Z",
    "hn": {
     "id": "50668145",
-    "points": 583,
-    "comments": 323
+    "points": 609,
+    "comments": 358
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -413,8 +477,8 @@
    "publishedAt": "2026-11-27T15:01:50.000Z",
    "hn": {
     "id": "50667726",
-    "points": 408,
-    "comments": 137
+    "points": 419,
+    "comments": 145
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -428,8 +492,8 @@
    "publishedAt": "2026-11-27T12:54:11.000Z",
    "hn": {
     "id": "50666375",
-    "points": 352,
-    "comments": 215
+    "points": 359,
+    "comments": 216
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -456,7 +520,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T18:16:09.126Z",
-   "score": 50,
+   "score": 57,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -467,7 +531,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T20:01:50.431Z",
-   "score": 39,
+   "score": 49,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -478,7 +542,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T16:22:36.766Z",
-   "score": 27,
+   "score": 29,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -489,7 +553,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T16:42:50.585Z",
-   "score": 26,
+   "score": 29,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -502,8 +566,8 @@
    "publishedAt": "2026-11-27T08:28:08.000Z",
    "hn": {
     "id": "50664325",
-    "points": 759,
-    "comments": 329
+    "points": 789,
+    "comments": 336
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -517,8 +581,8 @@
    "publishedAt": "2026-11-27T06:44:34.000Z",
    "hn": {
     "id": "50663595",
-    "points": 724,
-    "comments": 292
+    "points": 731,
+    "comments": 294
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -532,8 +596,8 @@
    "publishedAt": "2026-11-27T05:52:42.000Z",
    "hn": {
     "id": "50663261",
-    "points": 358,
-    "comments": 114
+    "points": 362,
+    "comments": 115
    },
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
@@ -650,7 +714,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T09:11:13.547Z",
-   "score": 54,
+   "score": 55,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -661,7 +725,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T13:23:08.841Z",
-   "score": 19,
+   "score": 20,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -672,7 +736,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T16:09:11.598Z",
-   "score": 55,
+   "score": 62,
    "firstSeenAt": "2026-11-27T18:48:51.447Z"
   },
   {
@@ -2466,147 +2530,6 @@
    "publishedAt": "2026-11-21T11:41:23.942Z",
    "score": 12,
    "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "c6e0f6fe1d32",
-   "title": "Inkling-2-Mini in 5.4 GB Memory",
-   "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-21T18:02:19.000Z",
-   "hn": {
-    "id": "50591853",
-    "points": 582,
-    "comments": 137
-   },
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "18d9f9bc59b3",
-   "title": "Lean verification of the Riemann Hypothesis",
-   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-21T14:36:45.000Z",
-   "hn": {
-    "id": "50589618",
-    "points": 1211,
-    "comments": 1016
-   },
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "07a481fe6b0c",
-   "title": "Detonating a pile of lead azide",
-   "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-21T13:23:14.000Z",
-   "hn": {
-    "id": "50588982",
-    "points": 697,
-    "comments": 425
-   },
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "6784575ef645",
-   "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-   "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T21:03:12.000Z",
-   "hn": {
-    "id": "50582069",
-    "points": 1234,
-    "comments": 267
-   },
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "c72cb9838d98",
-   "title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
-   "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T20:22:41.000Z",
-   "hn": {
-    "id": "50581438",
-    "points": 305,
-    "comments": 169
-   },
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "094ab3edbbe8",
-   "title": "TODOs JJ Style",
-   "url": "https://bwc9876.dev/blog/jj_todo/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T15:17:18.956Z",
-   "score": 65,
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "6cbedf0ee0fa",
-   "title": "C++26 is done (again)! — Trip report: November 2026 ISO C++ standards meeting (Búzios, Brazil)",
-   "url": "https://herbsutter.com/2026/11/21/c26-is-done-again-trip-report-november-2026-iso-c-standards-meeting-buzios-brazil/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T13:57:53.737Z",
-   "score": 20,
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "739c2afbe047",
-   "title": "How I Got Postgres into a Single Binary",
-   "url": "https://progrium.xyz/articles/2026/single-binary-postgres",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T19:32:22.642Z",
-   "score": 26,
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "0f1e45d3179e",
-   "title": "Probabilistic data structures in Go, part 2",
-   "url": "https://antonz.org/probabilistic-data-structures-2/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T13:18:02.362Z",
-   "score": 31,
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "0861843e14b2",
-   "title": "Microsoft 365 Outage - Post Incident Report",
-   "url": "https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T12:22:47.193Z",
-   "score": 23,
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
-  },
-  {
-   "id": "3efb53094bce",
-   "title": "Verifying formal models of Raft implementations",
-   "url": "https://antithesis.com/blog/2026/verifying-formal-models/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-20T21:54:45.756Z",
-   "score": 11,
-   "firstSeenAt": "2026-11-22T01:02:03.593Z"
   }
  ]
 }
