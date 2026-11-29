@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:55:08.800Z",
+ "generatedAt": "2026-11-29T17:38:19.176Z",
  "items": [
   {
    "id": "51e0eb9f7901",
@@ -12,10 +12,10 @@
    "publishedAt": "2026-11-28T03:49:21.000Z",
    "hn": {
     "id": "50674452",
-    "points": 560,
-    "comments": 373
+    "points": 600,
+    "comments": 401
    },
-   "score": 29,
+   "score": 76,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
@@ -238,6 +238,251 @@
    "firstSeenAt": "2026-11-23T01:27:43.366Z"
   },
   {
+   "id": "df7354f9899b",
+   "title": "Google account banned due to Gemini usage",
+   "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-29T14:01:07.000Z",
+   "hn": {
+    "id": "50687973",
+    "points": 486,
+    "comments": 286
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "319c1a171324",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-29T10:46:31.000Z",
+   "hn": {
+    "id": "50686688",
+    "points": 457,
+    "comments": 222
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "a6311577f72a",
+   "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+   "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-29T08:41:43.000Z",
+   "hn": {
+    "id": "50686093",
+    "points": 404,
+    "comments": 361
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "f6fa9fe3825f",
+   "title": "Attention Kmart shoppers – music played over the store PA",
+   "url": "https://www.attentionshoppers.net/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-29T02:24:23.000Z",
+   "hn": {
+    "id": "50684400",
+    "points": 433,
+    "comments": 127
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "7e44fa4e8d4d",
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T22:12:15.000Z",
+   "hn": {
+    "id": "50682659",
+    "points": 382,
+    "comments": 204
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "29eecc57a238",
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T21:41:36.000Z",
+   "hn": {
+    "id": "50682381",
+    "points": 511,
+    "comments": 379
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "20aa1df59eca",
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T20:19:37.000Z",
+   "hn": {
+    "id": "50681616",
+    "points": 538,
+    "comments": 161
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "a13d283d3b40",
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T20:07:37.000Z",
+   "hn": {
+    "id": "50681509",
+    "points": 545,
+    "comments": 292
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "a47ff2eccf68",
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T11:57:04.000Z",
+   "hn": {
+    "id": "50676752",
+    "points": 315,
+    "comments": 97
+   },
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "03dca8f24915",
+   "title": "Go proposal tracker",
+   "url": "https://antonz.org/go-proposals/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T13:12:06.257Z",
+   "score": 16,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "0d770dfbc6b9",
+   "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+   "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T13:00:30.920Z",
+   "score": 10,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "b2debfbad973",
+   "title": "BugStage - Git web server and discussions board for single-maintainers",
+   "url": "https://bugstage.dev",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T03:00:00.020Z",
+   "score": 37,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "f35d4ab56589",
+   "title": "How I came to write THAT paper with Leslie Lamport",
+   "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T04:29:21.685Z",
+   "score": 19,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "73cc70ac240d",
+   "title": "Verified Garbage: An experimental formally verified cryptography library",
+   "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T00:41:34.752Z",
+   "score": 16,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "74b4c971af14",
+   "title": "Everyone Here Is a Person",
+   "url": "https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T15:22:30.019Z",
+   "score": 11,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "11c4eecfe341",
+   "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+   "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T20:50:35.186Z",
+   "score": 12,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "00064328ffb5",
+   "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+   "url": "https://yawn.net/blog/mte-for-mastodon/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T19:57:07.029Z",
+   "score": 19,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "75e6a7cc07a0",
+   "title": "Rotating bios in Matrix",
+   "url": "https://nexy.blog/2026/11/13/which-bio/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T18:53:02.192Z",
+   "score": 13,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
+   "id": "bb478ac7b0f8",
+   "title": "Spotify September Outage: What we learnt",
+   "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-28T16:00:29.415Z",
+   "score": 11,
+   "firstSeenAt": "2026-11-29T17:38:19.176Z"
+  },
+  {
    "id": "f222dfc6f0d8",
    "title": "Silently degrading the model's capabilities is sabotage",
    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
@@ -247,8 +492,8 @@
    "publishedAt": "2026-11-28T15:55:54.000Z",
    "hn": {
     "id": "50678901",
-    "points": 643,
-    "comments": 258
+    "points": 981,
+    "comments": 381
    },
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
@@ -260,7 +505,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T15:50:53.770Z",
-   "score": 40,
+   "score": 67,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
@@ -271,7 +516,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T14:14:55.705Z",
-   "score": 18,
+   "score": 26,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
@@ -294,8 +539,8 @@
    "publishedAt": "2026-11-28T11:51:27.000Z",
    "hn": {
     "id": "50676723",
-    "points": 1099,
-    "comments": 430
+    "points": 1445,
+    "comments": 545
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -309,8 +554,8 @@
    "publishedAt": "2026-11-28T11:42:26.000Z",
    "hn": {
     "id": "50676672",
-    "points": 1025,
-    "comments": 411
+    "points": 1128,
+    "comments": 444
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -324,8 +569,8 @@
    "publishedAt": "2026-11-28T10:37:40.000Z",
    "hn": {
     "id": "50676390",
-    "points": 917,
-    "comments": 353
+    "points": 975,
+    "comments": 390
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -354,8 +599,8 @@
    "publishedAt": "2026-11-28T03:19:20.000Z",
    "hn": {
     "id": "50674218",
-    "points": 578,
-    "comments": 156
+    "points": 605,
+    "comments": 167
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -369,8 +614,8 @@
    "publishedAt": "2026-11-27T23:06:29.000Z",
    "hn": {
     "id": "50672565",
-    "points": 599,
-    "comments": 206
+    "points": 617,
+    "comments": 217
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -384,8 +629,8 @@
    "publishedAt": "2026-11-27T19:42:25.000Z",
    "hn": {
     "id": "50670855",
-    "points": 451,
-    "comments": 346
+    "points": 460,
+    "comments": 360
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -399,8 +644,8 @@
    "publishedAt": "2026-11-27T18:02:45.000Z",
    "hn": {
     "id": "50669765",
-    "points": 372,
-    "comments": 124
+    "points": 375,
+    "comments": 125
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -412,7 +657,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T09:19:47.157Z",
-   "score": 33,
+   "score": 42,
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
   {
@@ -423,7 +668,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T12:58:50.015Z",
-   "score": 39,
+   "score": 47,
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
   {
@@ -447,8 +692,8 @@
    "publishedAt": "2026-11-27T19:31:01.000Z",
    "hn": {
     "id": "50670757",
-    "points": 663,
-    "comments": 492
+    "points": 677,
+    "comments": 514
    },
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
@@ -520,7 +765,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T18:16:09.126Z",
-   "score": 57,
+   "score": 64,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -531,7 +776,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-27T20:01:50.431Z",
-   "score": 49,
+   "score": 56,
    "firstSeenAt": "2026-11-28T03:09:32.580Z"
   },
   {
@@ -2415,121 +2660,6 @@
    "publishedAt": "2026-11-21T16:57:15.685Z",
    "score": 12,
    "firstSeenAt": "2026-11-23T01:27:43.366Z"
-  },
-  {
-   "id": "38c61351fe0d",
-   "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-22T08:57:34.000Z",
-   "hn": {
-    "id": "50597612",
-    "points": 1029,
-    "comments": 1007
-   },
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "f0cbfd679464",
-   "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
-   "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-22T04:04:56.000Z",
-   "hn": {
-    "id": "50596133",
-    "points": 1371,
-    "comments": 727
-   },
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "f759d984a78b",
-   "title": "Sandwich Simulator",
-   "url": "https://stulle.app/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-22T00:07:59.000Z",
-   "hn": {
-    "id": "50594911",
-    "points": 607,
-    "comments": 205
-   },
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "0165c931824a",
-   "title": "Getting the mind to steer the body to steer you",
-   "url": "https://notnottalmud.substack.com/p/getting-the-mind-to-steer-the-body",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-20T22:11:05.000Z",
-   "hn": {
-    "id": "50583028",
-    "points": 362,
-    "comments": 132
-   },
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "6e086317ffb3",
-   "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced",
-   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-22T02:03:46.531Z",
-   "score": 142,
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "c98f7cdb49db",
-   "title": "NixOS bring-up on an Alibaba RISC-V board",
-   "url": "https://feyor.sh/blog/nixos-bringup-on-an-alibaba-riscv-board/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-22T00:30:07.226Z",
-   "score": 31,
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "a34f45a76f7c",
-   "title": "Advice for the next 100 Rust GUIs",
-   "url": "https://linebender.org/blog/next-100-guis/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T23:10:07.020Z",
-   "score": 35,
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "d8143851654f",
-   "title": "port scanning for mojang",
-   "url": "https://sipacid.com/blog/port-scanning-for-mojang/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T23:40:51.912Z",
-   "score": 58,
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
-  },
-  {
-   "id": "5f1fa7bf1e46",
-   "title": "Changes on freedesktop.org",
-   "url": "https://blog.tenstral.net/2026/11/new-fdo-website.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T11:41:23.942Z",
-   "score": 12,
-   "firstSeenAt": "2026-11-22T17:02:01.373Z"
   }
  ]
 }
