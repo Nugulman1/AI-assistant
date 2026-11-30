@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-11-29T17:38:19.176Z",
+ "generatedAt": "2026-11-30T02:31:45.227Z",
  "items": [
+  {
+   "id": "d588bc5d93c0",
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T18:35:02.000Z",
+   "hn": {
+    "id": "50690685",
+    "points": 685,
+    "comments": 324
+   },
+   "score": 43,
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
   {
    "id": "51e0eb9f7901",
    "title": "Moratorium",
@@ -12,10 +29,10 @@
    "publishedAt": "2026-11-28T03:49:21.000Z",
    "hn": {
     "id": "50674452",
-    "points": 600,
-    "comments": 401
+    "points": 611,
+    "comments": 407
    },
-   "score": 76,
+   "score": 93,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
@@ -222,20 +239,108 @@
    "firstSeenAt": "2026-11-23T21:09:36.443Z"
   },
   {
-   "id": "de5cd1a6d51d",
-   "title": "Perplexity and Intelligence",
-   "url": "https://openai.com/index/perplexity-and-intelligence/",
+   "id": "9305a99875ae",
+   "title": "If you want failover to work well, use it often",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
    "sources": [
-    "Hacker News",
-    "OpenAI"
+    "Hacker News"
    ],
-   "publishedAt": "2026-11-22T00:00:00.000Z",
+   "publishedAt": "2026-11-29T17:02:54.000Z",
    "hn": {
-    "id": "50601525",
-    "points": 699,
-    "comments": 443
+    "id": "50689816",
+    "points": 305,
+    "comments": 80
    },
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "2fa5b8ed1ab2",
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-29T16:24:27.000Z",
+   "hn": {
+    "id": "50689389",
+    "points": 314,
+    "comments": 85
+   },
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "4e779ae5351c",
+   "title": "Your family should have a shared two-factor authentication code",
+   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-29T13:02:00.000Z",
+   "hn": {
+    "id": "50687538",
+    "points": 354,
+    "comments": 123
+   },
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "5b21e5a6db95",
+   "title": "Diablo II",
+   "url": "https://www.filfre.net/2026/11/diablo-ii/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T09:54:19.000Z",
+   "hn": {
+    "id": "50676199",
+    "points": 304,
+    "comments": 112
+   },
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "020c3343da24",
+   "title": "Post-quantum cryptography is breaking government censors",
+   "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T17:12:33.642Z",
+   "score": 69,
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "6ac8ea9f7057",
+   "title": "Would you reconsider your Tufte CSS sidenotes?",
+   "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T16:39:03.225Z",
+   "score": 31,
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "36c7e85b202a",
+   "title": "A decades-old bug in Knuth's long division",
+   "url": "https://kolja.rs/algorithm-d/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T18:48:55.159Z",
+   "score": 17,
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
+  },
+  {
+   "id": "5c1691e6efa8",
+   "title": "An exhaustive review of design tool hover areas",
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-29T16:16:40.315Z",
+   "score": 15,
+   "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
   {
    "id": "df7354f9899b",
@@ -247,8 +352,8 @@
    "publishedAt": "2026-11-29T14:01:07.000Z",
    "hn": {
     "id": "50687973",
-    "points": 486,
-    "comments": 286
+    "points": 558,
+    "comments": 364
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -262,8 +367,8 @@
    "publishedAt": "2026-11-29T10:46:31.000Z",
    "hn": {
     "id": "50686688",
-    "points": 457,
-    "comments": 222
+    "points": 608,
+    "comments": 297
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -277,8 +382,8 @@
    "publishedAt": "2026-11-29T08:41:43.000Z",
    "hn": {
     "id": "50686093",
-    "points": 404,
-    "comments": 361
+    "points": 438,
+    "comments": 421
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -292,8 +397,8 @@
    "publishedAt": "2026-11-29T02:24:23.000Z",
    "hn": {
     "id": "50684400",
-    "points": 433,
-    "comments": 127
+    "points": 503,
+    "comments": 153
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -307,8 +412,8 @@
    "publishedAt": "2026-11-28T22:12:15.000Z",
    "hn": {
     "id": "50682659",
-    "points": 382,
-    "comments": 204
+    "points": 389,
+    "comments": 229
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -322,8 +427,8 @@
    "publishedAt": "2026-11-28T21:41:36.000Z",
    "hn": {
     "id": "50682381",
-    "points": 511,
-    "comments": 379
+    "points": 533,
+    "comments": 403
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -337,8 +442,8 @@
    "publishedAt": "2026-11-28T20:19:37.000Z",
    "hn": {
     "id": "50681616",
-    "points": 538,
-    "comments": 161
+    "points": 589,
+    "comments": 177
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -352,8 +457,8 @@
    "publishedAt": "2026-11-28T20:07:37.000Z",
    "hn": {
     "id": "50681509",
-    "points": 545,
-    "comments": 292
+    "points": 568,
+    "comments": 307
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -367,8 +472,8 @@
    "publishedAt": "2026-11-28T11:57:04.000Z",
    "hn": {
     "id": "50676752",
-    "points": 315,
-    "comments": 97
+    "points": 318,
+    "comments": 98
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -380,7 +485,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T13:12:06.257Z",
-   "score": 16,
+   "score": 26,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -391,7 +496,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T13:00:30.920Z",
-   "score": 10,
+   "score": 21,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -402,7 +507,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T03:00:00.020Z",
-   "score": 37,
+   "score": 49,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -413,7 +518,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T04:29:21.685Z",
-   "score": 19,
+   "score": 24,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -424,7 +529,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T00:41:34.752Z",
-   "score": 16,
+   "score": 27,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -435,7 +540,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T15:22:30.019Z",
-   "score": 11,
+   "score": 18,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -446,7 +551,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T20:50:35.186Z",
-   "score": 12,
+   "score": 13,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
   {
@@ -492,8 +597,8 @@
    "publishedAt": "2026-11-28T15:55:54.000Z",
    "hn": {
     "id": "50678901",
-    "points": 981,
-    "comments": 381
+    "points": 1020,
+    "comments": 400
    },
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
@@ -505,7 +610,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T15:50:53.770Z",
-   "score": 67,
+   "score": 72,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
@@ -516,7 +621,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T14:14:55.705Z",
-   "score": 26,
+   "score": 29,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
@@ -539,8 +644,8 @@
    "publishedAt": "2026-11-28T11:51:27.000Z",
    "hn": {
     "id": "50676723",
-    "points": 1445,
-    "comments": 545
+    "points": 1469,
+    "comments": 554
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -554,8 +659,8 @@
    "publishedAt": "2026-11-28T11:42:26.000Z",
    "hn": {
     "id": "50676672",
-    "points": 1128,
-    "comments": 444
+    "points": 1138,
+    "comments": 446
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -569,8 +674,8 @@
    "publishedAt": "2026-11-28T10:37:40.000Z",
    "hn": {
     "id": "50676390",
-    "points": 975,
-    "comments": 390
+    "points": 984,
+    "comments": 391
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
@@ -599,7 +704,7 @@
    "publishedAt": "2026-11-28T03:19:20.000Z",
    "hn": {
     "id": "50674218",
-    "points": 605,
+    "points": 608,
     "comments": 167
    },
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
@@ -657,7 +762,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-28T09:19:47.157Z",
-   "score": 42,
+   "score": 44,
    "firstSeenAt": "2026-11-28T17:28:23.047Z"
   },
   {
@@ -2586,80 +2691,6 @@
    ],
    "publishedAt": "2026-11-23T14:00:00.000Z",
    "firstSeenAt": "2026-11-23T21:09:36.443Z"
-  },
-  {
-   "id": "75061ecab9ff",
-   "title": "What Happened to Silicon Valley?",
-   "url": "https://www.oreilly.com/radar/what-happened-to-silicon-valley/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-22T19:20:15.000Z",
-   "hn": {
-    "id": "50602947",
-    "points": 804,
-    "comments": 449
-   },
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
-  },
-  {
-   "id": "e02a3f3a918f",
-   "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-   "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-22T19:10:34.000Z",
-   "hn": {
-    "id": "50602843",
-    "points": 630,
-    "comments": 366
-   },
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
-  },
-  {
-   "id": "8fd43c005d1a",
-   "title": "GitHub Actions accepts invalid YAML",
-   "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-22T21:49:18.929Z",
-   "score": 82,
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
-  },
-  {
-   "id": "c34e624f8b26",
-   "title": "Gliver completes the Guix desktop",
-   "url": "https://dustycloud.org/blog/gliver-completes-the-guix-desktop/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-22T20:10:15.360Z",
-   "score": 62,
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
-  },
-  {
-   "id": "b08ef931ada6",
-   "title": "Falsehoods Programmers Believe About ATProto",
-   "url": "https://reiver.link/atproto/falsehoods-programmers-believe/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-22T16:37:12.288Z",
-   "score": 47,
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
-  },
-  {
-   "id": "62efc99a7c8d",
-   "title": "How 2 Security Research (MLG)",
-   "url": "https://www.youtube.com/watch?v=dXQ_9WN6KLQ",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-21T16:57:15.685Z",
-   "score": 12,
-   "firstSeenAt": "2026-11-23T01:27:43.366Z"
   }
  ]
 }
