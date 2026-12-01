@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-11-30T22:19:20.187Z",
+ "generatedAt": "2026-12-01T09:46:17.222Z",
  "items": [
+  {
+   "id": "0e3bf56e0ae9",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "url": "https://cirg.org/statements/1/",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-11-30T22:55:32.000Z",
+   "hn": {
+    "id": "50707834",
+    "points": 628,
+    "comments": 320
+   },
+   "score": 12,
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
   {
    "id": "eba37f589efb",
    "title": "Roc version 0.1.0, eight years in the making",
@@ -12,11 +29,28 @@
    "publishedAt": "2026-11-30T12:15:41.000Z",
    "hn": {
     "id": "50698834",
-    "points": 411,
-    "comments": 104
+    "points": 468,
+    "comments": 129
    },
-   "score": 104,
+   "score": 154,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
+  },
+  {
+   "id": "dbcf1a1dfa6b",
+   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+   "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T13:15:32.000Z",
+   "score": 29,
+   "firstSeenAt": "2026-11-30T22:19:20.187Z",
+   "hn": {
+    "id": "50699391",
+    "points": 378,
+    "comments": 45
+   }
   },
   {
    "id": "d588bc5d93c0",
@@ -29,10 +63,10 @@
    "publishedAt": "2026-11-29T18:35:02.000Z",
    "hn": {
     "id": "50690685",
-    "points": 953,
-    "comments": 466
+    "points": 974,
+    "comments": 480
    },
-   "score": 130,
+   "score": 137,
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
   {
@@ -239,6 +273,161 @@
    }
   },
   {
+   "id": "fbb08eda9743",
+   "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+   "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T22:58:26.000Z",
+   "hn": {
+    "id": "50707866",
+    "points": 415,
+    "comments": 276
+   },
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "a6717829b6be",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T19:48:01.000Z",
+   "hn": {
+    "id": "50705136",
+    "points": 453,
+    "comments": 174
+   },
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "ecb5002f20a6",
+   "title": "Philip Emanuel Weidmann has died",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T19:15:22.000Z",
+   "hn": {
+    "id": "50704546",
+    "points": 507,
+    "comments": 226
+   },
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "e775e948d102",
+   "title": "A 5090 has more transistors than existed on the planet in 1972",
+   "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T18:28:15.000Z",
+   "hn": {
+    "id": "50703799",
+    "points": 367,
+    "comments": 151
+   },
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "59faf56a06d7",
+   "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+   "url": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T14:53:22.000Z",
+   "hn": {
+    "id": "50700582",
+    "points": 326,
+    "comments": 451
+   },
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "e357eaaae9c8",
+   "title": "We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-30T13:35:52.000Z",
+   "hn": {
+    "id": "50699609",
+    "points": 502,
+    "comments": 995
+   },
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "6a1f2bca415e",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "https://huggingface.co/papers/2611.41909",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-29T19:00:00.000Z",
+   "score": 44,
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "4fc058008813",
+   "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+   "url": "https://huggingface.co/papers/2611.40972",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-29T19:00:00.000Z",
+   "score": 31,
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "ba918429b757",
+   "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+   "url": "https://huggingface.co/papers/2611.40926",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-29T19:00:00.000Z",
+   "score": 31,
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "8bce0a5a7552",
+   "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+   "url": "https://huggingface.co/papers/2611.41224",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-29T19:00:00.000Z",
+   "score": 22,
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "116fbb395a06",
+   "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+   "url": "https://huggingface.co/papers/2611.40295",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-29T19:00:00.000Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
+   "id": "ca5d3e830d78",
+   "title": "Post-quantum cryptography is still safe",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "sources": [
+    "Cloudflare"
+   ],
+   "publishedAt": "2026-12-01T01:04:14.000Z",
+   "firstSeenAt": "2026-12-01T09:46:17.222Z"
+  },
+  {
    "id": "a034944dd9a6",
    "title": "Cryptanalytic result from Anthropic: paper title leaked",
    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
@@ -248,8 +437,8 @@
    "publishedAt": "2026-11-30T15:41:36.000Z",
    "hn": {
     "id": "50701252",
-    "points": 416,
-    "comments": 556
+    "points": 548,
+    "comments": 755
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -263,8 +452,8 @@
    "publishedAt": "2026-11-30T13:00:19.000Z",
    "hn": {
     "id": "50699217",
-    "points": 450,
-    "comments": 145
+    "points": 513,
+    "comments": 172
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -278,8 +467,8 @@
    "publishedAt": "2026-11-30T12:24:47.000Z",
    "hn": {
     "id": "50698903",
-    "points": 729,
-    "comments": 380
+    "points": 884,
+    "comments": 437
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -293,8 +482,8 @@
    "publishedAt": "2026-11-30T12:09:28.000Z",
    "hn": {
     "id": "50698797",
-    "points": 1009,
-    "comments": 339
+    "points": 1067,
+    "comments": 359
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -308,8 +497,8 @@
    "publishedAt": "2026-11-30T09:28:41.000Z",
    "hn": {
     "id": "50697631",
-    "points": 674,
-    "comments": 221
+    "points": 690,
+    "comments": 226
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -323,8 +512,8 @@
    "publishedAt": "2026-11-30T03:49:48.000Z",
    "hn": {
     "id": "50695539",
-    "points": 449,
-    "comments": 205
+    "points": 471,
+    "comments": 212
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -338,8 +527,8 @@
    "publishedAt": "2026-11-29T23:42:42.000Z",
    "hn": {
     "id": "50693701",
-    "points": 390,
-    "comments": 375
+    "points": 397,
+    "comments": 410
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -353,8 +542,8 @@
    "publishedAt": "2026-11-29T23:39:37.000Z",
    "hn": {
     "id": "50693649",
-    "points": 514,
-    "comments": 188
+    "points": 523,
+    "comments": 197
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -368,8 +557,8 @@
    "publishedAt": "2026-11-29T23:36:19.000Z",
    "hn": {
     "id": "50693617",
-    "points": 315,
-    "comments": 173
+    "points": 326,
+    "comments": 181
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -383,8 +572,8 @@
    "publishedAt": "2026-11-29T23:31:48.000Z",
    "hn": {
     "id": "50693569",
-    "points": 419,
-    "comments": 236
+    "points": 424,
+    "comments": 241
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -398,8 +587,8 @@
    "publishedAt": "2026-11-29T23:02:27.000Z",
    "hn": {
     "id": "50693315",
-    "points": 933,
-    "comments": 429
+    "points": 968,
+    "comments": 448
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -413,8 +602,8 @@
    "publishedAt": "2026-11-29T19:54:02.000Z",
    "hn": {
     "id": "50691466",
-    "points": 631,
-    "comments": 577
+    "points": 643,
+    "comments": 604
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -428,8 +617,8 @@
    "publishedAt": "2026-11-29T18:28:11.000Z",
    "hn": {
     "id": "50690625",
-    "points": 321,
-    "comments": 155
+    "points": 328,
+    "comments": 158
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -443,8 +632,8 @@
    "publishedAt": "2026-11-29T17:26:09.000Z",
    "hn": {
     "id": "50690043",
-    "points": 305,
-    "comments": 168
+    "points": 308,
+    "comments": 171
    },
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
@@ -456,7 +645,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T10:16:45.487Z",
-   "score": 70,
+   "score": 89,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -467,7 +656,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T20:51:01.314Z",
-   "score": 13,
+   "score": 43,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -478,7 +667,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T16:55:17.521Z",
-   "score": 25,
+   "score": 50,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -489,7 +678,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T16:40:55.296Z",
-   "score": 19,
+   "score": 45,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -500,7 +689,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T11:25:14.237Z",
-   "score": 19,
+   "score": 24,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -511,7 +700,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T03:38:45.318Z",
-   "score": 47,
+   "score": 73,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -522,18 +711,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T09:30:27.074Z",
-   "score": 12,
-   "firstSeenAt": "2026-11-30T22:19:20.187Z"
-  },
-  {
-   "id": "dbcf1a1dfa6b",
-   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-   "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-30T15:52:24.601Z",
-   "score": 13,
+   "score": 18,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -544,7 +722,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T13:58:44.716Z",
-   "score": 19,
+   "score": 32,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -555,7 +733,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-30T12:18:39.603Z",
-   "score": 13,
+   "score": 17,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -566,7 +744,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T23:39:30.479Z",
-   "score": 39,
+   "score": 49,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -577,7 +755,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T22:36:51.010Z",
-   "score": 27,
+   "score": 29,
    "firstSeenAt": "2026-11-30T22:19:20.187Z"
   },
   {
@@ -640,8 +818,8 @@
    "publishedAt": "2026-11-29T17:02:54.000Z",
    "hn": {
     "id": "50689816",
-    "points": 529,
-    "comments": 140
+    "points": 539,
+    "comments": 142
    },
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
@@ -655,8 +833,8 @@
    "publishedAt": "2026-11-29T16:24:27.000Z",
    "hn": {
     "id": "50689389",
-    "points": 363,
-    "comments": 102
+    "points": 369,
+    "comments": 103
    },
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
@@ -670,8 +848,8 @@
    "publishedAt": "2026-11-29T13:02:00.000Z",
    "hn": {
     "id": "50687538",
-    "points": 406,
-    "comments": 139
+    "points": 412,
+    "comments": 140
    },
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
@@ -698,7 +876,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T17:12:33.642Z",
-   "score": 137,
+   "score": 142,
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
   {
@@ -709,7 +887,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-11-29T16:39:03.225Z",
-   "score": 49,
+   "score": 52,
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
   {
@@ -744,7 +922,7 @@
    "publishedAt": "2026-11-29T14:01:07.000Z",
    "hn": {
     "id": "50687973",
-    "points": 594,
+    "points": 595,
     "comments": 373
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
@@ -759,8 +937,8 @@
    "publishedAt": "2026-11-29T10:46:31.000Z",
    "hn": {
     "id": "50686688",
-    "points": 659,
-    "comments": 319
+    "points": 663,
+    "comments": 321
    },
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
   },
@@ -2603,162 +2781,6 @@
    ],
    "publishedAt": "2026-11-24T19:16:38.000Z",
    "firstSeenAt": "2026-11-24T20:04:56.289Z"
-  },
-  {
-   "id": "fd77f33bf073",
-   "title": "Stalwart is now a drop-in replacement for Microsoft Exchange",
-   "url": "https://stalw.art/blog/microsoft-exchange-replacement/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-23T22:32:29.000Z",
-   "hn": {
-    "id": "50620349",
-    "points": 705,
-    "comments": 348
-   },
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "7e689a2455fd",
-   "title": "VP ≠ VNP over Every Field",
-   "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-23T22:09:10.000Z",
-   "hn": {
-    "id": "50620102",
-    "points": 366,
-    "comments": 333
-   },
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "109d2f6894af",
-   "title": "Kagi Mail (public beta)",
-   "url": "https://blog.kagi.com/kagi-mail-public-beta",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-23T17:17:01.000Z",
-   "hn": {
-    "id": "50615481",
-    "points": 458,
-    "comments": 378
-   },
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "677c0e35fb16",
-   "title": "Nospeaker ─ Make your MacBook's trackpad talk using its haptic motor",
-   "url": "https://github.com/os6/nospeaker",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-23T11:31:54.000Z",
-   "hn": {
-    "id": "50610318",
-    "points": 327,
-    "comments": 177
-   },
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "216a64a9c2be",
-   "title": "What VP != VNP Means (In 3 Minutes)",
-   "url": "https://www.friedgil.com/vpvnp/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-24T02:10:30.101Z",
-   "score": 40,
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "e983e39dea6a",
-   "title": "Lua for data representation",
-   "url": "https://citrons.xyz/journal/2025-07-23",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-24T00:22:05.087Z",
-   "score": 38,
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "fd3f2c446640",
-   "title": "UQ researchers send an unblockable message using gravity",
-   "url": "https://news.uq.edu.au/2026-11-uq-researchers-send-unblockable-message-using-gravity",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-23T20:01:46.598Z",
-   "score": 37,
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "6298a834a7c8",
-   "title": "Illiterate Programming",
-   "url": "https://deadsimpletech.com/blog/illiterate-programming",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-23T20:45:29.097Z",
-   "score": 48,
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "e9f1e85c6c1f",
-   "title": "What are you doing this week?",
-   "url": "https://lobste.rs/s/t8c4vj/what_are_you_doing_this_week",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-23T10:37:34.794Z",
-   "score": 12,
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "947573481ae5",
-   "title": "Let's Meet in the Middle",
-   "url": "https://george.mand.is/2026/11/lets-meet-in-the-middle/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-23T17:59:14.961Z",
-   "score": 14,
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "1d0c151fefed",
-   "title": "OpenAI and Cisco introduce Shirudo",
-   "url": "https://openai.com/index/introducing-shirudo",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-11-23T21:20:00.000Z",
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "680b35173b97",
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-11-23T08:00:00.000Z",
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
-  },
-  {
-   "id": "b7fc35d5ccf0",
-   "title": "Ladybird's first alpha release",
-   "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
-   "sources": [
-    "Simon Willison"
-   ],
-   "publishedAt": "2026-11-23T21:46:35.000Z",
-   "firstSeenAt": "2026-11-24T05:10:26.442Z"
   }
  ]
 }
