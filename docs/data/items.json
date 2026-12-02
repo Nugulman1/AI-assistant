@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T06:46:02.059Z",
+ "generatedAt": "2026-12-02T16:37:22.892Z",
  "items": [
   {
    "id": "224096a5afab",
@@ -12,11 +12,28 @@
    "publishedAt": "2026-12-01T16:55:20.000Z",
    "hn": {
     "id": "50717444",
-    "points": 542,
-    "comments": 125
+    "points": 676,
+    "comments": 151
    },
-   "score": 53,
+   "score": 63,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
+  },
+  {
+   "id": "f0d8b04b84c8",
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-01T19:07:37.000Z",
+   "score": 30,
+   "firstSeenAt": "2026-12-02T06:46:02.059Z",
+   "hn": {
+    "id": "50719485",
+    "points": 386,
+    "comments": 156
+   }
   },
   {
    "id": "0e3bf56e0ae9",
@@ -29,8 +46,8 @@
    "publishedAt": "2026-11-30T22:55:32.000Z",
    "hn": {
     "id": "50707834",
-    "points": 803,
-    "comments": 436
+    "points": 806,
+    "comments": 439
    },
    "score": 12,
    "firstSeenAt": "2026-12-01T09:46:17.222Z"
@@ -82,8 +99,8 @@
    "firstSeenAt": "2026-11-30T22:19:20.187Z",
    "hn": {
     "id": "50714945",
-    "points": 750,
-    "comments": 6
+    "points": 755,
+    "comments": 7
    }
   },
   {
@@ -95,7 +112,7 @@
     "Hacker News"
    ],
    "publishedAt": "2026-11-30T15:41:36.000Z",
-   "score": 50,
+   "score": 55,
    "firstSeenAt": "2026-11-30T22:19:20.187Z",
    "hn": {
     "id": "50701252",
@@ -152,6 +169,22 @@
    },
    "score": 93,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
+  },
+  {
+   "id": "71c7aad5f1d4",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "sources": [
+    "Simon Willison",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-11-28T17:45:40.000Z",
+   "firstSeenAt": "2026-11-29T01:55:08.800Z",
+   "hn": {
+    "id": "50724017",
+    "points": 380,
+    "comments": 181
+   }
   },
   {
    "id": "14a3cf224a96",
@@ -290,6 +323,229 @@
    "score": 45
   },
   {
+   "id": "13a779a92103",
+   "title": "Objections to \"AI\"",
+   "url": "https://eugenrochko.com/robots",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-02T14:34:39.000Z",
+   "hn": {
+    "id": "50729515",
+    "points": 321,
+    "comments": 453
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "cdc23243251c",
+   "title": "Don't Trust People Who Talk Like This",
+   "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-02T12:37:23.000Z",
+   "hn": {
+    "id": "50728302",
+    "points": 525,
+    "comments": 231
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "15bdad2e1628",
+   "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "url": "https://deepmind.google/models/gemma/cellgemma/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-02T08:41:23.000Z",
+   "hn": {
+    "id": "50726701",
+    "points": 443,
+    "comments": 95
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "9c8b0ef31560",
+   "title": "OpenMono: The open-source mono font",
+   "url": "https://openmono.com/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-02T02:50:06.000Z",
+   "hn": {
+    "id": "50724381",
+    "points": 304,
+    "comments": 90
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "695d81b8a072",
+   "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+   "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-02T00:52:21.000Z",
+   "hn": {
+    "id": "50723511",
+    "points": 312,
+    "comments": 240
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "519b2c390258",
+   "title": "GTA 6 and the weaponization of copyright",
+   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-01T21:01:18.000Z",
+   "hn": {
+    "id": "50720975",
+    "points": 327,
+    "comments": 258
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "39ebd9d48aa4",
+   "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+   "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-01T20:39:45.000Z",
+   "hn": {
+    "id": "50720734",
+    "points": 342,
+    "comments": 114
+   },
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "bf9dbace4ead",
+   "title": "Take care redacting WebP images",
+   "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-02T07:16:08.667Z",
+   "score": 68,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "79d5cab2bc7c",
+   "title": "Continuwuity v26.11.0",
+   "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-02T13:26:41.031Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "4d8606c89f93",
+   "title": "The Cabinet of Keyboard Curiosities",
+   "url": "https://www.datagubbe.se/keycurcab/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-02T09:04:44.944Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "39464ac6dd7c",
+   "title": "Introducing Laravel Rust",
+   "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-01T23:33:38.027Z",
+   "score": 20,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "26424383620b",
+   "title": "NESDev Compo '26",
+   "url": "https://itch.io/jam/nesdev-compo-2026",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-02T02:15:26.547Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "669d1d46ca79",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "url": "https://huggingface.co/papers/2612.02442",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-30T19:00:00.000Z",
+   "score": 133,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "60736b18ba65",
+   "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+   "url": "https://huggingface.co/papers/2612.02431",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-30T19:00:00.000Z",
+   "score": 61,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "082deb83e299",
+   "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "url": "https://huggingface.co/papers/2612.02356",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-11-30T19:00:00.000Z",
+   "score": 57,
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "472e764eb88a",
+   "title": "Bringing dots to more people in ChatGPT",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-02T00:00:00.000Z",
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "c69228e3ee37",
+   "title": "[$] Hardening system-call dispatch",
+   "url": "https://lwn.net/Articles/1110591/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-02T15:45:19.000Z",
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
+   "id": "e23951d3f971",
+   "title": "Varlock is joining Cloudflare",
+   "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+   "sources": [
+    "Cloudflare"
+   ],
+   "publishedAt": "2026-12-02T14:00:00.000Z",
+   "firstSeenAt": "2026-12-02T16:37:22.892Z"
+  },
+  {
    "id": "4d2abafa8912",
    "title": "Warren Buffett has died",
    "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
@@ -299,8 +555,8 @@
    "publishedAt": "2026-12-01T23:04:12.000Z",
    "hn": {
     "id": "50722317",
-    "points": 1574,
-    "comments": 595
+    "points": 2014,
+    "comments": 780
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -314,8 +570,8 @@
    "publishedAt": "2026-12-01T17:52:30.000Z",
    "hn": {
     "id": "50718402",
-    "points": 1290,
-    "comments": 527
+    "points": 1688,
+    "comments": 659
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -329,8 +585,8 @@
    "publishedAt": "2026-12-01T17:14:13.000Z",
    "hn": {
     "id": "50717723",
-    "points": 322,
-    "comments": 59
+    "points": 357,
+    "comments": 64
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -344,8 +600,8 @@
    "publishedAt": "2026-12-01T17:09:12.000Z",
    "hn": {
     "id": "50717648",
-    "points": 653,
-    "comments": 170
+    "points": 727,
+    "comments": 186
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -359,8 +615,8 @@
    "publishedAt": "2026-12-01T16:27:59.000Z",
    "hn": {
     "id": "50717029",
-    "points": 372,
-    "comments": 167
+    "points": 443,
+    "comments": 197
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -374,8 +630,8 @@
    "publishedAt": "2026-12-01T15:41:50.000Z",
    "hn": {
     "id": "50716345",
-    "points": 460,
-    "comments": 341
+    "points": 488,
+    "comments": 357
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -389,8 +645,8 @@
    "publishedAt": "2026-12-01T15:37:49.000Z",
    "hn": {
     "id": "50716305",
-    "points": 567,
-    "comments": 302
+    "points": 718,
+    "comments": 391
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -404,8 +660,8 @@
    "publishedAt": "2026-12-01T14:13:59.000Z",
    "hn": {
     "id": "50715275",
-    "points": 340,
-    "comments": 177
+    "points": 408,
+    "comments": 210
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -419,8 +675,8 @@
    "publishedAt": "2026-12-01T13:36:15.000Z",
    "hn": {
     "id": "50714812",
-    "points": 408,
-    "comments": 174
+    "points": 424,
+    "comments": 183
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -434,8 +690,8 @@
    "publishedAt": "2026-12-01T11:00:09.000Z",
    "hn": {
     "id": "50713342",
-    "points": 468,
-    "comments": 175
+    "points": 525,
+    "comments": 196
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -449,8 +705,8 @@
    "publishedAt": "2026-12-01T08:51:47.000Z",
    "hn": {
     "id": "50712416",
-    "points": 540,
-    "comments": 180
+    "points": 554,
+    "comments": 188
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -464,8 +720,8 @@
    "publishedAt": "2026-12-01T08:46:34.000Z",
    "hn": {
     "id": "50712373",
-    "points": 492,
-    "comments": 284
+    "points": 506,
+    "comments": 293
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -479,8 +735,8 @@
    "publishedAt": "2026-12-01T08:18:00.000Z",
    "hn": {
     "id": "50712143",
-    "points": 325,
-    "comments": 344
+    "points": 346,
+    "comments": 392
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -494,7 +750,7 @@
    "publishedAt": "2026-12-01T03:08:58.000Z",
    "hn": {
     "id": "50710269",
-    "points": 308,
+    "points": 317,
     "comments": 62
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
@@ -509,8 +765,8 @@
    "publishedAt": "2026-12-01T00:50:51.000Z",
    "hn": {
     "id": "50709211",
-    "points": 320,
-    "comments": 192
+    "points": 328,
+    "comments": 197
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -539,7 +795,7 @@
    "publishedAt": "2026-11-30T23:00:42.000Z",
    "hn": {
     "id": "50707904",
-    "points": 311,
+    "points": 313,
     "comments": 162
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
@@ -554,7 +810,7 @@
    "publishedAt": "2026-11-30T21:27:13.000Z",
    "hn": {
     "id": "50706635",
-    "points": 378,
+    "points": 383,
     "comments": 302
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
@@ -569,8 +825,8 @@
    "publishedAt": "2026-11-30T21:26:04.000Z",
    "hn": {
     "id": "50706614",
-    "points": 365,
-    "comments": 173
+    "points": 369,
+    "comments": 175
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -584,8 +840,8 @@
    "publishedAt": "2026-11-30T16:45:17.000Z",
    "hn": {
     "id": "50702171",
-    "points": 440,
-    "comments": 76
+    "points": 448,
+    "comments": 79
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -597,7 +853,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T15:42:22.233Z",
-   "score": 110,
+   "score": 147,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -608,7 +864,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T12:26:10.113Z",
-   "score": 62,
+   "score": 73,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -619,7 +875,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T20:14:09.002Z",
-   "score": 29,
+   "score": 50,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -630,7 +886,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T16:41:19.605Z",
-   "score": 18,
+   "score": 26,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -641,7 +897,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T14:56:05.712Z",
-   "score": 52,
+   "score": 65,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -652,18 +908,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-02T03:05:05.955Z",
-   "score": 11,
-   "firstSeenAt": "2026-12-02T06:46:02.059Z"
-  },
-  {
-   "id": "f0d8b04b84c8",
-   "title": "ATProto's private data protocol is now in beta",
-   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-01T20:17:18.734Z",
-   "score": 18,
+   "score": 36,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -674,7 +919,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T11:56:10.571Z",
-   "score": 15,
+   "score": 16,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -685,7 +930,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-01T14:34:46.375Z",
-   "score": 10,
+   "score": 15,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -729,7 +974,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-11-30T19:00:00.000Z",
-   "score": 21,
+   "score": 34,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -751,7 +996,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-11-30T19:00:00.000Z",
-   "score": 11,
+   "score": 21,
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
   {
@@ -814,8 +1059,8 @@
    "publishedAt": "2026-11-30T22:58:26.000Z",
    "hn": {
     "id": "50707866",
-    "points": 694,
-    "comments": 563
+    "points": 700,
+    "comments": 577
    },
    "firstSeenAt": "2026-12-01T09:46:17.222Z"
   },
@@ -829,8 +1074,8 @@
    "publishedAt": "2026-11-30T19:48:01.000Z",
    "hn": {
     "id": "50705136",
-    "points": 590,
-    "comments": 238
+    "points": 593,
+    "comments": 240
    },
    "firstSeenAt": "2026-12-01T09:46:17.222Z"
   },
@@ -844,8 +1089,8 @@
    "publishedAt": "2026-11-30T19:15:22.000Z",
    "hn": {
     "id": "50704546",
-    "points": 590,
-    "comments": 255
+    "points": 601,
+    "comments": 264
    },
    "firstSeenAt": "2026-12-01T09:46:17.222Z"
   },
@@ -859,8 +1104,8 @@
    "publishedAt": "2026-11-30T18:28:15.000Z",
    "hn": {
     "id": "50703799",
-    "points": 398,
-    "comments": 160
+    "points": 404,
+    "comments": 162
    },
    "firstSeenAt": "2026-12-01T09:46:17.222Z"
   },
@@ -1692,16 +1937,6 @@
    ],
    "publishedAt": "2026-11-28T14:14:55.705Z",
    "score": 29,
-   "firstSeenAt": "2026-11-29T01:55:08.800Z"
-  },
-  {
-   "id": "71c7aad5f1d4",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "sources": [
-    "Simon Willison"
-   ],
-   "publishedAt": "2026-11-28T17:45:40.000Z",
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
   },
   {
