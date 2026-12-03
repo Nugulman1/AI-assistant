@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T11:14:31.861Z",
+ "generatedAt": "2026-12-03T20:55:23.136Z",
  "items": [
   {
    "id": "97eeb16efc6f",
@@ -13,10 +13,43 @@
    "publishedAt": "2026-12-02T00:00:00.000Z",
    "hn": {
     "id": "50740554",
-    "points": 360,
-    "comments": 328
+    "points": 455,
+    "comments": 421
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
+  },
+  {
+   "id": "82167a400b8f",
+   "title": "Rex is now available to everyone",
+   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T17:20:53.000Z",
+   "hn": {
+    "id": "50749139",
+    "points": 373,
+    "comments": 158
+   },
+   "score": 11,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "81b772761ea6",
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "url": "https://blog.cloudflare.com/project-quantum-leap/",
+   "sources": [
+    "Hacker News",
+    "Cloudflare"
+   ],
+   "publishedAt": "2026-12-03T12:13:29.000Z",
+   "hn": {
+    "id": "50744609",
+    "points": 657,
+    "comments": 365
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
    "id": "902bface9520",
@@ -29,10 +62,10 @@
    "publishedAt": "2026-12-02T21:26:00.000Z",
    "hn": {
     "id": "50736464",
-    "points": 833,
-    "comments": 181
+    "points": 977,
+    "comments": 220
    },
-   "score": 53,
+   "score": 75,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
@@ -46,10 +79,10 @@
    "publishedAt": "2026-12-02T15:52:27.000Z",
    "hn": {
     "id": "50730738",
-    "points": 2325,
-    "comments": 1138
+    "points": 2684,
+    "comments": 1266
    },
-   "score": 136,
+   "score": 164,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
@@ -249,8 +282,8 @@
    "firstSeenAt": "2026-11-29T01:55:08.800Z",
    "hn": {
     "id": "50724017",
-    "points": 453,
-    "comments": 197
+    "points": 459,
+    "comments": 200
    }
   },
   {
@@ -322,21 +355,251 @@
    "score": 22
   },
   {
-   "id": "136b27316001",
-   "title": "Collection of preserved UI style guides",
-   "url": "https://aresluna.org/ui-style-guides/",
+   "id": "27013ee30fa1",
+   "title": "Prelude 9B open European model",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
    "sources": [
-    "Hacker News",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T17:32:51.000Z",
+   "hn": {
+    "id": "50749376",
+    "points": 466,
+    "comments": 99
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "e320273d07e8",
+   "title": "How Far Behind Are Open-Weight Models?",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T16:22:57.000Z",
+   "hn": {
+    "id": "50748168",
+    "points": 342,
+    "comments": 281
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "386f9e1a0080",
+   "title": "Introducing MiniMax M4",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T15:52:34.000Z",
+   "hn": {
+    "id": "50747624",
+    "points": 317,
+    "comments": 105
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "14236117ddf7",
+   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+   "url": "https://www.grilled.media/feed-a-bee/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T14:43:06.000Z",
+   "hn": {
+    "id": "50746447",
+    "points": 441,
+    "comments": 139
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "be08b5a8e56a",
+   "title": "Workers' share of economic pie has slid to less than 50%",
+   "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T13:25:18.000Z",
+   "hn": {
+    "id": "50745275",
+    "points": 354,
+    "comments": 350
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "1372fb104537",
+   "title": "I wish we’d stop talking about how we’re going to cure cancer",
+   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T12:40:15.000Z",
+   "hn": {
+    "id": "50744748",
+    "points": 1175,
+    "comments": 696
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "dd8a18a033fe",
+   "title": "Anatomy of an AI Kill Chain",
+   "url": "https://ai-killchain.airwars.org",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T08:18:38.000Z",
+   "hn": {
+    "id": "50742477",
+    "points": 522,
+    "comments": 387
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "3076e5ad9f6e",
+   "title": "After a year of tinkering, my factory is finally running smoothly",
+   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-02T21:52:43.000Z",
+   "hn": {
+    "id": "50736864",
+    "points": 328,
+    "comments": 412
+   },
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "c52c004cbf08",
+   "title": "NixOS 26.11 released",
+   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "sources": [
     "Lobsters"
    ],
-   "publishedAt": "2026-11-26T00:40:00.000Z",
-   "hn": {
-    "id": "50649834",
-    "points": 443,
-    "comments": 107
-   },
-   "score": 40,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
+   "publishedAt": "2026-12-03T10:40:52.680Z",
+   "score": 67,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "623cefc116d9",
+   "title": "1.1.1.1 is a palindrome",
+   "url": "https://cachebag.sh/journal/palindrome/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T13:56:27.925Z",
+   "score": 31,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "fd4c5c41bf5c",
+   "title": "I realized that Mitos looks like an appealing successor to Helix",
+   "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T13:05:37.302Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "1d11a7d6f507",
+   "title": "The Demise of Deno",
+   "url": "https://kitsonkelly.com/posts/demise-of-deno",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T15:23:49.645Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "a25161ffee2d",
+   "title": "tabnet: an intranet you join by opening a tab",
+   "url": "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T11:25:04.532Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "339055258d74",
+   "title": "A Collision for 38-Step SHA-256",
+   "url": "https://eprint.iacr.org/2026/2913",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T01:33:01.648Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "a59f148a3c5c",
+   "title": "Proof-Oriented Programming in Verus vs. Lean",
+   "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T05:08:23.655Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "cf4c73d79350",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-03T14:00:00.000Z",
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "ec02305e0a9f",
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-03T12:00:00.000Z",
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "66a22631f353",
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-03T08:00:00.000Z",
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "bfcd2b5daef2",
+   "title": "[$] Publii: a headless CMS for static web sites",
+   "url": "https://lwn.net/Articles/1109473/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-03T14:06:59.000Z",
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
+  },
+  {
+   "id": "8a663291f2a4",
+   "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+   "sources": [
+    "Pragmatic Engineer"
+   ],
+   "publishedAt": "2026-12-03T17:20:57.000Z",
+   "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
    "id": "de23576704ff",
@@ -348,8 +611,8 @@
    "publishedAt": "2026-12-02T20:28:54.000Z",
    "hn": {
     "id": "50735572",
-    "points": 755,
-    "comments": 487
+    "points": 839,
+    "comments": 547
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -363,8 +626,8 @@
    "publishedAt": "2026-12-02T19:24:41.000Z",
    "hn": {
     "id": "50734452",
-    "points": 940,
-    "comments": 274
+    "points": 1105,
+    "comments": 316
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -378,8 +641,8 @@
    "publishedAt": "2026-12-02T18:00:41.000Z",
    "hn": {
     "id": "50732864",
-    "points": 523,
-    "comments": 443
+    "points": 608,
+    "comments": 498
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -393,8 +656,8 @@
    "publishedAt": "2026-12-02T17:21:17.000Z",
    "hn": {
     "id": "50732263",
-    "points": 324,
-    "comments": 152
+    "points": 333,
+    "comments": 185
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -408,8 +671,8 @@
    "publishedAt": "2026-12-02T15:41:51.000Z",
    "hn": {
     "id": "50730556",
-    "points": 478,
-    "comments": 1316
+    "points": 551,
+    "comments": 1606
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -423,8 +686,8 @@
    "publishedAt": "2026-12-02T11:52:13.000Z",
    "hn": {
     "id": "50727922",
-    "points": 386,
-    "comments": 286
+    "points": 411,
+    "comments": 292
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -438,8 +701,8 @@
    "publishedAt": "2026-12-02T03:49:59.000Z",
    "hn": {
     "id": "50724771",
-    "points": 303,
-    "comments": 49
+    "points": 304,
+    "comments": 50
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -453,8 +716,8 @@
    "publishedAt": "2026-12-01T22:15:36.000Z",
    "hn": {
     "id": "50721809",
-    "points": 317,
-    "comments": 336
+    "points": 331,
+    "comments": 344
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -466,7 +729,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T03:49:09.841Z",
-   "score": 23,
+   "score": 35,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
@@ -477,7 +740,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-02T22:38:34.633Z",
-   "score": 15,
+   "score": 27,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
@@ -488,7 +751,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T02:49:30.782Z",
-   "score": 13,
+   "score": 25,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
@@ -669,8 +932,8 @@
    "publishedAt": "2026-12-02T14:34:39.000Z",
    "hn": {
     "id": "50729515",
-    "points": 484,
-    "comments": 695
+    "points": 489,
+    "comments": 714
    },
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
   },
@@ -684,8 +947,8 @@
    "publishedAt": "2026-12-02T12:37:23.000Z",
    "hn": {
     "id": "50728302",
-    "points": 1013,
-    "comments": 430
+    "points": 1049,
+    "comments": 451
    },
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
   },
@@ -714,7 +977,7 @@
    "publishedAt": "2026-12-02T02:50:06.000Z",
    "hn": {
     "id": "50724381",
-    "points": 358,
+    "points": 364,
     "comments": 112
    },
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
@@ -729,8 +992,8 @@
    "publishedAt": "2026-12-02T00:52:21.000Z",
    "hn": {
     "id": "50723511",
-    "points": 337,
-    "comments": 254
+    "points": 342,
+    "comments": 258
    },
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
   },
@@ -744,8 +1007,8 @@
    "publishedAt": "2026-12-01T21:01:18.000Z",
    "hn": {
     "id": "50720975",
-    "points": 344,
-    "comments": 277
+    "points": 347,
+    "comments": 281
    },
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
   },
@@ -772,7 +1035,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-02T07:16:08.667Z",
-   "score": 110,
+   "score": 115,
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
   },
   {
@@ -783,7 +1046,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-02T13:26:41.031Z",
-   "score": 43,
+   "score": 47,
    "firstSeenAt": "2026-12-02T16:37:22.892Z"
   },
   {
@@ -892,8 +1155,8 @@
    "publishedAt": "2026-12-01T23:04:12.000Z",
    "hn": {
     "id": "50722317",
-    "points": 2089,
-    "comments": 859
+    "points": 2101,
+    "comments": 870
    },
    "firstSeenAt": "2026-12-02T06:46:02.059Z"
   },
@@ -2805,302 +3068,6 @@
    "publishedAt": "2026-11-26T08:02:18.480Z",
    "score": 11,
    "firstSeenAt": "2026-11-27T03:32:36.725Z"
-  },
-  {
-   "id": "7567b48c80a8",
-   "title": "Tell HN: Happy Thanksgiving",
-   "url": "https://news.ycombinator.com/item?id=50655664",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-26T14:26:54.000Z",
-   "hn": {
-    "id": "50655664",
-    "points": 720,
-    "comments": 157
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "de9c79db32a5",
-   "title": "Nextcloud Office Desktop app",
-   "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-26T11:50:49.000Z",
-   "hn": {
-    "id": "50654289",
-    "points": 453,
-    "comments": 235
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "91ef480232c5",
-   "title": "Intel One Mono font (2023)",
-   "url": "https://github.com/intel/intel-one-mono",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-26T10:11:01.000Z",
-   "hn": {
-    "id": "50653667",
-    "points": 587,
-    "comments": 271
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "244a3e8cb4f1",
-   "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-26T03:36:58.000Z",
-   "hn": {
-    "id": "50651117",
-    "points": 509,
-    "comments": 274
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "6571f4f6b23a",
-   "title": "Tell HN: Lots of Ask HNs again",
-   "url": "https://news.ycombinator.com/item?id=50649864",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-26T00:43:34.000Z",
-   "hn": {
-    "id": "50649864",
-    "points": 410,
-    "comments": 155
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "0452d68d8827",
-   "title": "Jev is probably Qwen3.5-35B-A3B",
-   "url": "https://modaic.dev/blog/latency-doesnt-lie",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-25T22:57:04.000Z",
-   "hn": {
-    "id": "50648823",
-    "points": 345,
-    "comments": 94
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "dc69597abec1",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-25T21:18:02.000Z",
-   "hn": {
-    "id": "50647673",
-    "points": 678,
-    "comments": 543
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "1f0f577d6114",
-   "title": "Smart people who give a shit use tools",
-   "url": "https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-25T07:46:43.000Z",
-   "hn": {
-    "id": "50639698",
-    "points": 376,
-    "comments": 294
-   },
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "b858676a6b5c",
-   "title": "How WinHelp files work",
-   "url": "https://quin.fyi/posts/how-winhelp-files-work.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T06:39:00.543Z",
-   "score": 23,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "05e5ec19ffd0",
-   "title": "Garage v2.6.0 released with web admin, v1.x EoL & other news",
-   "url": "https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T12:40:23.353Z",
-   "score": 61,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "5b0b0f9a0ea0",
-   "title": "Typed indexes in Zig",
-   "url": "https://lvignoli.eu/posts/2026-11-16-typed-indexes-in-zig/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-25T22:48:44.713Z",
-   "score": 31,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "2aacc60e9c24",
-   "title": "Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M)",
-   "url": "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-25T22:26:56.449Z",
-   "score": 58,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "14584e4418e2",
-   "title": "In defense of lock poisoning in Rust",
-   "url": "https://sunshowers.io/posts/on-poisoning/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T11:51:23.187Z",
-   "score": 32,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "b58bc7c8a24a",
-   "title": "Ansible Fails waiting for privilege escalation on Ubuntu 26",
-   "url": "https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T09:45:42.146Z",
-   "score": 12,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "260a0ffe8586",
-   "title": "Make the Plan a Value",
-   "url": "https://jackkelly.name/blog/archives/2026/11/26/make_the_plan_a_value",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T00:12:06.360Z",
-   "score": 23,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "67e31b55c77f",
-   "title": "I Booted From My Tape Backup From 2002",
-   "url": "https://changelog.complete.org/archives/45268-i-booted-from-my-tape-backup-from-2002",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T03:56:07.099Z",
-   "score": 21,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "58c480cc3dc3",
-   "title": "Browser tabs as a container runtime",
-   "url": "https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T04:57:04.708Z",
-   "score": 24,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "2202b68fa4e6",
-   "title": "The beauty of CSS mixins",
-   "url": "https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-26T01:02:17.726Z",
-   "score": 31,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "aedc158a55a9",
-   "title": "SSH is a GUI framework",
-   "url": "https://zydra.sh/articles/ssh-is-a-gui-framework/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-25T22:55:47.525Z",
-   "score": 11,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "de55fe526105",
-   "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
-   "url": "https://huggingface.co/papers/2611.34849",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-11-24T19:00:00.000Z",
-   "score": 101,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "6717576b9778",
-   "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
-   "url": "https://huggingface.co/papers/2611.34575",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-11-24T19:00:00.000Z",
-   "score": 84,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "7fc61acd4d15",
-   "title": "Mixture-of-Loops Transformer",
-   "url": "https://huggingface.co/papers/2611.34923",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-11-24T19:00:00.000Z",
-   "score": 57,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "e44c65cf42c4",
-   "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
-   "url": "https://huggingface.co/papers/2611.34237",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-11-24T19:00:00.000Z",
-   "score": 54,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
-  },
-  {
-   "id": "79b8f2711699",
-   "title": "Improving and Expanding Video Editing Capabilities Without Videos",
-   "url": "https://huggingface.co/papers/2611.34941",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-11-24T19:00:00.000Z",
-   "score": 41,
-   "firstSeenAt": "2026-11-26T18:56:35.162Z"
   }
  ]
 }
