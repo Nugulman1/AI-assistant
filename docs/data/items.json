@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T10:33:41.109Z",
+ "generatedAt": "2026-12-04T17:51:36.280Z",
  "items": [
   {
    "id": "97eeb16efc6f",
@@ -13,8 +13,8 @@
    "publishedAt": "2026-12-02T00:00:00.000Z",
    "hn": {
     "id": "50740554",
-    "points": 467,
-    "comments": 432
+    "points": 469,
+    "comments": 434
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -29,10 +29,10 @@
    "publishedAt": "2026-12-03T17:20:53.000Z",
    "hn": {
     "id": "50749139",
-    "points": 880,
-    "comments": 301
+    "points": 1020,
+    "comments": 356
    },
-   "score": 63,
+   "score": 73,
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
@@ -46,8 +46,8 @@
    "publishedAt": "2026-12-03T12:13:29.000Z",
    "hn": {
     "id": "50744609",
-    "points": 854,
-    "comments": 427
+    "points": 903,
+    "comments": 446
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -60,12 +60,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-03T10:40:52.680Z",
-   "score": 82,
+   "score": 91,
    "firstSeenAt": "2026-12-03T20:55:23.136Z",
    "hn": {
     "id": "50751083",
-    "points": 467,
-    "comments": 208
+    "points": 482,
+    "comments": 220
    }
   },
   {
@@ -79,10 +79,10 @@
    "publishedAt": "2026-12-02T21:26:00.000Z",
    "hn": {
     "id": "50736464",
-    "points": 988,
-    "comments": 231
+    "points": 991,
+    "comments": 232
    },
-   "score": 85,
+   "score": 87,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
@@ -355,6 +355,186 @@
    }
   },
   {
+   "id": "ca0a7fe17e30",
+   "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+   "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T14:37:23.000Z",
+   "hn": {
+    "id": "50761388",
+    "points": 348,
+    "comments": 228
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "f9fe623a4f1d",
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T13:35:38.000Z",
+   "hn": {
+    "id": "50760520",
+    "points": 399,
+    "comments": 202
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "59cf45035cb3",
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T12:37:52.000Z",
+   "hn": {
+    "id": "50759957",
+    "points": 394,
+    "comments": 126
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "f101464c38cd",
+   "title": "Avoiding embarrassment is getting expensive",
+   "url": "https://tornikeo.com/avoiding-embarrassment/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T07:29:18.000Z",
+   "hn": {
+    "id": "50757548",
+    "points": 340,
+    "comments": 211
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "31294d3d1345",
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T07:24:44.000Z",
+   "hn": {
+    "id": "50757517",
+    "points": 338,
+    "comments": 275
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "abb531f43e3f",
+   "title": "Keeping HTTPS Connections Safe in Chrome",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T05:16:56.000Z",
+   "hn": {
+    "id": "50756729",
+    "points": 446,
+    "comments": 240
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "0f95fa92ee4c",
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T04:14:12.000Z",
+   "hn": {
+    "id": "50756365",
+    "points": 334,
+    "comments": 310
+   },
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "9804100d2542",
+   "title": "An OS with no threads - The Actor Model",
+   "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T12:13:36.724Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "6a5547483efb",
+   "title": "from paper to screen: HarfBuzz and the shaping of digital text",
+   "url": "https://behdad.org/doc/from-paper-to-screen.pdf",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T03:32:54.330Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "6fcd2befa4fa",
+   "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+   "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T04:33:51.569Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "f0a549848b01",
+   "title": "A Correctness Approach for Modern Systems Software",
+   "url": "https://brooker.co.za/blog/2026/11/30/correctness",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-03T17:31:16.985Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "82316a6879d1",
+   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+   "url": "https://huggingface.co/papers/2612.06137",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-02T19:00:00.000Z",
+   "score": 28,
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "9d2088865661",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-04T16:00:00.000Z",
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
+   "id": "a72da894e9eb",
+   "title": "[$] A step toward scatterlist removal",
+   "url": "https://lwn.net/Articles/1111121/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-04T14:51:46.000Z",
+   "firstSeenAt": "2026-12-04T17:51:36.280Z"
+  },
+  {
    "id": "d7c31a933606",
    "title": "Qwen4-35B-A3B",
    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -364,8 +544,8 @@
    "publishedAt": "2026-12-04T02:12:12.000Z",
    "hn": {
     "id": "50755448",
-    "points": 719,
-    "comments": 164
+    "points": 912,
+    "comments": 221
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -379,8 +559,8 @@
    "publishedAt": "2026-12-04T00:55:48.000Z",
    "hn": {
     "id": "50754860",
-    "points": 605,
-    "comments": 294
+    "points": 797,
+    "comments": 417
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -394,8 +574,8 @@
    "publishedAt": "2026-12-03T21:41:18.000Z",
    "hn": {
     "id": "50752861",
-    "points": 312,
-    "comments": 222
+    "points": 346,
+    "comments": 250
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -409,8 +589,8 @@
    "publishedAt": "2026-12-03T20:30:54.000Z",
    "hn": {
     "id": "50751970",
-    "points": 339,
-    "comments": 72
+    "points": 383,
+    "comments": 96
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -424,8 +604,8 @@
    "publishedAt": "2026-12-03T18:29:02.000Z",
    "hn": {
     "id": "50750276",
-    "points": 440,
-    "comments": 74
+    "points": 492,
+    "comments": 95
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -439,8 +619,8 @@
    "publishedAt": "2026-12-03T16:37:44.000Z",
    "hn": {
     "id": "50748433",
-    "points": 440,
-    "comments": 150
+    "points": 468,
+    "comments": 167
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -454,8 +634,8 @@
    "publishedAt": "2026-12-03T15:40:23.000Z",
    "hn": {
     "id": "50747415",
-    "points": 319,
-    "comments": 226
+    "points": 336,
+    "comments": 239
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -482,7 +662,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T19:04:00.414Z",
-   "score": 31,
+   "score": 43,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -493,7 +673,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T22:33:57.804Z",
-   "score": 24,
+   "score": 46,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -504,7 +684,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T20:56:06.216Z",
-   "score": 47,
+   "score": 60,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -515,7 +695,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T22:42:18.208Z",
-   "score": 15,
+   "score": 48,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -526,7 +706,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T18:47:42.277Z",
-   "score": 11,
+   "score": 14,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -537,7 +717,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T17:15:25.232Z",
-   "score": 10,
+   "score": 12,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -548,7 +728,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T16:04:45.363Z",
-   "score": 10,
+   "score": 12,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -559,7 +739,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T17:57:20.504Z",
-   "score": 13,
+   "score": 16,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -570,7 +750,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T14:40:39.130Z",
-   "score": 10,
+   "score": 12,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -581,7 +761,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T16:12:53.587Z",
-   "score": 12,
+   "score": 14,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -592,7 +772,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 71,
+   "score": 80,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -603,7 +783,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 48,
+   "score": 61,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -614,7 +794,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 35,
+   "score": 38,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -625,7 +805,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 33,
+   "score": 36,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -649,8 +829,8 @@
    "publishedAt": "2026-12-03T17:32:51.000Z",
    "hn": {
     "id": "50749376",
-    "points": 901,
-    "comments": 231
+    "points": 952,
+    "comments": 260
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -664,8 +844,8 @@
    "publishedAt": "2026-12-03T16:22:57.000Z",
    "hn": {
     "id": "50748168",
-    "points": 678,
-    "comments": 533
+    "points": 773,
+    "comments": 602
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -679,8 +859,8 @@
    "publishedAt": "2026-12-03T15:52:34.000Z",
    "hn": {
     "id": "50747624",
-    "points": 506,
-    "comments": 170
+    "points": 554,
+    "comments": 192
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -694,8 +874,8 @@
    "publishedAt": "2026-12-03T14:43:06.000Z",
    "hn": {
     "id": "50746447",
-    "points": 525,
-    "comments": 184
+    "points": 535,
+    "comments": 191
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -709,8 +889,8 @@
    "publishedAt": "2026-12-03T13:25:18.000Z",
    "hn": {
     "id": "50745275",
-    "points": 379,
-    "comments": 382
+    "points": 384,
+    "comments": 408
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -724,8 +904,8 @@
    "publishedAt": "2026-12-03T12:40:15.000Z",
    "hn": {
     "id": "50744748",
-    "points": 1270,
-    "comments": 804
+    "points": 1284,
+    "comments": 830
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -739,8 +919,8 @@
    "publishedAt": "2026-12-03T08:18:38.000Z",
    "hn": {
     "id": "50742477",
-    "points": 541,
-    "comments": 430
+    "points": 545,
+    "comments": 446
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
@@ -754,7 +934,7 @@
    "publishedAt": "2026-12-02T21:52:43.000Z",
    "hn": {
     "id": "50736864",
-    "points": 331,
+    "points": 333,
     "comments": 422
    },
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
@@ -767,7 +947,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T13:56:27.925Z",
-   "score": 56,
+   "score": 64,
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
@@ -778,7 +958,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T13:05:37.302Z",
-   "score": 18,
+   "score": 19,
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
@@ -789,7 +969,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T15:23:49.645Z",
-   "score": 20,
+   "score": 25,
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
@@ -800,7 +980,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T11:25:04.532Z",
-   "score": 24,
+   "score": 28,
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
@@ -885,8 +1065,8 @@
    "publishedAt": "2026-12-02T20:28:54.000Z",
    "hn": {
     "id": "50735572",
-    "points": 868,
-    "comments": 559
+    "points": 871,
+    "comments": 560
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -900,8 +1080,8 @@
    "publishedAt": "2026-12-02T19:24:41.000Z",
    "hn": {
     "id": "50734452",
-    "points": 1132,
-    "comments": 324
+    "points": 1142,
+    "comments": 331
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -915,8 +1095,8 @@
    "publishedAt": "2026-12-02T18:00:41.000Z",
    "hn": {
     "id": "50732864",
-    "points": 620,
-    "comments": 511
+    "points": 624,
+    "comments": 517
    },
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
@@ -1003,7 +1183,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T03:49:09.841Z",
-   "score": 41,
+   "score": 43,
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
