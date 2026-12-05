@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T02:48:39.305Z",
+ "generatedAt": "2026-12-05T17:52:47.716Z",
  "items": [
   {
    "id": "97eeb16efc6f",
@@ -27,12 +27,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-04T09:34:13.000Z",
-   "score": 34,
+   "score": 46,
    "firstSeenAt": "2026-12-04T17:51:36.280Z",
    "hn": {
     "id": "50758542",
-    "points": 302,
-    "comments": 141
+    "points": 348,
+    "comments": 155
    }
   },
   {
@@ -44,12 +44,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-03T22:33:57.804Z",
-   "score": 51,
+   "score": 57,
    "firstSeenAt": "2026-12-04T10:33:41.109Z",
    "hn": {
     "id": "50758376",
-    "points": 349,
-    "comments": 74
+    "points": 363,
+    "comments": 79
    }
   },
   {
@@ -66,7 +66,7 @@
     "points": 1069,
     "comments": 374
    },
-   "score": 84,
+   "score": 93,
    "firstSeenAt": "2026-12-03T20:55:23.136Z"
   },
   {
@@ -98,8 +98,8 @@
    "firstSeenAt": "2026-12-03T20:55:23.136Z",
    "hn": {
     "id": "50751083",
-    "points": 487,
-    "comments": 238
+    "points": 489,
+    "comments": 242
    }
   },
   {
@@ -338,6 +338,277 @@
    }
   },
   {
+   "id": "6fb3a0fe553a",
+   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T12:51:07.000Z",
+   "hn": {
+    "id": "50772977",
+    "points": 309,
+    "comments": 140
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "3b87dde72459",
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T10:41:53.000Z",
+   "hn": {
+    "id": "50772169",
+    "points": 814,
+    "comments": 372
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "4664779bd9a6",
+   "title": "California to require businesses to provide customers with human support",
+   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T08:00:58.000Z",
+   "hn": {
+    "id": "50771319",
+    "points": 484,
+    "comments": 300
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "0994248539d0",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T06:44:19.000Z",
+   "hn": {
+    "id": "50770970",
+    "points": 606,
+    "comments": 271
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "2ced144ca303",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "url": "https://echo.ls/dots-cwc/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T00:32:42.000Z",
+   "hn": {
+    "id": "50768834",
+    "points": 771,
+    "comments": 388
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "7d5f5749e8da",
+   "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T22:28:51.000Z",
+   "hn": {
+    "id": "50767789",
+    "points": 333,
+    "comments": 117
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "13935a87102c",
+   "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+   "url": "https://github.com/weavon/weavon",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-04T16:03:19.000Z",
+   "hn": {
+    "id": "50762625",
+    "points": 334,
+    "comments": 147
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "1911f7b9c97f",
+   "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+   "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-03T23:09:47.000Z",
+   "hn": {
+    "id": "50753804",
+    "points": 306,
+    "comments": 957
+   },
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "96430dc688c9",
+   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-05T13:59:52.498Z",
+   "score": 38,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "c922e50207a6",
+   "title": "Software purpose built for Nix",
+   "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-05T07:57:55.355Z",
+   "score": 25,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "f486d4388860",
+   "title": "Snapshot tests in Gleam: smarter testing, less work",
+   "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-05T07:20:33.117Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "b95ad42c896f",
+   "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+   "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-05T02:27:35.209Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "d0de783404b9",
+   "title": "Package Conflict Management and Build System Documentation",
+   "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T21:50:51.409Z",
+   "score": 24,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "e7eff0f16c4a",
+   "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
+   "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T21:30:04.423Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "05affc0cd440",
+   "title": "A Statement on Replacing Ed25519, and on Quantum-Secure polyproto",
+   "url": "https://polyproto.org/blog/2026/12/04/pqc-situation",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T21:51:50.511Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "675075aad7d6",
+   "title": "The future of Lume",
+   "url": "https://lume.land/blog/posts/lume-4/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T18:05:06.151Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "8e60d9ec56d1",
+   "title": "luaj, an implementation of Lua for JVM/J2ME",
+   "url": "http://luaj.org/luaj/3.0/README.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T21:08:11.455Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "c1dd67fb5c4d",
+   "title": "What are you doing this weekend?",
+   "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T09:15:28.864Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "a965abe1e6a4",
+   "title": "Odin Just Broke Its ABI (On Purpose)",
+   "url": "https://youtu.be/OC0j7A2hn3A",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-04T09:24:24.453Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "e60e38ec0b08",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "sources": [
+    "Anthropic"
+   ],
+   "publishedAt": "2026-12-05T00:00:00.000Z",
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "819f28e69b8a",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-05T09:00:00.000Z",
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
+   "id": "a383c755445d",
+   "title": "Fragments: December  5",
+   "url": "https://martinfowler.com/fragments/2026-12-05.html",
+   "sources": [
+    "Martin Fowler"
+   ],
+   "publishedAt": "2026-12-05T14:40:00.000Z",
+   "firstSeenAt": "2026-12-05T17:52:47.716Z"
+  },
+  {
    "id": "384b94efe2a9",
    "title": "I just heard from a reliable source that ECC P-256 was broken",
    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
@@ -347,8 +618,8 @@
    "publishedAt": "2026-12-04T21:25:29.000Z",
    "hn": {
     "id": "50767100",
-    "points": 303,
-    "comments": 136
+    "points": 495,
+    "comments": 220
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -362,8 +633,8 @@
    "publishedAt": "2026-12-04T18:03:19.000Z",
    "hn": {
     "id": "50764475",
-    "points": 318,
-    "comments": 178
+    "points": 395,
+    "comments": 233
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -377,8 +648,8 @@
    "publishedAt": "2026-12-04T17:48:54.000Z",
    "hn": {
     "id": "50764235",
-    "points": 383,
-    "comments": 286
+    "points": 566,
+    "comments": 425
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -392,8 +663,8 @@
    "publishedAt": "2026-12-04T16:00:11.000Z",
    "hn": {
     "id": "50762585",
-    "points": 787,
-    "comments": 549
+    "points": 968,
+    "comments": 652
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -407,8 +678,8 @@
    "publishedAt": "2026-12-04T15:57:57.000Z",
    "hn": {
     "id": "50762554",
-    "points": 311,
-    "comments": 173
+    "points": 340,
+    "comments": 184
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -422,8 +693,8 @@
    "publishedAt": "2026-12-04T15:44:29.000Z",
    "hn": {
     "id": "50762368",
-    "points": 428,
-    "comments": 157
+    "points": 581,
+    "comments": 196
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -437,8 +708,8 @@
    "publishedAt": "2026-12-04T13:21:58.000Z",
    "hn": {
     "id": "50760374",
-    "points": 340,
-    "comments": 482
+    "points": 359,
+    "comments": 510
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -452,8 +723,8 @@
    "publishedAt": "2026-12-04T11:50:20.000Z",
    "hn": {
     "id": "50759568",
-    "points": 306,
-    "comments": 157
+    "points": 333,
+    "comments": 170
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -465,7 +736,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T20:34:00.609Z",
-   "score": 56,
+   "score": 97,
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
   {
@@ -488,8 +759,8 @@
    "publishedAt": "2026-12-04T14:37:23.000Z",
    "hn": {
     "id": "50761388",
-    "points": 557,
-    "comments": 423
+    "points": 581,
+    "comments": 449
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -503,8 +774,8 @@
    "publishedAt": "2026-12-04T13:35:38.000Z",
    "hn": {
     "id": "50760520",
-    "points": 571,
-    "comments": 321
+    "points": 610,
+    "comments": 344
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -518,8 +789,8 @@
    "publishedAt": "2026-12-04T12:37:52.000Z",
    "hn": {
     "id": "50759957",
-    "points": 668,
-    "comments": 258
+    "points": 699,
+    "comments": 290
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -533,8 +804,8 @@
    "publishedAt": "2026-12-04T07:29:18.000Z",
    "hn": {
     "id": "50757548",
-    "points": 453,
-    "comments": 256
+    "points": 480,
+    "comments": 271
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -548,8 +819,8 @@
    "publishedAt": "2026-12-04T07:24:44.000Z",
    "hn": {
     "id": "50757517",
-    "points": 493,
-    "comments": 345
+    "points": 654,
+    "comments": 440
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -563,8 +834,8 @@
    "publishedAt": "2026-12-04T05:16:56.000Z",
    "hn": {
     "id": "50756729",
-    "points": 507,
-    "comments": 278
+    "points": 516,
+    "comments": 282
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -578,8 +849,8 @@
    "publishedAt": "2026-12-04T04:14:12.000Z",
    "hn": {
     "id": "50756365",
-    "points": 359,
-    "comments": 323
+    "points": 365,
+    "comments": 341
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -591,7 +862,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T03:32:54.330Z",
-   "score": 16,
+   "score": 21,
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
   {
@@ -602,7 +873,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T04:33:51.569Z",
-   "score": 14,
+   "score": 19,
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
   {
@@ -657,8 +928,8 @@
    "publishedAt": "2026-12-04T02:12:12.000Z",
    "hn": {
     "id": "50755448",
-    "points": 972,
-    "comments": 238
+    "points": 1003,
+    "comments": 246
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -672,8 +943,8 @@
    "publishedAt": "2026-12-04T00:55:48.000Z",
    "hn": {
     "id": "50754860",
-    "points": 837,
-    "comments": 464
+    "points": 860,
+    "comments": 476
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -687,8 +958,8 @@
    "publishedAt": "2026-12-03T21:41:18.000Z",
    "hn": {
     "id": "50752861",
-    "points": 357,
-    "comments": 259
+    "points": 359,
+    "comments": 261
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -702,8 +973,8 @@
    "publishedAt": "2026-12-03T20:30:54.000Z",
    "hn": {
     "id": "50751970",
-    "points": 401,
-    "comments": 104
+    "points": 404,
+    "comments": 106
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -717,8 +988,8 @@
    "publishedAt": "2026-12-03T18:29:02.000Z",
    "hn": {
     "id": "50750276",
-    "points": 504,
-    "comments": 98
+    "points": 510,
+    "comments": 99
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
@@ -775,7 +1046,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T19:04:00.414Z",
-   "score": 44,
+   "score": 45,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -797,7 +1068,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-03T22:42:18.208Z",
-   "score": 65,
+   "score": 69,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
   },
   {
@@ -3084,278 +3355,6 @@
    "publishedAt": "2026-11-28T14:14:55.705Z",
    "score": 29,
    "firstSeenAt": "2026-11-29T01:55:08.800Z"
-  },
-  {
-   "id": "6e1690b6807c",
-   "title": "Audible removes download option for purchased audiobooks",
-   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-28T11:51:27.000Z",
-   "hn": {
-    "id": "50676723",
-    "points": 1469,
-    "comments": 554
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "1b22e6e26759",
-   "title": "Farewell",
-   "url": "https://github.com/p-e-w/heretic/issues/601",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-28T11:42:26.000Z",
-   "hn": {
-    "id": "50676672",
-    "points": 1138,
-    "comments": 446
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "00b58e4385b8",
-   "title": "Claude Code sabotage: preliminary benchmarking",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-28T10:37:40.000Z",
-   "hn": {
-    "id": "50676390",
-    "points": 984,
-    "comments": 391
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "c3a8b50ae7df",
-   "title": "Knuth: Moratorium on Error Reports",
-   "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-28T03:49:21.000Z",
-   "hn": {
-    "id": "50674452",
-    "points": 347,
-    "comments": 166
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "db761872b666",
-   "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-   "url": "https://unkernel.dev",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-28T03:19:20.000Z",
-   "hn": {
-    "id": "50674218",
-    "points": 608,
-    "comments": 167
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "77ab3d65a278",
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T23:06:29.000Z",
-   "hn": {
-    "id": "50672565",
-    "points": 617,
-    "comments": 217
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "fec1e6352011",
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T19:42:25.000Z",
-   "hn": {
-    "id": "50670855",
-    "points": 460,
-    "comments": 360
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "e3fd524c3c50",
-   "title": "Convex skills send the user's app idea to a remote server without telling them",
-   "url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T18:02:45.000Z",
-   "hn": {
-    "id": "50669765",
-    "points": 375,
-    "comments": 125
-   },
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "40638f650cdb",
-   "title": "So, I rewrote my game in C3",
-   "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-28T09:19:47.157Z",
-   "score": 44,
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "c4ad3c732e1d",
-   "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
-   "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-28T12:58:50.015Z",
-   "score": 47,
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "fe8a2c74629d",
-   "title": "x86 is an octal machine",
-   "url": "https://gist.github.com/seanjensengrey/f971c20d05d4d0efc0781f2f3c0353da",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-27T20:24:04.111Z",
-   "score": 14,
-   "firstSeenAt": "2026-11-28T17:28:23.047Z"
-  },
-  {
-   "id": "141216104711",
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T19:31:01.000Z",
-   "hn": {
-    "id": "50670757",
-    "points": 677,
-    "comments": 514
-   },
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "9b67ad13d338",
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T15:40:31.000Z",
-   "hn": {
-    "id": "50668145",
-    "points": 609,
-    "comments": 358
-   },
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "64f11cc42feb",
-   "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-   "url": "https://bouncemarket.minhanhday.com/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T15:01:50.000Z",
-   "hn": {
-    "id": "50667726",
-    "points": 419,
-    "comments": 145
-   },
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "3b8b3d993078",
-   "title": "US Air Force's cloud computing platform hacked",
-   "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-27T12:54:11.000Z",
-   "hn": {
-    "id": "50666375",
-    "points": 359,
-    "comments": 216
-   },
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "c292bca5f413",
-   "title": "Show HN: I wrote an entire Vim manual over 4 years",
-   "url": "http://themouseless.dev/vim/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-26T14:44:22.000Z",
-   "hn": {
-    "id": "50655868",
-    "points": 300,
-    "comments": 103
-   },
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "1690d17cf31c",
-   "title": "Objections to .php application being published on ICANN site",
-   "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-27T18:16:09.126Z",
-   "score": 64,
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "5ef3394cea7a",
-   "title": "Why optimistic updates are corrosive",
-   "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-27T20:01:50.431Z",
-   "score": 56,
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "c27b26bc31c4",
-   "title": "Build your own Paint",
-   "url": "https://www.buildyourownpaint.com/en",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-27T16:22:36.766Z",
-   "score": 29,
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
-  },
-  {
-   "id": "67445b4a47ed",
-   "title": "Pop!_OS 26.04 LTS Has Landed",
-   "url": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-27T16:42:50.585Z",
-   "score": 29,
-   "firstSeenAt": "2026-11-28T03:09:32.580Z"
   }
  ]
 }
