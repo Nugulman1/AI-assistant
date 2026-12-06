@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:52:47.716Z",
+ "generatedAt": "2026-12-06T02:09:39.715Z",
  "items": [
   {
    "id": "97eeb16efc6f",
@@ -19,6 +19,22 @@
    "firstSeenAt": "2026-12-03T11:14:31.861Z"
   },
   {
+   "id": "e60e38ec0b08",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "sources": [
+    "Anthropic",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T00:00:00.000Z",
+   "firstSeenAt": "2026-12-05T17:52:47.716Z",
+   "hn": {
+    "id": "50775641",
+    "points": 916,
+    "comments": 663
+   }
+  },
+  {
    "id": "9804100d2542",
    "title": "An OS with no threads - The Actor Model",
    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
@@ -27,11 +43,11 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-04T09:34:13.000Z",
-   "score": 46,
+   "score": 50,
    "firstSeenAt": "2026-12-04T17:51:36.280Z",
    "hn": {
     "id": "50758542",
-    "points": 348,
+    "points": 353,
     "comments": 155
    }
   },
@@ -48,8 +64,8 @@
    "firstSeenAt": "2026-12-04T10:33:41.109Z",
    "hn": {
     "id": "50758376",
-    "points": 363,
-    "comments": 79
+    "points": 365,
+    "comments": 81
    }
   },
   {
@@ -305,37 +321,45 @@
    "firstSeenAt": "2026-11-30T02:31:45.227Z"
   },
   {
-   "id": "51e0eb9f7901",
-   "title": "Moratorium",
-   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "id": "5e0b8e738453",
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
    "sources": [
-    "Hacker News",
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-28T03:49:21.000Z",
-   "hn": {
-    "id": "50674452",
-    "points": 611,
-    "comments": 407
-   },
-   "score": 93,
-   "firstSeenAt": "2026-11-29T01:55:08.800Z"
-  },
-  {
-   "id": "71c7aad5f1d4",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "sources": [
-    "Simon Willison",
     "Hacker News"
    ],
-   "publishedAt": "2026-11-28T17:45:40.000Z",
-   "firstSeenAt": "2026-11-29T01:55:08.800Z",
+   "publishedAt": "2026-12-05T15:38:36.000Z",
    "hn": {
-    "id": "50724017",
-    "points": 459,
-    "comments": 200
-   }
+    "id": "50774578",
+    "points": 329,
+    "comments": 119
+   },
+   "firstSeenAt": "2026-12-06T02:09:39.715Z"
+  },
+  {
+   "id": "25d5d3cfc24c",
+   "title": "FreeHand",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-05T05:29:40.000Z",
+   "hn": {
+    "id": "50770612",
+    "points": 390,
+    "comments": 183
+   },
+   "firstSeenAt": "2026-12-06T02:09:39.715Z"
+  },
+  {
+   "id": "d375934fcf93",
+   "title": "Minisign 2 is here",
+   "url": "https://00f.net/2026/12/04/minisign2/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-05T21:49:17.145Z",
+   "score": 27,
+   "firstSeenAt": "2026-12-06T02:09:39.715Z"
   },
   {
    "id": "6fb3a0fe553a",
@@ -347,8 +371,8 @@
    "publishedAt": "2026-12-05T12:51:07.000Z",
    "hn": {
     "id": "50772977",
-    "points": 309,
-    "comments": 140
+    "points": 553,
+    "comments": 282
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -362,8 +386,8 @@
    "publishedAt": "2026-12-05T10:41:53.000Z",
    "hn": {
     "id": "50772169",
-    "points": 814,
-    "comments": 372
+    "points": 1039,
+    "comments": 441
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -377,8 +401,8 @@
    "publishedAt": "2026-12-05T08:00:58.000Z",
    "hn": {
     "id": "50771319",
-    "points": 484,
-    "comments": 300
+    "points": 646,
+    "comments": 377
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -392,8 +416,8 @@
    "publishedAt": "2026-12-05T06:44:19.000Z",
    "hn": {
     "id": "50770970",
-    "points": 606,
-    "comments": 271
+    "points": 808,
+    "comments": 431
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -407,8 +431,8 @@
    "publishedAt": "2026-12-05T00:32:42.000Z",
    "hn": {
     "id": "50768834",
-    "points": 771,
-    "comments": 388
+    "points": 797,
+    "comments": 411
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -422,8 +446,8 @@
    "publishedAt": "2026-12-04T22:28:51.000Z",
    "hn": {
     "id": "50767789",
-    "points": 333,
-    "comments": 117
+    "points": 346,
+    "comments": 120
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -437,8 +461,8 @@
    "publishedAt": "2026-12-04T16:03:19.000Z",
    "hn": {
     "id": "50762625",
-    "points": 334,
-    "comments": 147
+    "points": 341,
+    "comments": 159
    },
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
@@ -465,7 +489,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-05T13:59:52.498Z",
-   "score": 38,
+   "score": 74,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -476,7 +500,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-05T07:57:55.355Z",
-   "score": 25,
+   "score": 31,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -487,7 +511,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-05T07:20:33.117Z",
-   "score": 18,
+   "score": 28,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -498,7 +522,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-05T02:27:35.209Z",
-   "score": 14,
+   "score": 21,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -509,7 +533,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T21:50:51.409Z",
-   "score": 24,
+   "score": 26,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -520,7 +544,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T21:30:04.423Z",
-   "score": 10,
+   "score": 13,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -553,7 +577,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T21:08:11.455Z",
-   "score": 11,
+   "score": 16,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -575,17 +599,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-04T09:24:24.453Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-05T17:52:47.716Z"
-  },
-  {
-   "id": "e60e38ec0b08",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "sources": [
-    "Anthropic"
-   ],
-   "publishedAt": "2026-12-05T00:00:00.000Z",
+   "score": 16,
    "firstSeenAt": "2026-12-05T17:52:47.716Z"
   },
   {
@@ -618,8 +632,8 @@
    "publishedAt": "2026-12-04T21:25:29.000Z",
    "hn": {
     "id": "50767100",
-    "points": 495,
-    "comments": 220
+    "points": 506,
+    "comments": 228
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -633,8 +647,8 @@
    "publishedAt": "2026-12-04T18:03:19.000Z",
    "hn": {
     "id": "50764475",
-    "points": 395,
-    "comments": 233
+    "points": 402,
+    "comments": 237
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -648,8 +662,8 @@
    "publishedAt": "2026-12-04T17:48:54.000Z",
    "hn": {
     "id": "50764235",
-    "points": 566,
-    "comments": 425
+    "points": 582,
+    "comments": 457
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -663,8 +677,8 @@
    "publishedAt": "2026-12-04T16:00:11.000Z",
    "hn": {
     "id": "50762585",
-    "points": 968,
-    "comments": 652
+    "points": 982,
+    "comments": 671
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -678,8 +692,8 @@
    "publishedAt": "2026-12-04T15:57:57.000Z",
    "hn": {
     "id": "50762554",
-    "points": 340,
-    "comments": 184
+    "points": 342,
+    "comments": 188
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -693,8 +707,8 @@
    "publishedAt": "2026-12-04T15:44:29.000Z",
    "hn": {
     "id": "50762368",
-    "points": 581,
-    "comments": 196
+    "points": 588,
+    "comments": 202
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -708,8 +722,8 @@
    "publishedAt": "2026-12-04T13:21:58.000Z",
    "hn": {
     "id": "50760374",
-    "points": 359,
-    "comments": 510
+    "points": 361,
+    "comments": 515
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -723,8 +737,8 @@
    "publishedAt": "2026-12-04T11:50:20.000Z",
    "hn": {
     "id": "50759568",
-    "points": 333,
-    "comments": 170
+    "points": 335,
+    "comments": 172
    },
    "firstSeenAt": "2026-12-05T02:48:39.305Z"
   },
@@ -759,8 +773,8 @@
    "publishedAt": "2026-12-04T14:37:23.000Z",
    "hn": {
     "id": "50761388",
-    "points": 581,
-    "comments": 449
+    "points": 584,
+    "comments": 458
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -774,8 +788,8 @@
    "publishedAt": "2026-12-04T13:35:38.000Z",
    "hn": {
     "id": "50760520",
-    "points": 610,
-    "comments": 344
+    "points": 612,
+    "comments": 349
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -789,8 +803,8 @@
    "publishedAt": "2026-12-04T12:37:52.000Z",
    "hn": {
     "id": "50759957",
-    "points": 699,
-    "comments": 290
+    "points": 706,
+    "comments": 293
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -804,8 +818,8 @@
    "publishedAt": "2026-12-04T07:29:18.000Z",
    "hn": {
     "id": "50757548",
-    "points": 480,
-    "comments": 271
+    "points": 486,
+    "comments": 272
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -819,8 +833,8 @@
    "publishedAt": "2026-12-04T07:24:44.000Z",
    "hn": {
     "id": "50757517",
-    "points": 654,
-    "comments": 440
+    "points": 689,
+    "comments": 468
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -834,8 +848,8 @@
    "publishedAt": "2026-12-04T05:16:56.000Z",
    "hn": {
     "id": "50756729",
-    "points": 516,
-    "comments": 282
+    "points": 521,
+    "comments": 284
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -849,8 +863,8 @@
    "publishedAt": "2026-12-04T04:14:12.000Z",
    "hn": {
     "id": "50756365",
-    "points": 365,
-    "comments": 341
+    "points": 371,
+    "comments": 346
    },
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
   },
@@ -928,7 +942,7 @@
    "publishedAt": "2026-12-04T02:12:12.000Z",
    "hn": {
     "id": "50755448",
-    "points": 1003,
+    "points": 1017,
     "comments": 246
    },
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
@@ -3318,43 +3332,6 @@
    "publishedAt": "2026-11-28T16:00:29.415Z",
    "score": 11,
    "firstSeenAt": "2026-11-29T17:38:19.176Z"
-  },
-  {
-   "id": "f222dfc6f0d8",
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-11-28T15:55:54.000Z",
-   "hn": {
-    "id": "50678901",
-    "points": 1020,
-    "comments": 400
-   },
-   "firstSeenAt": "2026-11-29T01:55:08.800Z"
-  },
-  {
-   "id": "2734db335d86",
-   "title": "Atari Homebrew Awards Cancelled",
-   "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-28T15:50:53.770Z",
-   "score": 72,
-   "firstSeenAt": "2026-11-29T01:55:08.800Z"
-  },
-  {
-   "id": "8ee6fa50f0e4",
-   "title": "Optimistic Update vs. Immediate Intent",
-   "url": "https://romshark.github.io/ux-immediate-intent/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-11-28T14:14:55.705Z",
-   "score": 29,
-   "firstSeenAt": "2026-11-29T01:55:08.800Z"
   }
  ]
 }
