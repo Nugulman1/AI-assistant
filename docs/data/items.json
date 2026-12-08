@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T22:43:03.944Z",
+ "generatedAt": "2026-12-08T07:01:05.566Z",
  "items": [
   {
    "id": "97eeb16efc6f",
@@ -33,7 +33,7 @@
     "comments": 223
    },
    "firstSeenAt": "2026-12-06T17:46:10.322Z",
-   "score": 30
+   "score": 32
   },
   {
    "id": "e60e38ec0b08",
@@ -237,6 +237,210 @@
    "firstSeenAt": "2026-12-01T09:46:17.222Z"
   },
   {
+   "id": "80c9984d9231",
+   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T21:06:26.000Z",
+   "hn": {
+    "id": "50800677",
+    "points": 548,
+    "comments": 123
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "a309e17eedca",
+   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T19:49:54.000Z",
+   "hn": {
+    "id": "50799662",
+    "points": 334,
+    "comments": 100
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "86eb71a1d8c1",
+   "title": "Ask HN: Is learning a waste of time?",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T17:37:36.000Z",
+   "hn": {
+    "id": "50797973",
+    "points": 563,
+    "comments": 491
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "54e6ee77c4ab",
+   "title": "Small acts of kindness matter more than you think (2023)",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T16:44:34.000Z",
+   "hn": {
+    "id": "50797321",
+    "points": 340,
+    "comments": 202
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "b1a40cbb3012",
+   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+   "url": "https://www.int08h.com/post/p-256-obituary/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T13:02:00.000Z",
+   "hn": {
+    "id": "50794739",
+    "points": 436,
+    "comments": 161
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "aeba406b47f2",
+   "title": "Tesla and SpaceX end talks over merger",
+   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T12:12:10.000Z",
+   "hn": {
+    "id": "50794287",
+    "points": 341,
+    "comments": 565
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "089123843809",
+   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+   "url": "https://wasmdroid.dev/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-07T09:06:27.000Z",
+   "hn": {
+    "id": "50792971",
+    "points": 312,
+    "comments": 68
+   },
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "8727ab5949e2",
+   "title": "Finding a zero-day RCE in Zoom's custom video codec",
+   "url": "https://mrbruh.com/zoom/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-08T01:29:41.116Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "9ff8b14adef3",
+   "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+   "url": "https://agus.red/writeups/tcp-port-hijack/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-07T22:03:33.565Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "c90bbbf7f4b6",
+   "title": "How to Stop Generic Type Explosion in Rust",
+   "url": "https://edvong.com/stop-generic-type-explosion/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-07T20:28:11.811Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "2b08caacd9ad",
+   "title": "If you use Tokio, you should override the default allocator",
+   "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-07T22:33:54.395Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "9ccc705138b7",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "url": "https://huggingface.co/papers/2612.11222",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-06T19:00:00.000Z",
+   "score": 45,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "1a5d355e23f3",
+   "title": "Nanolize Code with Agents",
+   "url": "https://huggingface.co/papers/2612.10354",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-06T19:00:00.000Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "193b0984a935",
+   "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+   "url": "https://huggingface.co/papers/2612.10531",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-06T19:00:00.000Z",
+   "score": 8,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "b7b25d6dbeb2",
+   "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+   "url": "https://huggingface.co/papers/2612.10424",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-06T19:00:00.000Z",
+   "score": 4,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
+   "id": "ad98431ea3f3",
+   "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
+   "url": "https://huggingface.co/papers/2612.11034",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-06T19:00:00.000Z",
+   "score": 3,
+   "firstSeenAt": "2026-12-08T07:01:05.566Z"
+  },
+  {
    "id": "067366d28532",
    "title": "Thank You HN: Six Years of Mathematics",
    "url": "https://news.ycombinator.com/item?id=50798828",
@@ -246,8 +450,8 @@
    "publishedAt": "2026-12-07T18:46:09.000Z",
    "hn": {
     "id": "50798828",
-    "points": 467,
-    "comments": 64
+    "points": 870,
+    "comments": 92
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -261,8 +465,8 @@
    "publishedAt": "2026-12-07T17:00:54.000Z",
    "hn": {
     "id": "50797510",
-    "points": 348,
-    "comments": 219
+    "points": 522,
+    "comments": 292
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -276,8 +480,8 @@
    "publishedAt": "2026-12-07T14:32:15.000Z",
    "hn": {
     "id": "50795676",
-    "points": 679,
-    "comments": 136
+    "points": 726,
+    "comments": 146
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -291,8 +495,8 @@
    "publishedAt": "2026-12-07T14:06:55.000Z",
    "hn": {
     "id": "50795410",
-    "points": 492,
-    "comments": 147
+    "points": 546,
+    "comments": 161
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -306,8 +510,8 @@
    "publishedAt": "2026-12-07T11:35:17.000Z",
    "hn": {
     "id": "50793983",
-    "points": 500,
-    "comments": 136
+    "points": 546,
+    "comments": 148
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -321,8 +525,8 @@
    "publishedAt": "2026-12-07T10:46:20.000Z",
    "hn": {
     "id": "50793627",
-    "points": 470,
-    "comments": 163
+    "points": 536,
+    "comments": 175
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -336,8 +540,8 @@
    "publishedAt": "2026-12-07T08:43:46.000Z",
    "hn": {
     "id": "50792816",
-    "points": 440,
-    "comments": 372
+    "points": 543,
+    "comments": 436
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -351,7 +555,7 @@
    "publishedAt": "2026-12-07T03:41:28.000Z",
    "hn": {
     "id": "50790743",
-    "points": 683,
+    "points": 699,
     "comments": 151
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
@@ -366,8 +570,8 @@
    "publishedAt": "2026-12-07T03:31:52.000Z",
    "hn": {
     "id": "50790663",
-    "points": 313,
-    "comments": 213
+    "points": 327,
+    "comments": 220
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -381,8 +585,8 @@
    "publishedAt": "2026-12-07T01:58:58.000Z",
    "hn": {
     "id": "50790089",
-    "points": 484,
-    "comments": 335
+    "points": 493,
+    "comments": 354
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -396,8 +600,8 @@
    "publishedAt": "2026-12-06T22:53:09.000Z",
    "hn": {
     "id": "50788769",
-    "points": 570,
-    "comments": 162
+    "points": 585,
+    "comments": 163
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -411,8 +615,8 @@
    "publishedAt": "2026-12-06T22:32:45.000Z",
    "hn": {
     "id": "50788570",
-    "points": 304,
-    "comments": 122
+    "points": 307,
+    "comments": 133
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -426,8 +630,8 @@
    "publishedAt": "2026-12-06T20:29:13.000Z",
    "hn": {
     "id": "50787397",
-    "points": 471,
-    "comments": 486
+    "points": 475,
+    "comments": 497
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -441,7 +645,7 @@
    "publishedAt": "2026-12-06T14:28:54.000Z",
    "hn": {
     "id": "50784058",
-    "points": 326,
+    "points": 328,
     "comments": 213
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
@@ -456,8 +660,8 @@
    "publishedAt": "2026-12-06T07:53:47.000Z",
    "hn": {
     "id": "50781892",
-    "points": 417,
-    "comments": 173
+    "points": 425,
+    "comments": 175
    },
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
@@ -469,7 +673,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T13:32:28.079Z",
-   "score": 40,
+   "score": 49,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -491,7 +695,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T15:58:54.507Z",
-   "score": 13,
+   "score": 23,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -502,7 +706,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T13:58:27.076Z",
-   "score": 15,
+   "score": 22,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -513,7 +717,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T12:34:03.756Z",
-   "score": 16,
+   "score": 17,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -524,7 +728,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T16:25:49.042Z",
-   "score": 16,
+   "score": 26,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -535,7 +739,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T11:58:00.687Z",
-   "score": 16,
+   "score": 17,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -546,7 +750,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T17:28:30.984Z",
-   "score": 10,
+   "score": 16,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -557,7 +761,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T14:08:49.717Z",
-   "score": 12,
+   "score": 15,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -568,7 +772,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-07T08:50:45.271Z",
-   "score": 10,
+   "score": 11,
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
   },
   {
@@ -622,8 +826,8 @@
    "publishedAt": "2026-12-06T20:21:36.000Z",
    "hn": {
     "id": "50787332",
-    "points": 737,
-    "comments": 411
+    "points": 749,
+    "comments": 423
    },
    "firstSeenAt": "2026-12-07T02:20:27.124Z"
   },
@@ -637,7 +841,7 @@
    "publishedAt": "2026-12-06T16:20:37.000Z",
    "hn": {
     "id": "50785014",
-    "points": 614,
+    "points": 620,
     "comments": 103
    },
    "firstSeenAt": "2026-12-07T02:20:27.124Z"
@@ -652,7 +856,7 @@
    "publishedAt": "2026-12-06T14:46:23.000Z",
    "hn": {
     "id": "50784182",
-    "points": 358,
+    "points": 359,
     "comments": 199
    },
    "firstSeenAt": "2026-12-07T02:20:27.124Z"
@@ -706,7 +910,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-06T18:51:47.684Z",
-   "score": 24,
+   "score": 28,
    "firstSeenAt": "2026-12-07T02:20:27.124Z"
   },
   {
@@ -752,8 +956,8 @@
    "publishedAt": "2026-12-06T16:04:41.000Z",
    "hn": {
     "id": "50784883",
-    "points": 969,
-    "comments": 339
+    "points": 974,
+    "comments": 341
    },
    "firstSeenAt": "2026-12-06T17:46:10.322Z"
   },
@@ -767,8 +971,8 @@
    "publishedAt": "2026-12-06T13:36:11.000Z",
    "hn": {
     "id": "50783703",
-    "points": 1081,
-    "comments": 348
+    "points": 1106,
+    "comments": 350
    },
    "firstSeenAt": "2026-12-06T17:46:10.322Z"
   },
@@ -782,8 +986,8 @@
    "publishedAt": "2026-12-06T12:32:50.000Z",
    "hn": {
     "id": "50783316",
-    "points": 624,
-    "comments": 488
+    "points": 630,
+    "comments": 493
    },
    "firstSeenAt": "2026-12-06T17:46:10.322Z"
   },
