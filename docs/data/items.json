@@ -1,22 +1,23 @@
 {
- "generatedAt": "2026-12-10T09:15:56.531Z",
+ "generatedAt": "2026-12-11T02:29:28.404Z",
  "items": [
   {
-   "id": "97eeb16efc6f",
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+   "id": "b853306c1109",
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
    "sources": [
     "Hacker News",
-    "Anthropic",
-    "OpenAI"
+    "Lobsters",
+    "Cloudflare"
    ],
-   "publishedAt": "2026-12-02T00:00:00.000Z",
+   "publishedAt": "2026-12-10T10:00:00.000Z",
    "hn": {
-    "id": "50740554",
-    "points": 470,
-    "comments": 437
+    "id": "50836021",
+    "points": 1114,
+    "comments": 671
    },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
+   "score": 67,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
    "id": "c4d12c020c93",
@@ -48,8 +49,8 @@
    "firstSeenAt": "2026-12-09T05:23:31.656Z",
    "hn": {
     "id": "50818064",
-    "points": 761,
-    "comments": 212
+    "points": 770,
+    "comments": 219
    }
   },
   {
@@ -137,88 +138,482 @@
    }
   },
   {
-   "id": "82167a400b8f",
-   "title": "Rex is now available to everyone",
-   "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "id": "0f31b85f44ff",
+   "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+   "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
    "sources": [
-    "Hacker News",
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T17:20:53.000Z",
-   "hn": {
-    "id": "50749139",
-    "points": 1069,
-    "comments": 374
-   },
-   "score": 93,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "81b772761ea6",
-   "title": "Cloudflare will be fully post-quantum in 2027",
-   "url": "https://blog.cloudflare.com/project-quantum-leap/",
-   "sources": [
-    "Hacker News",
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-03T12:13:29.000Z",
-   "hn": {
-    "id": "50744609",
-    "points": 910,
-    "comments": 459
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "c52c004cbf08",
-   "title": "NixOS 26.11 released",
-   "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-   "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-03T10:40:52.680Z",
-   "score": 96,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z",
+   "publishedAt": "2026-12-10T20:38:34.000Z",
    "hn": {
-    "id": "50751083",
-    "points": 489,
+    "id": "50844068",
+    "points": 325,
+    "comments": 226
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "a11d57f90ec8",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T20:13:06.000Z",
+   "hn": {
+    "id": "50843712",
+    "points": 418,
+    "comments": 249
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "073a55148079",
+   "title": "Attention really is all you need",
+   "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T20:01:47.000Z",
+   "hn": {
+    "id": "50843521",
+    "points": 353,
+    "comments": 144
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "0f691af3a4e7",
+   "title": "Worst Car Rental Ever",
+   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T19:44:36.000Z",
+   "hn": {
+    "id": "50843242",
+    "points": 570,
+    "comments": 333
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "5aae65ec6604",
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T19:11:45.000Z",
+   "hn": {
+    "id": "50842707",
+    "points": 332,
+    "comments": 194
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "3f23e713a14f",
+   "title": "Evangelion UI",
+   "url": "https://www.ff.bio/ui/evangelion",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T18:28:53.000Z",
+   "hn": {
+    "id": "50842081",
+    "points": 315,
+    "comments": 68
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "341e65405cb8",
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T18:25:25.000Z",
+   "hn": {
+    "id": "50842022",
+    "points": 426,
+    "comments": 307
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "943cb21e642c",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T17:17:34.000Z",
+   "hn": {
+    "id": "50841026",
+    "points": 422,
     "comments": 242
-   }
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
-   "id": "902bface9520",
-   "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-   "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+   "id": "c75683e9a058",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
    "sources": [
-    "Hacker News",
-    "Lobsters"
+    "Hacker News"
    ],
-   "publishedAt": "2026-12-02T21:26:00.000Z",
+   "publishedAt": "2026-12-10T12:50:21.000Z",
    "hn": {
-    "id": "50736464",
-    "points": 991,
-    "comments": 232
+    "id": "50837516",
+    "points": 661,
+    "comments": 91
    },
-   "score": 87,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
-   "id": "95176dd43e06",
-   "title": "NSA advises immediate transition to post-quantum cryptography",
-   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "id": "9f60b26a6115",
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
    "sources": [
-    "Hacker News",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T12:11:35.000Z",
+   "hn": {
+    "id": "50837118",
+    "points": 2915,
+    "comments": 809
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "2d27ae476440",
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "url": "https://maccus.fr/en/theta-danish-social-network/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T11:14:54.000Z",
+   "hn": {
+    "id": "50836606",
+    "points": 876,
+    "comments": 380
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "c90ae25b73dd",
+   "title": "Run iOS 27 as an App on Android",
+   "url": "https://github.com/tiann/iDroid",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T04:39:10.000Z",
+   "hn": {
+    "id": "50833569",
+    "points": 504,
+    "comments": 177
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "e48dacd50913",
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "url": "https://github.com/facebookresearch/universal-brain",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T02:39:35.000Z",
+   "hn": {
+    "id": "50832741",
+    "points": 330,
+    "comments": 221
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "d702308f2c8c",
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-09T21:12:15.000Z",
+   "hn": {
+    "id": "50828924",
+    "points": 325,
+    "comments": 75
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "0032c2ba63d6",
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-09T21:03:04.000Z",
+   "hn": {
+    "id": "50828804",
+    "points": 338,
+    "comments": 135
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "df6d8bf44270",
+   "title": "libexpat and Sorona.xyz are not on the same team",
+   "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+   "sources": [
     "Lobsters"
    ],
-   "publishedAt": "2026-12-02T15:52:27.000Z",
-   "hn": {
-    "id": "50730738",
-    "points": 2736,
-    "comments": 1288
-   },
-   "score": 180,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
+   "publishedAt": "2026-12-10T13:45:45.169Z",
+   "score": 58,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "1e19fa1fa479",
+   "title": "The x86-64 levels do not match the hardware",
+   "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T17:56:27.024Z",
+   "score": 39,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "627f786c2da6",
+   "title": "A 10x faster Hebrew Date algorithm",
+   "url": "https://www.benjoffe.com/fast-hebrew-date",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T21:14:46.552Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "644e0946d882",
+   "title": "nix quiz",
+   "url": "https://figsoda.github.io/nix-quiz/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T17:21:09.598Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "a60e0ad801cb",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T15:16:49.271Z",
+   "score": 36,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "e264b91ffb5b",
+   "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+   "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T19:51:39.816Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "8b71091291a1",
+   "title": "VAGUE Desktop Project",
+   "url": "https://vague-desktop.org/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T21:43:13.803Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "4219e93e822c",
+   "title": "Rebuild What, Exactly?",
+   "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T11:42:37.238Z",
+   "score": 31,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "d8355e5e9324",
+   "title": "Formal verification of Elixir's set-theoretic types",
+   "url": "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T12:14:16.053Z",
+   "score": 32,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "0df8d5501bc1",
+   "title": "Post-quantum MLS",
+   "url": "https://blog.phoenixrd.com/post-quantum-mls/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T16:48:06.490Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "0d82f49dcbda",
+   "title": "GPUI Has Its Own Repository",
+   "url": "https://zed.dev/blog/gpui-own-repository",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T09:30:05.004Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "2f6c2fc6bf6d",
+   "title": "PEP 440 Specifiers: A messy abstraction that took >11 years to implement correctly",
+   "url": "https://notatallshaw.dev/specifiers/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T08:14:55.298Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "e2f3db30a67d",
+   "title": "Why Nobody Made C Memory Safe, Until Now",
+   "url": "https://www.youtube.com/watch?v=_SGloEchcog",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T06:22:26.081Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "27d1cb96a513",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "sources": [
+    "Anthropic"
+   ],
+   "publishedAt": "2026-12-10T00:00:00.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "6038bf24f14a",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-10T15:00:00.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "26704865ba4f",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-10T14:00:00.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "869e6acd58c4",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-10T12:00:00.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "f21ee4ef23ad",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-10T08:00:00.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "2ec9060bd953",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-10T17:06:40.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "309d0c9ecfc1",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-10T13:59:25.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "cee4318db08c",
+   "title": "[$] Progress in the slow removal of high memory",
+   "url": "https://lwn.net/Articles/1111617/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-10T15:17:05.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "49ee4bdd34c7",
+   "title": "What we learned from scaling Git to 40 million repos in 3 months",
+   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+   "sources": [
+    "Cloudflare"
+   ],
+   "publishedAt": "2026-12-10T14:02:57.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "63e9e8b4aa4e",
+   "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+   "sources": [
+    "Cloudflare"
+   ],
+   "publishedAt": "2026-12-10T14:00:00.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "35ec53f6a662",
+   "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+   "sources": [
+    "Pragmatic Engineer"
+   ],
+   "publishedAt": "2026-12-10T17:36:16.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
    "id": "1eeca6e0621d",
@@ -230,8 +625,8 @@
    "publishedAt": "2026-12-10T04:24:35.000Z",
    "hn": {
     "id": "50833479",
-    "points": 323,
-    "comments": 212
+    "points": 422,
+    "comments": 331
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -245,8 +640,8 @@
    "publishedAt": "2026-12-09T21:29:44.000Z",
    "hn": {
     "id": "50829167",
-    "points": 414,
-    "comments": 198
+    "points": 584,
+    "comments": 295
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -260,8 +655,8 @@
    "publishedAt": "2026-12-09T21:16:45.000Z",
    "hn": {
     "id": "50828982",
-    "points": 585,
-    "comments": 281
+    "points": 731,
+    "comments": 355
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -275,8 +670,8 @@
    "publishedAt": "2026-12-09T18:24:12.000Z",
    "hn": {
     "id": "50826435",
-    "points": 417,
-    "comments": 142
+    "points": 451,
+    "comments": 154
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -290,8 +685,8 @@
    "publishedAt": "2026-12-09T10:29:58.000Z",
    "hn": {
     "id": "50820868",
-    "points": 360,
-    "comments": 226
+    "points": 411,
+    "comments": 243
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -318,7 +713,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T04:19:40.871Z",
-   "score": 11,
+   "score": 26,
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
   {
@@ -351,7 +746,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-09T22:17:42.680Z",
-   "score": 11,
+   "score": 19,
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
   {
@@ -440,8 +835,8 @@
    "publishedAt": "2026-12-09T19:55:07.000Z",
    "hn": {
     "id": "50827884",
-    "points": 559,
-    "comments": 215
+    "points": 647,
+    "comments": 275
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -455,8 +850,8 @@
    "publishedAt": "2026-12-09T18:43:50.000Z",
    "hn": {
     "id": "50826766",
-    "points": 943,
-    "comments": 519
+    "points": 1126,
+    "comments": 653
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -470,8 +865,8 @@
    "publishedAt": "2026-12-09T18:16:47.000Z",
    "hn": {
     "id": "50826306",
-    "points": 1052,
-    "comments": 414
+    "points": 1274,
+    "comments": 532
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -485,8 +880,8 @@
    "publishedAt": "2026-12-09T17:39:04.000Z",
    "hn": {
     "id": "50825765",
-    "points": 523,
-    "comments": 367
+    "points": 551,
+    "comments": 379
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -500,8 +895,8 @@
    "publishedAt": "2026-12-09T17:01:47.000Z",
    "hn": {
     "id": "50825254",
-    "points": 463,
-    "comments": 159
+    "points": 494,
+    "comments": 186
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -515,8 +910,8 @@
    "publishedAt": "2026-12-09T14:59:58.000Z",
    "hn": {
     "id": "50823377",
-    "points": 547,
-    "comments": 177
+    "points": 596,
+    "comments": 197
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -530,8 +925,8 @@
    "publishedAt": "2026-12-09T14:23:33.000Z",
    "hn": {
     "id": "50822944",
-    "points": 793,
-    "comments": 734
+    "points": 842,
+    "comments": 779
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -545,8 +940,8 @@
    "publishedAt": "2026-12-09T05:08:06.000Z",
    "hn": {
     "id": "50818663",
-    "points": 487,
-    "comments": 258
+    "points": 496,
+    "comments": 267
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -618,7 +1013,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-09T14:33:41.902Z",
-   "score": 67,
+   "score": 86,
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
   {
@@ -640,7 +1035,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-09T18:36:16.507Z",
-   "score": 49,
+   "score": 72,
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
   {
@@ -3081,563 +3476,6 @@
    "publishedAt": "2026-12-02T19:00:00.000Z",
    "score": 27,
    "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "27013ee30fa1",
-   "title": "Prelude 9B open European model",
-   "url": "https://openeurollm.eu/blog/prelude-announcement",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T17:32:51.000Z",
-   "hn": {
-    "id": "50749376",
-    "points": 964,
-    "comments": 267
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "e320273d07e8",
-   "title": "How Far Behind Are Open-Weight Models?",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T16:22:57.000Z",
-   "hn": {
-    "id": "50748168",
-    "points": 802,
-    "comments": 624
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "386f9e1a0080",
-   "title": "Introducing MiniMax M4",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T15:52:34.000Z",
-   "hn": {
-    "id": "50747624",
-    "points": 563,
-    "comments": 203
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "14236117ddf7",
-   "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-   "url": "https://www.grilled.media/feed-a-bee/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T14:43:06.000Z",
-   "hn": {
-    "id": "50746447",
-    "points": 539,
-    "comments": 194
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "be08b5a8e56a",
-   "title": "Workers' share of economic pie has slid to less than 50%",
-   "url": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T13:25:18.000Z",
-   "hn": {
-    "id": "50745275",
-    "points": 387,
-    "comments": 414
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "1372fb104537",
-   "title": "I wish we’d stop talking about how we’re going to cure cancer",
-   "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T12:40:15.000Z",
-   "hn": {
-    "id": "50744748",
-    "points": 1288,
-    "comments": 833
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "dd8a18a033fe",
-   "title": "Anatomy of an AI Kill Chain",
-   "url": "https://ai-killchain.airwars.org",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T08:18:38.000Z",
-   "hn": {
-    "id": "50742477",
-    "points": 546,
-    "comments": 455
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "3076e5ad9f6e",
-   "title": "After a year of tinkering, my factory is finally running smoothly",
-   "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T21:52:43.000Z",
-   "hn": {
-    "id": "50736864",
-    "points": 333,
-    "comments": 422
-   },
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "623cefc116d9",
-   "title": "1.1.1.1 is a palindrome",
-   "url": "https://cachebag.sh/journal/palindrome/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T13:56:27.925Z",
-   "score": 65,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "fd4c5c41bf5c",
-   "title": "I realized that Mitos looks like an appealing successor to Helix",
-   "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T13:05:37.302Z",
-   "score": 19,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "1d11a7d6f507",
-   "title": "The Demise of Deno",
-   "url": "https://kitsonkelly.com/posts/demise-of-deno",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T15:23:49.645Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "a25161ffee2d",
-   "title": "tabnet: an intranet you join by opening a tab",
-   "url": "https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T11:25:04.532Z",
-   "score": 28,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "339055258d74",
-   "title": "A Collision for 38-Step SHA-256",
-   "url": "https://eprint.iacr.org/2026/2913",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T01:33:01.648Z",
-   "score": 14,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "a59f148a3c5c",
-   "title": "Proof-Oriented Programming in Verus vs. Lean",
-   "url": "https://willcrichton.net/notes/verus-lean-bitset/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T05:08:23.655Z",
-   "score": 17,
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "cf4c73d79350",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-03T14:00:00.000Z",
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "ec02305e0a9f",
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-03T12:00:00.000Z",
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "66a22631f353",
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-03T08:00:00.000Z",
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "bfcd2b5daef2",
-   "title": "[$] Publii: a headless CMS for static web sites",
-   "url": "https://lwn.net/Articles/1109473/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-03T14:06:59.000Z",
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "8a663291f2a4",
-   "title": "The Pulse: new gig offers devs $150-$250p/h to train AI models",
-   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-03T17:20:57.000Z",
-   "firstSeenAt": "2026-12-03T20:55:23.136Z"
-  },
-  {
-   "id": "de23576704ff",
-   "title": "Anthropic and OpenAI should release their secret internal models",
-   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T20:28:54.000Z",
-   "hn": {
-    "id": "50735572",
-    "points": 871,
-    "comments": 560
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "82acb73ac3ee",
-   "title": "What to Make of the NSA Advisory",
-   "url": "https://words.filippo.io/nsa-advisory/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T19:24:41.000Z",
-   "hn": {
-    "id": "50734452",
-    "points": 1142,
-    "comments": 331
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "ba3b08d2791f",
-   "title": "The end of freelance web development",
-   "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T18:00:41.000Z",
-   "hn": {
-    "id": "50732864",
-    "points": 624,
-    "comments": 517
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "99b944001082",
-   "title": "Apple honors Warren Buffett on their homepage",
-   "url": "https://www.apple.com",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T17:21:17.000Z",
-   "hn": {
-    "id": "50732263",
-    "points": 337,
-    "comments": 200
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "9480138cb8b8",
-   "title": "Nvidia partners with SpaceX to launch datacenters into space",
-   "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T15:41:51.000Z",
-   "hn": {
-    "id": "50730556",
-    "points": 560,
-    "comments": 1667
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "488644cd2609",
-   "title": "The bitter lesson ate your AI factory",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T11:52:13.000Z",
-   "hn": {
-    "id": "50727922",
-    "points": 432,
-    "comments": 299
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "5a7479526437",
-   "title": "TinyGo 0.45.0",
-   "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T03:49:59.000Z",
-   "hn": {
-    "id": "50724771",
-    "points": 304,
-    "comments": 50
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "9c9e486e6c31",
-   "title": "The Moat Is Sinking",
-   "url": "https://sharamp.com/personal/moat/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-01T22:15:36.000Z",
-   "hn": {
-    "id": "50721809",
-    "points": 331,
-    "comments": 344
-   },
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "e6d53852392e",
-   "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
-   "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T03:49:09.841Z",
-   "score": 43,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "f9bb94cd49eb",
-   "title": "NixOS specialisations",
-   "url": "https://nobe4.fr/posts/nixos-specialisations/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-02T22:38:34.633Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "3eecb638ebaf",
-   "title": "HTML esoterica - en-GB vs en_GB",
-   "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T02:49:30.782Z",
-   "score": 25,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "452f169c2540",
-   "title": "Implementing 128-bit atomics in Cranelift",
-   "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-02T15:30:00.347Z",
-   "score": 33,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "d8bb7396cecc",
-   "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
-   "url": "https://8e9f.github.io/amber_eye/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-02T18:31:50.681Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "d61de9ccda35",
-   "title": "counting large numbers of events in small floating point registers",
-   "url": "https://dotat.at/@/2026-12-02-approx-count.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-02T16:21:15.308Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "71b44e26c3dc",
-   "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-   "url": "https://huggingface.co/papers/2612.04362",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-01T19:00:00.000Z",
-   "score": 67,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "d9464fcdb6a0",
-   "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
-   "url": "https://huggingface.co/papers/2612.03216",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-01T19:00:00.000Z",
-   "score": 65,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "158da71fcb86",
-   "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-   "url": "https://huggingface.co/papers/2612.04349",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-01T19:00:00.000Z",
-   "score": 52,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "96027c9cfcdc",
-   "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-   "url": "https://huggingface.co/papers/2612.03900",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-01T19:00:00.000Z",
-   "score": 48,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "b97397cc40af",
-   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
-   "url": "https://huggingface.co/papers/2612.04169",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-01T19:00:00.000Z",
-   "score": 38,
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "f2921a416040",
-   "title": "The demand for frontier intelligence",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-02T20:00:00.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "94e1925493f4",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-02T20:00:00.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "a7ba952ed867",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-02T01:05:00.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "257bab04e1f6",
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-02T00:00:00.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "f9f78bf75028",
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-02T00:00:00.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "ca736531097e",
-   "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-   "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-   "sources": [
-    "Interconnects"
-   ],
-   "publishedAt": "2026-12-02T19:56:47.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "1ed7cc7ed3f6",
-   "title": "[$] LWN.net Weekly Edition for December 3, 2026",
-   "url": "https://lwn.net/Articles/1108400/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-03T00:07:35.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
-  },
-  {
-   "id": "408e34ea7e7f",
-   "title": "How Ramp builds with AI",
-   "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-02T16:56:36.000Z",
-   "firstSeenAt": "2026-12-03T11:14:31.861Z"
   }
  ]
 }
