@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T02:29:28.404Z",
+ "generatedAt": "2026-12-11T10:48:17.881Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -13,11 +13,44 @@
    "publishedAt": "2026-12-10T10:00:00.000Z",
    "hn": {
     "id": "50836021",
-    "points": 1114,
-    "comments": 671
+    "points": 1154,
+    "comments": 702
    },
-   "score": 67,
+   "score": 72,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "a11d57f90ec8",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T20:13:06.000Z",
+   "hn": {
+    "id": "50843712",
+    "points": 643,
+    "comments": 339
+   },
+   "firstSeenAt": "2026-12-11T02:29:28.404Z",
+   "score": 18
+  },
+  {
+   "id": "309d0c9ecfc1",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "sources": [
+    "DeepMind",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T13:59:25.000Z",
+   "firstSeenAt": "2026-12-11T02:29:28.404Z",
+   "hn": {
+    "id": "50838361",
+    "points": 303,
+    "comments": 48
+   }
   },
   {
    "id": "c4d12c020c93",
@@ -121,21 +154,171 @@
    }
   },
   {
-   "id": "aee9a77e6c0c",
-   "title": "How I almost found the eMudhra d=4 Private Key",
-   "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+   "id": "f41254cd83eb",
+   "title": "Is your son an open source AI hacker?",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
    "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-03T22:33:57.804Z",
-   "score": 57,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z",
+   "publishedAt": "2026-12-11T05:00:21.000Z",
    "hn": {
-    "id": "50758376",
-    "points": 365,
-    "comments": 81
-   }
+    "id": "50848787",
+    "points": 481,
+    "comments": 99
+   },
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "eccf946fc529",
+   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-11T02:39:54.000Z",
+   "hn": {
+    "id": "50847856",
+    "points": 616,
+    "comments": 313
+   },
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "04d27e71dc96",
+   "title": "Bring back netbooks please",
+   "url": "https://jetgirl.art/bring-back-netbooks-please/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T20:48:43.000Z",
+   "hn": {
+    "id": "50844197",
+    "points": 424,
+    "comments": 426
+   },
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "de151d7d8f6f",
+   "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+   "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T19:17:07.000Z",
+   "hn": {
+    "id": "50842801",
+    "points": 347,
+    "comments": 217
+   },
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "151714bf6cab",
+   "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T19:11:45.000Z",
+   "hn": {
+    "id": "50842707",
+    "points": 348,
+    "comments": 10
+   },
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "1ee24c0409ba",
+   "title": "New Danish social network Theta reaches 86k users in two days",
+   "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-10T11:14:54.000Z",
+   "hn": {
+    "id": "50836606",
+    "points": 940,
+    "comments": 419
+   },
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "a2d662468d0b",
+   "title": "Formal Methods Theater",
+   "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-11T01:32:30.536Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "67cd71ec37de",
+   "title": "Pure CSS Windows Solitaire (no JavaScript)",
+   "url": "https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-10T15:06:24.127Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "23d9176a6c43",
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "url": "https://huggingface.co/papers/2612.17246",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-09T19:00:00.000Z",
+   "score": 77,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "7b9c5c8b7e80",
+   "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+   "url": "https://huggingface.co/papers/2612.17181",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-09T19:00:00.000Z",
+   "score": 64,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "274d9af97cd7",
+   "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "url": "https://huggingface.co/papers/2612.17172",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-09T19:00:00.000Z",
+   "score": 43,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "d339d76c9ee8",
+   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+   "url": "https://huggingface.co/papers/2612.16321",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-09T19:00:00.000Z",
+   "score": 29,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
+  },
+  {
+   "id": "d672259a1c1d",
+   "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+   "url": "https://huggingface.co/papers/2612.16851",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-09T19:00:00.000Z",
+   "score": 27,
+   "firstSeenAt": "2026-12-11T10:48:17.881Z"
   },
   {
    "id": "0f31b85f44ff",
@@ -147,23 +330,8 @@
    "publishedAt": "2026-12-10T20:38:34.000Z",
    "hn": {
     "id": "50844068",
-    "points": 325,
-    "comments": 226
-   },
-   "firstSeenAt": "2026-12-11T02:29:28.404Z"
-  },
-  {
-   "id": "a11d57f90ec8",
-   "title": "GitLab pushes a prompt injection to every instance",
-   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-10T20:13:06.000Z",
-   "hn": {
-    "id": "50843712",
     "points": 418,
-    "comments": 249
+    "comments": 332
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -177,8 +345,8 @@
    "publishedAt": "2026-12-10T20:01:47.000Z",
    "hn": {
     "id": "50843521",
-    "points": 353,
-    "comments": 144
+    "points": 620,
+    "comments": 206
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -192,8 +360,8 @@
    "publishedAt": "2026-12-10T19:44:36.000Z",
    "hn": {
     "id": "50843242",
-    "points": 570,
-    "comments": 333
+    "points": 666,
+    "comments": 384
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -222,8 +390,8 @@
    "publishedAt": "2026-12-10T18:28:53.000Z",
    "hn": {
     "id": "50842081",
-    "points": 315,
-    "comments": 68
+    "points": 759,
+    "comments": 141
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -237,8 +405,8 @@
    "publishedAt": "2026-12-10T18:25:25.000Z",
    "hn": {
     "id": "50842022",
-    "points": 426,
-    "comments": 307
+    "points": 540,
+    "comments": 406
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -252,8 +420,8 @@
    "publishedAt": "2026-12-10T17:17:34.000Z",
    "hn": {
     "id": "50841026",
-    "points": 422,
-    "comments": 242
+    "points": 522,
+    "comments": 277
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -267,8 +435,8 @@
    "publishedAt": "2026-12-10T12:50:21.000Z",
    "hn": {
     "id": "50837516",
-    "points": 661,
-    "comments": 91
+    "points": 725,
+    "comments": 103
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -282,8 +450,8 @@
    "publishedAt": "2026-12-10T12:11:35.000Z",
    "hn": {
     "id": "50837118",
-    "points": 2915,
-    "comments": 809
+    "points": 3024,
+    "comments": 843
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -312,8 +480,8 @@
    "publishedAt": "2026-12-10T04:39:10.000Z",
    "hn": {
     "id": "50833569",
-    "points": 504,
-    "comments": 177
+    "points": 516,
+    "comments": 183
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -327,8 +495,8 @@
    "publishedAt": "2026-12-10T02:39:35.000Z",
    "hn": {
     "id": "50832741",
-    "points": 330,
-    "comments": 221
+    "points": 332,
+    "comments": 222
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -342,7 +510,7 @@
    "publishedAt": "2026-12-09T21:12:15.000Z",
    "hn": {
     "id": "50828924",
-    "points": 325,
+    "points": 326,
     "comments": 75
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
@@ -357,8 +525,8 @@
    "publishedAt": "2026-12-09T21:03:04.000Z",
    "hn": {
     "id": "50828804",
-    "points": 338,
-    "comments": 135
+    "points": 339,
+    "comments": 138
    },
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
@@ -370,7 +538,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T13:45:45.169Z",
-   "score": 58,
+   "score": 66,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -381,7 +549,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T17:56:27.024Z",
-   "score": 39,
+   "score": 49,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -392,7 +560,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T21:14:46.552Z",
-   "score": 18,
+   "score": 32,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -403,7 +571,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T17:21:09.598Z",
-   "score": 18,
+   "score": 24,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -414,7 +582,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T15:16:49.271Z",
-   "score": 36,
+   "score": 47,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -425,7 +593,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T19:51:39.816Z",
-   "score": 26,
+   "score": 39,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -436,7 +604,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T21:43:13.803Z",
-   "score": 12,
+   "score": 22,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -447,7 +615,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T11:42:37.238Z",
-   "score": 31,
+   "score": 35,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -458,7 +626,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T12:14:16.053Z",
-   "score": 32,
+   "score": 35,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -469,7 +637,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T16:48:06.490Z",
-   "score": 12,
+   "score": 14,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -480,7 +648,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-10T09:30:05.004Z",
-   "score": 10,
+   "score": 12,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
@@ -566,16 +734,6 @@
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
-   "id": "309d0c9ecfc1",
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "sources": [
-    "DeepMind"
-   ],
-   "publishedAt": "2026-12-10T13:59:25.000Z",
-   "firstSeenAt": "2026-12-11T02:29:28.404Z"
-  },
-  {
    "id": "cee4318db08c",
    "title": "[$] Progress in the slow removal of high memory",
    "url": "https://lwn.net/Articles/1111617/",
@@ -625,8 +783,8 @@
    "publishedAt": "2026-12-10T04:24:35.000Z",
    "hn": {
     "id": "50833479",
-    "points": 422,
-    "comments": 331
+    "points": 438,
+    "comments": 342
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -640,7 +798,7 @@
    "publishedAt": "2026-12-09T21:29:44.000Z",
    "hn": {
     "id": "50829167",
-    "points": 584,
+    "points": 592,
     "comments": 295
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
@@ -655,8 +813,8 @@
    "publishedAt": "2026-12-09T21:16:45.000Z",
    "hn": {
     "id": "50828982",
-    "points": 731,
-    "comments": 355
+    "points": 735,
+    "comments": 364
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -670,8 +828,8 @@
    "publishedAt": "2026-12-09T18:24:12.000Z",
    "hn": {
     "id": "50826435",
-    "points": 451,
-    "comments": 154
+    "points": 454,
+    "comments": 156
    },
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
   },
@@ -835,8 +993,8 @@
    "publishedAt": "2026-12-09T19:55:07.000Z",
    "hn": {
     "id": "50827884",
-    "points": 647,
-    "comments": 275
+    "points": 658,
+    "comments": 277
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -850,8 +1008,8 @@
    "publishedAt": "2026-12-09T18:43:50.000Z",
    "hn": {
     "id": "50826766",
-    "points": 1126,
-    "comments": 653
+    "points": 1134,
+    "comments": 669
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -865,8 +1023,8 @@
    "publishedAt": "2026-12-09T18:16:47.000Z",
    "hn": {
     "id": "50826306",
-    "points": 1274,
-    "comments": 532
+    "points": 1284,
+    "comments": 534
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -880,7 +1038,7 @@
    "publishedAt": "2026-12-09T17:39:04.000Z",
    "hn": {
     "id": "50825765",
-    "points": 551,
+    "points": 555,
     "comments": 379
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
@@ -895,8 +1053,8 @@
    "publishedAt": "2026-12-09T17:01:47.000Z",
    "hn": {
     "id": "50825254",
-    "points": 494,
-    "comments": 186
+    "points": 495,
+    "comments": 188
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -910,8 +1068,8 @@
    "publishedAt": "2026-12-09T14:59:58.000Z",
    "hn": {
     "id": "50823377",
-    "points": 596,
-    "comments": 197
+    "points": 600,
+    "comments": 199
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -925,8 +1083,8 @@
    "publishedAt": "2026-12-09T14:23:33.000Z",
    "hn": {
     "id": "50822944",
-    "points": 842,
-    "comments": 779
+    "points": 843,
+    "comments": 784
    },
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
@@ -1035,7 +1193,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-09T18:36:16.507Z",
-   "score": 72,
+   "score": 74,
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
   {
@@ -3202,280 +3360,6 @@
    ],
    "publishedAt": "2026-12-04T14:51:46.000Z",
    "firstSeenAt": "2026-12-04T17:51:36.280Z"
-  },
-  {
-   "id": "d7c31a933606",
-   "title": "Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-04T02:12:12.000Z",
-   "hn": {
-    "id": "50755448",
-    "points": 1017,
-    "comments": 246
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "6adc200fb4c4",
-   "title": "I quit big tech to build with AI",
-   "url": "https://drawsolve.com/blog/building-with-ai",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-04T00:55:48.000Z",
-   "hn": {
-    "id": "50754860",
-    "points": 860,
-    "comments": 476
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "ffda7fc2e8f6",
-   "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-   "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T21:41:18.000Z",
-   "hn": {
-    "id": "50752861",
-    "points": 359,
-    "comments": 261
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "68bf163bbab6",
-   "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T20:30:54.000Z",
-   "hn": {
-    "id": "50751970",
-    "points": 404,
-    "comments": 106
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "7a1fb5cf2686",
-   "title": "Post-quantum key exchange in Tailscale v1.106",
-   "url": "https://tailscale.com/blog/pqc-key-exchange",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T18:29:02.000Z",
-   "hn": {
-    "id": "50750276",
-    "points": 510,
-    "comments": 99
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "28f674e0985d",
-   "title": "Laravel for COBOL",
-   "url": "https://github.com/pihedy/laravel-cobol",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T16:37:44.000Z",
-   "hn": {
-    "id": "50748433",
-    "points": 469,
-    "comments": 169
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "b9c020fa8899",
-   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
-   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-03T15:40:23.000Z",
-   "hn": {
-    "id": "50747415",
-    "points": 340,
-    "comments": 247
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "1bc54e021561",
-   "title": "Laravel Go",
-   "url": "https://github.com/laravel/go",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-02T18:16:11.000Z",
-   "hn": {
-    "id": "50733083",
-    "points": 300,
-    "comments": 237
-   },
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "a3695c93a8e5",
-   "title": "An interactive reading of the leaked Windows XP source code",
-   "url": "https://lr0.org/blog/p/winxp/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T19:04:00.414Z",
-   "score": 45,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "540471ae6cd6",
-   "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
-   "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T20:56:06.216Z",
-   "score": 63,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "f5bb61af0206",
-   "title": "Wax: A User-Friendly Syntax for WebAssembly",
-   "url": "https://tarides.com/blog/2026-11-26-wax/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T22:42:18.208Z",
-   "score": 69,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "607d75103aad",
-   "title": "Interview with Dov Alperin from Materialize on (streaming) databases",
-   "url": "https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T18:47:42.277Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "5f69565a2915",
-   "title": "Why x86 is unfathomably bloated",
-   "url": "https://oxetene.net/why-x86-is-unfathomably-bloated/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T17:15:25.232Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "0fcb79e15595",
-   "title": "What Could Object Pascal Look Like in 2030?",
-   "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T16:04:45.363Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "9e6dfbfb8495",
-   "title": "WebGPU - Futhark on your GPU in your browser",
-   "url": "https://futhark-lang.org/blog/2026-12-04-webgpu.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T17:57:20.504Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "4c24271b5081",
-   "title": "An email, calendar, and contacts all-in-one engine is exciting, actually",
-   "url": "https://ergaster.org/thoughts/pimalaya-first-stable-release/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T14:40:39.130Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "17b8966b4e2b",
-   "title": "Behind the tools that made Thief and System Shock",
-   "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-03T16:12:53.587Z",
-   "score": 14,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "d553d0b8be39",
-   "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-   "url": "https://huggingface.co/papers/2612.05086",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 80,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "984c44d7e445",
-   "title": "Agentic Geometric Perception",
-   "url": "https://huggingface.co/papers/2612.06322",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 61,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "d89b0219ac10",
-   "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-   "url": "https://huggingface.co/papers/2612.05163",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 38,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "868c7bbeaaab",
-   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-   "url": "https://huggingface.co/papers/2612.05524",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 36,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
-  },
-  {
-   "id": "28d8f4827aae",
-   "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-   "url": "https://huggingface.co/papers/2612.05396",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-02T19:00:00.000Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-04T10:33:41.109Z"
   }
  ]
 }
