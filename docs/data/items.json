@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:03:19.053Z",
+ "generatedAt": "2026-12-13T09:00:00.549Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -30,8 +30,8 @@
    "publishedAt": "2026-12-11T18:57:48.000Z",
    "hn": {
     "id": "50857431",
-    "points": 1714,
-    "comments": 967
+    "points": 1725,
+    "comments": 976
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
@@ -46,10 +46,10 @@
    "publishedAt": "2026-12-11T13:13:34.000Z",
    "hn": {
     "id": "50852427",
-    "points": 544,
-    "comments": 164
+    "points": 554,
+    "comments": 166
    },
-   "score": 43,
+   "score": 44,
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
   {
@@ -61,11 +61,11 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-11T18:09:58.861Z",
-   "score": 137,
+   "score": 138,
    "firstSeenAt": "2026-12-12T02:20:57.200Z",
    "hn": {
     "id": "50857365",
-    "points": 455,
+    "points": 458,
     "comments": 93
    }
   },
@@ -188,6 +188,103 @@
    "score": 32
   },
   {
+   "id": "9bb58167b7f2",
+   "title": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-12T22:48:46.000Z",
+   "hn": {
+    "id": "50870672",
+    "points": 354,
+    "comments": 184
+   },
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
+   "id": "5a7841d2cc85",
+   "title": "I found re-used images in Alzheimer's papers",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-12T21:44:48.000Z",
+   "hn": {
+    "id": "50870018",
+    "points": 505,
+    "comments": 228
+   },
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
+   "id": "3b0b58cb76cb",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-12T17:42:47.000Z",
+   "hn": {
+    "id": "50867581",
+    "points": 335,
+    "comments": 96
+   },
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
+   "id": "b802c9540d92",
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-12T17:02:50.000Z",
+   "hn": {
+    "id": "50867196",
+    "points": 337,
+    "comments": 70
+   },
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
+   "id": "302e6d368ae8",
+   "title": "Ask HN: What are your favorite niche books?",
+   "url": "https://news.ycombinator.com/item?id=50865757",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-12T14:19:14.000Z",
+   "hn": {
+    "id": "50865757",
+    "points": 381,
+    "comments": 438
+   },
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
+   "id": "06b89ba8a61b",
+   "title": "JXL Art Gallery – JPEG XL",
+   "url": "https://jpegxl.info/art/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-12T21:08:58.419Z",
+   "score": 29,
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
+   "id": "ec7d7c6ee3cf",
+   "title": "How I compute: an opinionated nerd post for computer nerds",
+   "url": "https://carette.xyz/posts/how_do_i_compute/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-12T18:42:51.087Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-13T09:00:00.549Z"
+  },
+  {
    "id": "672f85fba041",
    "title": "The abc conjecture [pdf]",
    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
@@ -197,8 +294,8 @@
    "publishedAt": "2026-12-12T18:11:14.000Z",
    "hn": {
     "id": "50867875",
-    "points": 470,
-    "comments": 458
+    "points": 551,
+    "comments": 516
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -212,8 +309,8 @@
    "publishedAt": "2026-12-12T10:14:16.000Z",
    "hn": {
     "id": "50864336",
-    "points": 463,
-    "comments": 279
+    "points": 480,
+    "comments": 282
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -227,8 +324,8 @@
    "publishedAt": "2026-12-12T06:09:21.000Z",
    "hn": {
     "id": "50863065",
-    "points": 699,
-    "comments": 198
+    "points": 729,
+    "comments": 203
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -242,8 +339,8 @@
    "publishedAt": "2026-12-12T05:16:54.000Z",
    "hn": {
     "id": "50862859",
-    "points": 342,
-    "comments": 142
+    "points": 349,
+    "comments": 146
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -257,8 +354,8 @@
    "publishedAt": "2026-12-12T01:09:04.000Z",
    "hn": {
     "id": "50861500",
-    "points": 640,
-    "comments": 167
+    "points": 741,
+    "comments": 183
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -272,8 +369,8 @@
    "publishedAt": "2026-12-11T15:57:15.000Z",
    "hn": {
     "id": "50854831",
-    "points": 349,
-    "comments": 140
+    "points": 359,
+    "comments": 147
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -287,7 +384,7 @@
    "publishedAt": "2026-12-11T14:57:28.000Z",
    "hn": {
     "id": "50853931",
-    "points": 314,
+    "points": 319,
     "comments": 218
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
@@ -300,7 +397,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T09:20:25.918Z",
-   "score": 32,
+   "score": 39,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -311,7 +408,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T19:18:59.650Z",
-   "score": 14,
+   "score": 23,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -322,7 +419,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T17:16:35.583Z",
-   "score": 20,
+   "score": 24,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -333,7 +430,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T18:35:58.596Z",
-   "score": 18,
+   "score": 26,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -344,7 +441,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T17:39:19.969Z",
-   "score": 13,
+   "score": 17,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -366,7 +463,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T12:15:52.607Z",
-   "score": 13,
+   "score": 15,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -377,7 +474,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T02:02:12.975Z",
-   "score": 32,
+   "score": 41,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -416,8 +513,8 @@
    "publishedAt": "2026-12-11T21:40:53.000Z",
    "hn": {
     "id": "50859662",
-    "points": 493,
-    "comments": 157
+    "points": 501,
+    "comments": 166
    },
    "firstSeenAt": "2026-12-12T10:54:38.289Z"
   },
@@ -431,8 +528,8 @@
    "publishedAt": "2026-12-11T21:32:56.000Z",
    "hn": {
     "id": "50859578",
-    "points": 556,
-    "comments": 258
+    "points": 558,
+    "comments": 261
    },
    "firstSeenAt": "2026-12-12T10:54:38.289Z"
   },
@@ -446,8 +543,8 @@
    "publishedAt": "2026-12-11T21:12:51.000Z",
    "hn": {
     "id": "50859326",
-    "points": 499,
-    "comments": 228
+    "points": 509,
+    "comments": 234
    },
    "firstSeenAt": "2026-12-12T10:54:38.289Z"
   },
@@ -459,7 +556,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T02:55:44.367Z",
-   "score": 106,
+   "score": 117,
    "firstSeenAt": "2026-12-12T10:54:38.289Z"
   },
   {
@@ -472,7 +569,7 @@
    "publishedAt": "2026-12-11T20:17:24.000Z",
    "hn": {
     "id": "50858627",
-    "points": 452,
+    "points": 454,
     "comments": 111
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
@@ -487,8 +584,8 @@
    "publishedAt": "2026-12-11T18:09:45.000Z",
    "hn": {
     "id": "50856761",
-    "points": 626,
-    "comments": 395
+    "points": 636,
+    "comments": 410
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
@@ -502,7 +599,7 @@
    "publishedAt": "2026-12-11T17:16:55.000Z",
    "hn": {
     "id": "50856029",
-    "points": 390,
+    "points": 391,
     "comments": 302
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
@@ -517,7 +614,7 @@
    "publishedAt": "2026-12-11T16:36:22.000Z",
    "hn": {
     "id": "50855390",
-    "points": 510,
+    "points": 518,
     "comments": 355
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
@@ -532,8 +629,8 @@
    "publishedAt": "2026-12-11T15:49:40.000Z",
    "hn": {
     "id": "50854703",
-    "points": 895,
-    "comments": 279
+    "points": 984,
+    "comments": 308
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
@@ -547,8 +644,8 @@
    "publishedAt": "2026-12-11T13:44:03.000Z",
    "hn": {
     "id": "50852885",
-    "points": 399,
-    "comments": 139
+    "points": 402,
+    "comments": 140
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
@@ -562,8 +659,8 @@
    "publishedAt": "2026-12-11T12:28:05.000Z",
    "hn": {
     "id": "50852005",
-    "points": 2076,
-    "comments": 1005
+    "points": 2083,
+    "comments": 1006
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
@@ -577,7 +674,7 @@
    "publishedAt": "2026-12-11T12:16:48.000Z",
    "hn": {
     "id": "50851912",
-    "points": 400,
+    "points": 401,
     "comments": 162
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
@@ -661,7 +758,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-11T16:46:39.459Z",
-   "score": 22,
+   "score": 24,
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
   {
@@ -683,7 +780,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-11T23:37:49.177Z",
-   "score": 113,
+   "score": 126,
    "firstSeenAt": "2026-12-12T02:20:57.200Z"
   },
   {
@@ -3374,47 +3471,6 @@
    "publishedAt": "2026-12-05T17:09:10.371Z",
    "score": 19,
    "firstSeenAt": "2026-12-06T17:46:10.322Z"
-  },
-  {
-   "id": "5e0b8e738453",
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-05T15:38:36.000Z",
-   "hn": {
-    "id": "50774578",
-    "points": 482,
-    "comments": 161
-   },
-   "firstSeenAt": "2026-12-06T02:09:39.715Z"
-  },
-  {
-   "id": "25d5d3cfc24c",
-   "title": "FreeHand",
-   "url": "https://microsoft.github.io/FreeHand/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-05T05:29:40.000Z",
-   "hn": {
-    "id": "50770612",
-    "points": 430,
-    "comments": 199
-   },
-   "firstSeenAt": "2026-12-06T02:09:39.715Z"
-  },
-  {
-   "id": "d375934fcf93",
-   "title": "Minisign 2 is here",
-   "url": "https://00f.net/2026/12/04/minisign2/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-05T21:49:17.145Z",
-   "score": 69,
-   "firstSeenAt": "2026-12-06T02:09:39.715Z"
   }
  ]
 }
