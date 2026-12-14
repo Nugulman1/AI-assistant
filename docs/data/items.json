@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:43:26.776Z",
+ "generatedAt": "2026-12-14T09:24:44.753Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -18,6 +18,23 @@
    },
    "score": 81,
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
+  },
+  {
+   "id": "3b0b58cb76cb",
+   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-12T17:42:47.000Z",
+   "hn": {
+    "id": "50867581",
+    "points": 398,
+    "comments": 127
+   },
+   "firstSeenAt": "2026-12-13T09:00:00.549Z",
+   "score": 12
   },
   {
    "id": "a0beaac744c1",
@@ -84,7 +101,7 @@
     "comments": 308
    },
    "firstSeenAt": "2026-12-12T02:20:57.200Z",
-   "score": 64
+   "score": 76
   },
   {
    "id": "a11d57f90ec8",
@@ -188,6 +205,66 @@
    }
   },
   {
+   "id": "aa1b61e8b5e6",
+   "title": "Young viewers are losing interest in AI-made content",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-14T01:37:28.000Z",
+   "hn": {
+    "id": "50883914",
+    "points": 491,
+    "comments": 587
+   },
+   "firstSeenAt": "2026-12-14T09:24:44.753Z"
+  },
+  {
+   "id": "2468dc43ad8e",
+   "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+   "url": "https://vurt.org/articles/leaving-canonical/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-13T23:31:19.000Z",
+   "hn": {
+    "id": "50882876",
+    "points": 394,
+    "comments": 92
+   },
+   "firstSeenAt": "2026-12-14T09:24:44.753Z"
+  },
+  {
+   "id": "f6b56b6d7f0c",
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-13T14:14:38.000Z",
+   "hn": {
+    "id": "50876644",
+    "points": 358,
+    "comments": 150
+   },
+   "firstSeenAt": "2026-12-14T09:24:44.753Z"
+  },
+  {
+   "id": "3b69687c43d8",
+   "title": "Ask HN: Best podcasts of 2026?",
+   "url": "https://news.ycombinator.com/item?id=50876124",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-13T13:22:22.000Z",
+   "hn": {
+    "id": "50876124",
+    "points": 337,
+    "comments": 386
+   },
+   "firstSeenAt": "2026-12-14T09:24:44.753Z"
+  },
+  {
    "id": "9fc7dd53bac8",
    "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
    "url": "https://gravitylinux.org/blog/m4-release/",
@@ -197,8 +274,8 @@
    "publishedAt": "2026-12-13T19:39:58.000Z",
    "hn": {
     "id": "50880229",
-    "points": 316,
-    "comments": 144
+    "points": 530,
+    "comments": 227
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -212,8 +289,8 @@
    "publishedAt": "2026-12-13T19:06:06.000Z",
    "hn": {
     "id": "50879862",
-    "points": 321,
-    "comments": 225
+    "points": 409,
+    "comments": 259
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -227,8 +304,8 @@
    "publishedAt": "2026-12-13T14:28:14.000Z",
    "hn": {
     "id": "50876802",
-    "points": 383,
-    "comments": 185
+    "points": 523,
+    "comments": 240
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -242,8 +319,8 @@
    "publishedAt": "2026-12-13T13:10:05.000Z",
    "hn": {
     "id": "50875995",
-    "points": 459,
-    "comments": 655
+    "points": 485,
+    "comments": 691
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -257,8 +334,8 @@
    "publishedAt": "2026-12-13T12:37:27.000Z",
    "hn": {
     "id": "50875702",
-    "points": 368,
-    "comments": 213
+    "points": 382,
+    "comments": 223
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -272,8 +349,8 @@
    "publishedAt": "2026-12-13T10:33:27.000Z",
    "hn": {
     "id": "50874752",
-    "points": 384,
-    "comments": 209
+    "points": 447,
+    "comments": 246
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -287,8 +364,8 @@
    "publishedAt": "2026-12-13T05:21:47.000Z",
    "hn": {
     "id": "50873078",
-    "points": 338,
-    "comments": 240
+    "points": 344,
+    "comments": 254
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -302,8 +379,8 @@
    "publishedAt": "2026-12-13T04:16:47.000Z",
    "hn": {
     "id": "50872798",
-    "points": 593,
-    "comments": 1147
+    "points": 652,
+    "comments": 1243
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -317,8 +394,8 @@
    "publishedAt": "2026-12-13T00:21:40.000Z",
    "hn": {
     "id": "50871407",
-    "points": 318,
-    "comments": 184
+    "points": 326,
+    "comments": 206
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -332,8 +409,8 @@
    "publishedAt": "2026-12-12T21:18:38.000Z",
    "hn": {
     "id": "50869724",
-    "points": 386,
-    "comments": 123
+    "points": 592,
+    "comments": 188
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -347,8 +424,8 @@
    "publishedAt": "2026-12-12T20:19:27.000Z",
    "hn": {
     "id": "50869171",
-    "points": 508,
-    "comments": 149
+    "points": 518,
+    "comments": 155
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -360,7 +437,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-13T08:37:00.928Z",
-   "score": 61,
+   "score": 64,
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
   {
@@ -371,7 +448,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-13T13:51:44.673Z",
-   "score": 13,
+   "score": 17,
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
   {
@@ -382,7 +459,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-13T18:41:15.007Z",
-   "score": 20,
+   "score": 26,
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
   {
@@ -393,7 +470,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T19:49:52.730Z",
-   "score": 27,
+   "score": 29,
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
   {
@@ -404,7 +481,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T18:36:46.619Z",
-   "score": 16,
+   "score": 18,
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
   {
@@ -438,8 +515,8 @@
    "publishedAt": "2026-12-12T22:48:46.000Z",
    "hn": {
     "id": "50870672",
-    "points": 471,
-    "comments": 281
+    "points": 478,
+    "comments": 291
    },
    "firstSeenAt": "2026-12-13T09:00:00.549Z"
   },
@@ -453,23 +530,8 @@
    "publishedAt": "2026-12-12T21:44:48.000Z",
    "hn": {
     "id": "50870018",
-    "points": 719,
-    "comments": 318
-   },
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "3b0b58cb76cb",
-   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T17:42:47.000Z",
-   "hn": {
-    "id": "50867581",
-    "points": 395,
-    "comments": 125
+    "points": 736,
+    "comments": 322
    },
    "firstSeenAt": "2026-12-13T09:00:00.549Z"
   },
@@ -483,8 +545,8 @@
    "publishedAt": "2026-12-12T17:02:50.000Z",
    "hn": {
     "id": "50867196",
-    "points": 405,
-    "comments": 84
+    "points": 408,
+    "comments": 86
    },
    "firstSeenAt": "2026-12-13T09:00:00.549Z"
   },
@@ -498,8 +560,8 @@
    "publishedAt": "2026-12-12T14:19:14.000Z",
    "hn": {
     "id": "50865757",
-    "points": 459,
-    "comments": 510
+    "points": 475,
+    "comments": 518
    },
    "firstSeenAt": "2026-12-13T09:00:00.549Z"
   },
@@ -511,7 +573,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T21:08:58.419Z",
-   "score": 79,
+   "score": 88,
    "firstSeenAt": "2026-12-13T09:00:00.549Z"
   },
   {
@@ -522,7 +584,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T18:42:51.087Z",
-   "score": 18,
+   "score": 19,
    "firstSeenAt": "2026-12-13T09:00:00.549Z"
   },
   {
@@ -535,8 +597,8 @@
    "publishedAt": "2026-12-12T18:11:14.000Z",
    "hn": {
     "id": "50867875",
-    "points": 617,
-    "comments": 576
+    "points": 624,
+    "comments": 584
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -550,8 +612,8 @@
    "publishedAt": "2026-12-12T10:14:16.000Z",
    "hn": {
     "id": "50864336",
-    "points": 488,
-    "comments": 289
+    "points": 490,
+    "comments": 288
    },
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
@@ -649,7 +711,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T19:18:59.650Z",
-   "score": 36,
+   "score": 38,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -660,7 +722,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T17:16:35.583Z",
-   "score": 39,
+   "score": 41,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -671,7 +733,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T18:35:58.596Z",
-   "score": 53,
+   "score": 57,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -693,7 +755,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-12T13:26:46.104Z",
-   "score": 21,
+   "score": 23,
    "firstSeenAt": "2026-12-13T01:03:19.053Z"
   },
   {
@@ -3325,136 +3387,6 @@
    ],
    "publishedAt": "2026-12-07T17:36:05.000Z",
    "firstSeenAt": "2026-12-07T22:43:03.944Z"
-  },
-  {
-   "id": "9365393c5cb8",
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-06T20:21:36.000Z",
-   "hn": {
-    "id": "50787332",
-    "points": 749,
-    "comments": 423
-   },
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "dd9280183a50",
-   "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-06T16:20:37.000Z",
-   "hn": {
-    "id": "50785014",
-    "points": 620,
-    "comments": 103
-   },
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "87d1cf356f2b",
-   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
-   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-06T14:46:23.000Z",
-   "hn": {
-    "id": "50784182",
-    "points": 359,
-    "comments": 199
-   },
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "98cd7671b794",
-   "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-   "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-06T07:53:47.000Z",
-   "hn": {
-    "id": "50781892",
-    "points": 308,
-    "comments": 146
-   },
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "a95398b28961",
-   "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-   "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-06T02:14:12.000Z",
-   "hn": {
-    "id": "50780204",
-    "points": 355,
-    "comments": 130
-   },
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "db701df9b0b1",
-   "title": "The Last Human Release of SQLite",
-   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-06T21:35:36.618Z",
-   "score": 52,
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "16ce9f515b12",
-   "title": "What are the filter / map / reduce of error handling?",
-   "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-06T18:51:47.684Z",
-   "score": 28,
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "d308a5ecac5b",
-   "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-   "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-06T11:46:49.032Z",
-   "score": 23,
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "c3da78f3f0db",
-   "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
-   "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-06T16:56:33.849Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
-  },
-  {
-   "id": "98a8178c7488",
-   "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
-   "url": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-06T08:32:31.588Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-07T02:20:27.124Z"
   }
  ]
 }
