@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:27:53.123Z",
+ "generatedAt": "2026-12-15T15:18:56.566Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -30,10 +30,10 @@
    "publishedAt": "2026-12-14T19:25:33.000Z",
    "hn": {
     "id": "50895419",
-    "points": 313,
-    "comments": 92
+    "points": 453,
+    "comments": 148
    },
-   "score": 25,
+   "score": 40,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -47,8 +47,8 @@
    "publishedAt": "2026-12-14T18:00:00.000Z",
    "hn": {
     "id": "50895017",
-    "points": 1290,
-    "comments": 1125
+    "points": 1561,
+    "comments": 1332
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -63,10 +63,10 @@
    "publishedAt": "2026-12-14T13:24:54.193Z",
    "hn": {
     "id": "50894248",
-    "points": 393,
-    "comments": 137
+    "points": 498,
+    "comments": 197
    },
-   "score": 95,
+   "score": 121,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -81,8 +81,8 @@
    "firstSeenAt": "2026-12-14T00:43:26.776Z",
    "hn": {
     "id": "50899404",
-    "points": 426,
-    "comments": 180
+    "points": 777,
+    "comments": 361
    }
   },
   {
@@ -254,21 +254,210 @@
    }
   },
   {
-   "id": "8727ab5949e2",
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "url": "https://mrbruh.com/zoom/",
+   "id": "a93e48f13411",
+   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "url": "https://github.com/ds-kimi/keytremor",
    "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-08T01:29:41.116Z",
-   "score": 34,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z",
+   "publishedAt": "2026-12-14T20:43:21.000Z",
    "hn": {
-    "id": "50803168",
-    "points": 339,
-    "comments": 60
-   }
+    "id": "50896804",
+    "points": 412,
+    "comments": 134
+   },
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "8c968238b42b",
+   "title": "I got hacked and now treat local security with more care",
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-14T19:14:50.000Z",
+   "hn": {
+    "id": "50895210",
+    "points": 376,
+    "comments": 165
+   },
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "47e68dc764ba",
+   "title": "Service Degradation on Microsoft 365",
+   "url": "https://status.cloud.microsoft/#2026-12-14",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-14T15:21:29.000Z",
+   "hn": {
+    "id": "50891222",
+    "points": 316,
+    "comments": 127
+   },
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "62bc1422dee0",
+   "title": "MNT Research: AI Policy",
+   "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T13:21:48.154Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "3efe92685ce6",
+   "title": "I Already Had OpenSSH",
+   "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T09:23:00.552Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "d939505b8ba2",
+   "title": "apfmt: A Pretty Expressive Rust formatter",
+   "url": "https://spirali.github.io/blog/apfmt/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T02:49:59.857Z",
+   "score": 20,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "1b470803bfad",
+   "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+   "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T02:29:31.564Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "f9100f191816",
+   "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
+   "url": "https://nadi.nl/open-call",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T05:47:22.766Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "20de2df61a44",
+   "title": "What are you doing this week?",
+   "url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-14T15:53:06.738Z",
+   "score": 19,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "46ebddb109ba",
+   "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+   "url": "https://taggart-tech.com/edge/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-14T22:52:24.861Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "25b638e1104c",
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "url": "https://huggingface.co/papers/2612.21728",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-13T19:00:00.000Z",
+   "score": 42,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "04de41762b3c",
+   "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+   "url": "https://huggingface.co/papers/2612.22942",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-13T19:00:00.000Z",
+   "score": 22,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "3f4189803277",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "https://huggingface.co/papers/2612.22396",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-13T19:00:00.000Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "55d92d8e1a0a",
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "url": "https://huggingface.co/papers/2612.21970",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-13T19:00:00.000Z",
+   "score": 7,
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "6276ecf02783",
+   "title": "AI use is accelerating. So is the gap between companies.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-15T06:00:00.000Z",
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "480a0368e37e",
+   "title": "Can you trust Hugging Face downloads as a metric of success?",
+   "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+   "sources": [
+    "Interconnects"
+   ],
+   "publishedAt": "2026-12-15T12:02:51.000Z",
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "84527041febe",
+   "title": "[$] Cancellation support in BPF",
+   "url": "https://lwn.net/Articles/1112695/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-15T14:50:44.000Z",
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
+  },
+  {
+   "id": "bedfa8202d07",
+   "title": "Fragments: December 15",
+   "url": "https://martinfowler.com/fragments/2026-12-15.html",
+   "sources": [
+    "Martin Fowler"
+   ],
+   "publishedAt": "2026-12-15T14:29:00.000Z",
+   "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
    "id": "dc160bbf8123",
@@ -280,8 +469,8 @@
    "publishedAt": "2026-12-14T18:28:49.000Z",
    "hn": {
     "id": "50894458",
-    "points": 765,
-    "comments": 89
+    "points": 898,
+    "comments": 102
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -295,8 +484,8 @@
    "publishedAt": "2026-12-14T18:00:33.000Z",
    "hn": {
     "id": "50893962",
-    "points": 319,
-    "comments": 128
+    "points": 382,
+    "comments": 168
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -310,8 +499,8 @@
    "publishedAt": "2026-12-14T17:12:31.000Z",
    "hn": {
     "id": "50893169",
-    "points": 494,
-    "comments": 240
+    "points": 592,
+    "comments": 293
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -325,8 +514,8 @@
    "publishedAt": "2026-12-14T16:32:17.000Z",
    "hn": {
     "id": "50892409",
-    "points": 470,
-    "comments": 95
+    "points": 520,
+    "comments": 112
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -340,8 +529,8 @@
    "publishedAt": "2026-12-14T14:50:12.000Z",
    "hn": {
     "id": "50890747",
-    "points": 609,
-    "comments": 690
+    "points": 649,
+    "comments": 725
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -355,8 +544,8 @@
    "publishedAt": "2026-12-14T12:58:59.000Z",
    "hn": {
     "id": "50889233",
-    "points": 603,
-    "comments": 375
+    "points": 684,
+    "comments": 423
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -370,8 +559,8 @@
    "publishedAt": "2026-12-14T12:40:17.000Z",
    "hn": {
     "id": "50889013",
-    "points": 2040,
-    "comments": 875
+    "points": 2271,
+    "comments": 966
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -385,8 +574,8 @@
    "publishedAt": "2026-12-14T11:52:31.000Z",
    "hn": {
     "id": "50888574",
-    "points": 1690,
-    "comments": 264
+    "points": 1734,
+    "comments": 273
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -400,8 +589,8 @@
    "publishedAt": "2026-12-14T10:40:24.000Z",
    "hn": {
     "id": "50888073",
-    "points": 523,
-    "comments": 215
+    "points": 532,
+    "comments": 226
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -415,8 +604,8 @@
    "publishedAt": "2026-12-14T00:31:21.000Z",
    "hn": {
     "id": "50883369",
-    "points": 323,
-    "comments": 117
+    "points": 328,
+    "comments": 122
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -430,8 +619,8 @@
    "publishedAt": "2026-12-13T19:58:37.000Z",
    "hn": {
     "id": "50880426",
-    "points": 374,
-    "comments": 1248
+    "points": 378,
+    "comments": 1264
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -473,7 +662,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T02:56:49.280Z",
-   "score": 19,
+   "score": 69,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -484,7 +673,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T13:15:01.858Z",
-   "score": 64,
+   "score": 80,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -495,7 +684,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T23:59:53.362Z",
-   "score": 16,
+   "score": 34,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -506,7 +695,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T16:12:57.545Z",
-   "score": 29,
+   "score": 36,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -517,7 +706,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T04:13:52.135Z",
-   "score": 10,
+   "score": 57,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -528,7 +717,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T06:21:04.264Z",
-   "score": 54,
+   "score": 62,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -539,7 +728,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T09:48:46.521Z",
-   "score": 42,
+   "score": 48,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -550,7 +739,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T18:37:49.762Z",
-   "score": 11,
+   "score": 19,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -561,7 +750,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T19:51:49.314Z",
-   "score": 15,
+   "score": 24,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -572,7 +761,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T06:23:34.572Z",
-   "score": 23,
+   "score": 25,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -605,7 +794,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-13T19:00:00.000Z",
-   "score": 5,
+   "score": 7,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -718,8 +907,8 @@
    "publishedAt": "2026-12-14T01:37:28.000Z",
    "hn": {
     "id": "50883914",
-    "points": 573,
-    "comments": 790
+    "points": 579,
+    "comments": 807
    },
    "firstSeenAt": "2026-12-14T09:24:44.753Z"
   },
@@ -733,8 +922,8 @@
    "publishedAt": "2026-12-13T23:31:19.000Z",
    "hn": {
     "id": "50882876",
-    "points": 601,
-    "comments": 162
+    "points": 610,
+    "comments": 167
    },
    "firstSeenAt": "2026-12-14T09:24:44.753Z"
   },
@@ -793,8 +982,8 @@
    "publishedAt": "2026-12-13T19:06:06.000Z",
    "hn": {
     "id": "50879862",
-    "points": 445,
-    "comments": 289
+    "points": 449,
+    "comments": 294
    },
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
   },
@@ -3312,199 +3501,6 @@
    ],
    "publishedAt": "2026-12-08T16:59:28.000Z",
    "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "80c9984d9231",
-   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T21:06:26.000Z",
-   "hn": {
-    "id": "50800677",
-    "points": 753,
-    "comments": 172
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "a309e17eedca",
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-   "url": "https://cohere.com/blog/transcribe-2",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T19:49:54.000Z",
-   "hn": {
-    "id": "50799662",
-    "points": 438,
-    "comments": 124
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "86eb71a1d8c1",
-   "title": "Ask HN: Is learning a waste of time?",
-   "url": "https://news.ycombinator.com/item?id=50797973",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T17:37:36.000Z",
-   "hn": {
-    "id": "50797973",
-    "points": 977,
-    "comments": 865
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "54e6ee77c4ab",
-   "title": "Small acts of kindness matter more than you think (2023)",
-   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T16:44:34.000Z",
-   "hn": {
-    "id": "50797321",
-    "points": 443,
-    "comments": 263
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "b1a40cbb3012",
-   "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-   "url": "https://www.int08h.com/post/p-256-obituary/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T13:02:00.000Z",
-   "hn": {
-    "id": "50794739",
-    "points": 490,
-    "comments": 175
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "aeba406b47f2",
-   "title": "Tesla and SpaceX end talks over merger",
-   "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T12:12:10.000Z",
-   "hn": {
-    "id": "50794287",
-    "points": 370,
-    "comments": 604
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "089123843809",
-   "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-   "url": "https://wasmdroid.dev/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T09:06:27.000Z",
-   "hn": {
-    "id": "50792971",
-    "points": 339,
-    "comments": 70
-   },
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "9ff8b14adef3",
-   "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
-   "url": "https://agus.red/writeups/tcp-port-hijack/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-07T22:03:33.565Z",
-   "score": 23,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "c90bbbf7f4b6",
-   "title": "How to Stop Generic Type Explosion in Rust",
-   "url": "https://edvong.com/stop-generic-type-explosion/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-07T20:28:11.811Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "2b08caacd9ad",
-   "title": "If you use Tokio, you should override the default allocator",
-   "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-07T22:33:54.395Z",
-   "score": 22,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "9ccc705138b7",
-   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-   "url": "https://huggingface.co/papers/2612.11222",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-06T19:00:00.000Z",
-   "score": 45,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "1a5d355e23f3",
-   "title": "Nanolize Code with Agents",
-   "url": "https://huggingface.co/papers/2612.10354",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-06T19:00:00.000Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "193b0984a935",
-   "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
-   "url": "https://huggingface.co/papers/2612.10531",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-06T19:00:00.000Z",
-   "score": 8,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "b7b25d6dbeb2",
-   "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
-   "url": "https://huggingface.co/papers/2612.10424",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-06T19:00:00.000Z",
-   "score": 4,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
-  },
-  {
-   "id": "ad98431ea3f3",
-   "title": "VibeShaping: Visual-Physical 3D Scene Reconstruction from a Single Image",
-   "url": "https://huggingface.co/papers/2612.11034",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-06T19:00:00.000Z",
-   "score": 3,
-   "firstSeenAt": "2026-12-08T07:01:05.566Z"
   }
  ]
 }
