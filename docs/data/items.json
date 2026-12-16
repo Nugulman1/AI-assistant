@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:18:56.566Z",
+ "generatedAt": "2026-12-16T04:14:47.942Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -20,6 +20,23 @@
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
+   "id": "a20a939e35b4",
+   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T09:34:54.291Z",
+   "hn": {
+    "id": "50912948",
+    "points": 320,
+    "comments": 57
+   },
+   "score": 24,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
    "id": "f82cca77255a",
    "title": "Technical Review at Oxide",
    "url": "https://rfd.shared.oxide.computer/rfd/0801",
@@ -30,10 +47,10 @@
    "publishedAt": "2026-12-14T19:25:33.000Z",
    "hn": {
     "id": "50895419",
-    "points": 453,
-    "comments": 148
+    "points": 504,
+    "comments": 174
    },
-   "score": 40,
+   "score": 57,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -47,8 +64,8 @@
    "publishedAt": "2026-12-14T18:00:00.000Z",
    "hn": {
     "id": "50895017",
-    "points": 1561,
-    "comments": 1332
+    "points": 1669,
+    "comments": 1441
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -63,11 +80,28 @@
    "publishedAt": "2026-12-14T13:24:54.193Z",
    "hn": {
     "id": "50894248",
-    "points": 498,
-    "comments": 197
+    "points": 541,
+    "comments": 219
    },
-   "score": 121,
+   "score": 138,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
+  },
+  {
+   "id": "ee80c8b267d0",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T02:56:49.280Z",
+   "score": 118,
+   "firstSeenAt": "2026-12-15T06:27:53.123Z",
+   "hn": {
+    "id": "50905666",
+    "points": 360,
+    "comments": 123
+   }
   },
   {
    "id": "ee9a46c1cdca",
@@ -81,8 +115,8 @@
    "firstSeenAt": "2026-12-14T00:43:26.776Z",
    "hn": {
     "id": "50899404",
-    "points": 777,
-    "comments": 361
+    "points": 907,
+    "comments": 434
    }
   },
   {
@@ -254,6 +288,315 @@
    }
   },
   {
+   "id": "99279744a8b4",
+   "title": "We call upon Congress to protect open source and open-weight A.I.",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T00:36:57.000Z",
+   "hn": {
+    "id": "50913048",
+    "points": 467,
+    "comments": 216
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "dd4f3b58134a",
+   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+   "url": "https://www.health100.com/phr_privacy_policy",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T20:48:44.000Z",
+   "hn": {
+    "id": "50910525",
+    "points": 347,
+    "comments": 100
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "9665f5212c75",
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T19:14:36.000Z",
+   "hn": {
+    "id": "50909348",
+    "points": 669,
+    "comments": 254
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "f5e94a339d7a",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T16:03:32.000Z",
+   "hn": {
+    "id": "50906571",
+    "points": 1903,
+    "comments": 982
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "9a14ba09816f",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T15:26:14.000Z",
+   "hn": {
+    "id": "50906074",
+    "points": 586,
+    "comments": 426
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "448d59bce58d",
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T11:35:41.000Z",
+   "hn": {
+    "id": "50903585",
+    "points": 545,
+    "comments": 357
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "3c2b790e6b78",
+   "title": "Unauthorized access to the information system of France's Ministry of Finance",
+   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-14T21:12:33.000Z",
+   "hn": {
+    "id": "50897197",
+    "points": 309,
+    "comments": 77
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "d56d88630d63",
+   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-14T18:25:33.000Z",
+   "hn": {
+    "id": "50894420",
+    "points": 326,
+    "comments": 553
+   },
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "0726049fe539",
+   "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+   "url": "https://luke8086.dev/neonterm/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T17:59:09.958Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "fad694a05740",
+   "title": "building a query system",
+   "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T17:05:19.472Z",
+   "score": 24,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "4036790f33aa",
+   "title": "FreeBSD 15.2",
+   "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T13:41:36.281Z",
+   "score": 33,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "caeb3f2e5ed9",
+   "title": "T+973 by p01",
+   "url": "http://www.p01.org/T%2B973/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T18:09:15.437Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "8b367eae2eff",
+   "title": "PSA: Upcoming changes to default text format in Qt",
+   "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T13:58:30.344Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "907df8f64a99",
+   "title": "Better Software Conference 2026",
+   "url": "https://bettersoftwareconference.com",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T14:28:57.882Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "3e5c0d3e4e1c",
+   "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
+   "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-15T14:53:50.296Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "c21225034e70",
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "url": "https://huggingface.co/papers/2612.11004",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-14T19:00:00.000Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "f3b4e4ab96ee",
+   "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+   "url": "https://huggingface.co/papers/2612.24835",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-14T19:00:00.000Z",
+   "score": 1,
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "497001d711c5",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "sources": [
+    "Anthropic"
+   ],
+   "publishedAt": "2026-12-15T00:00:00.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "12a1b36de72c",
+   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "sources": [
+    "Anthropic"
+   ],
+   "publishedAt": "2026-12-15T00:00:00.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "3234257a61f6",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-15T18:00:00.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "4474ad40f155",
+   "title": "Dynamic Weird Machine Programming",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-15T18:00:00.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "b998739adf02",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-15T08:00:00.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "ae32fbd774cb",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-15T18:01:30.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "175c6ba53705",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-15T17:53:30.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "547eb3e54a83",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-15T09:55:26.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
+   "id": "2ec4fe86c1d0",
+   "title": "One dev, a new language, three months: the story of Exact",
+   "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+   "sources": [
+    "Pragmatic Engineer"
+   ],
+   "publishedAt": "2026-12-15T17:37:25.000Z",
+   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+  },
+  {
    "id": "a93e48f13411",
    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
    "url": "https://github.com/ds-kimi/keytremor",
@@ -263,8 +606,8 @@
    "publishedAt": "2026-12-14T20:43:21.000Z",
    "hn": {
     "id": "50896804",
-    "points": 412,
-    "comments": 134
+    "points": 459,
+    "comments": 159
    },
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
@@ -278,8 +621,8 @@
    "publishedAt": "2026-12-14T19:14:50.000Z",
    "hn": {
     "id": "50895210",
-    "points": 376,
-    "comments": 165
+    "points": 421,
+    "comments": 204
    },
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
@@ -293,8 +636,8 @@
    "publishedAt": "2026-12-14T15:21:29.000Z",
    "hn": {
     "id": "50891222",
-    "points": 316,
-    "comments": 127
+    "points": 320,
+    "comments": 133
    },
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
@@ -306,7 +649,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T13:21:48.154Z",
-   "score": 13,
+   "score": 104,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -317,7 +660,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T09:23:00.552Z",
-   "score": 14,
+   "score": 37,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -328,7 +671,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T02:49:59.857Z",
-   "score": 20,
+   "score": 35,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -339,7 +682,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T02:29:31.564Z",
-   "score": 13,
+   "score": 27,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -469,8 +812,8 @@
    "publishedAt": "2026-12-14T18:28:49.000Z",
    "hn": {
     "id": "50894458",
-    "points": 898,
-    "comments": 102
+    "points": 938,
+    "comments": 113
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -484,8 +827,8 @@
    "publishedAt": "2026-12-14T18:00:33.000Z",
    "hn": {
     "id": "50893962",
-    "points": 382,
-    "comments": 168
+    "points": 412,
+    "comments": 179
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -499,8 +842,8 @@
    "publishedAt": "2026-12-14T17:12:31.000Z",
    "hn": {
     "id": "50893169",
-    "points": 592,
-    "comments": 293
+    "points": 625,
+    "comments": 313
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -514,8 +857,8 @@
    "publishedAt": "2026-12-14T16:32:17.000Z",
    "hn": {
     "id": "50892409",
-    "points": 520,
-    "comments": 112
+    "points": 547,
+    "comments": 118
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -529,8 +872,8 @@
    "publishedAt": "2026-12-14T14:50:12.000Z",
    "hn": {
     "id": "50890747",
-    "points": 649,
-    "comments": 725
+    "points": 670,
+    "comments": 751
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -544,8 +887,8 @@
    "publishedAt": "2026-12-14T12:58:59.000Z",
    "hn": {
     "id": "50889233",
-    "points": 684,
-    "comments": 423
+    "points": 716,
+    "comments": 440
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -559,8 +902,8 @@
    "publishedAt": "2026-12-14T12:40:17.000Z",
    "hn": {
     "id": "50889013",
-    "points": 2271,
-    "comments": 966
+    "points": 2330,
+    "comments": 998
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -574,8 +917,8 @@
    "publishedAt": "2026-12-14T11:52:31.000Z",
    "hn": {
     "id": "50888574",
-    "points": 1734,
-    "comments": 273
+    "points": 1761,
+    "comments": 278
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -589,8 +932,8 @@
    "publishedAt": "2026-12-14T10:40:24.000Z",
    "hn": {
     "id": "50888073",
-    "points": 532,
-    "comments": 226
+    "points": 547,
+    "comments": 230
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -655,17 +998,6 @@
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
-   "id": "ee80c8b267d0",
-   "title": "Go Contributions in the LLM Era",
-   "url": "https://go.dev/blog/llm-era",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T02:56:49.280Z",
-   "score": 69,
-   "firstSeenAt": "2026-12-15T06:27:53.123Z"
-  },
-  {
    "id": "26b11b859c72",
    "title": "Let's Code Like It's 1995",
    "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
@@ -673,7 +1005,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T13:15:01.858Z",
-   "score": 80,
+   "score": 92,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -684,7 +1016,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T23:59:53.362Z",
-   "score": 34,
+   "score": 48,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -706,7 +1038,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T04:13:52.135Z",
-   "score": 57,
+   "score": 106,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -3170,337 +3502,6 @@
    ],
    "publishedAt": "2026-12-08T00:00:00.000Z",
    "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "ae6e10d09387",
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T18:09:27.000Z",
-   "hn": {
-    "id": "50812001",
-    "points": 588,
-    "comments": 345
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "babec62046a1",
-   "title": "Nano Banana 3",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T17:03:55.000Z",
-   "hn": {
-    "id": "50810966",
-    "points": 1295,
-    "comments": 587
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "c35d5278e12b",
-   "title": "The EU is sneaking Chat Control through the backdoor",
-   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T16:59:41.000Z",
-   "hn": {
-    "id": "50810882",
-    "points": 1057,
-    "comments": 457
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "cf9efddeaa02",
-   "title": "Record number of downloads and donations for LibreOffice",
-   "url": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T16:11:31.000Z",
-   "hn": {
-    "id": "50810194",
-    "points": 355,
-    "comments": 98
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "88d5387b9160",
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T14:48:53.000Z",
-   "hn": {
-    "id": "50809071",
-    "points": 1091,
-    "comments": 673
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "c76ae3362f17",
-   "title": "Ask HN: I'm burned out",
-   "url": "https://news.ycombinator.com/item?id=50808749",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T14:25:02.000Z",
-   "hn": {
-    "id": "50808749",
-    "points": 1122,
-    "comments": 628
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "984b97d61b2c",
-   "title": "Security Update Regarding HashiCorp CI Systems",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T12:57:15.000Z",
-   "hn": {
-    "id": "50807594",
-    "points": 799,
-    "comments": 348
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "fe0f0e23c00a",
-   "title": "Tell HN: Ten years ago I asked HN for help",
-   "url": "https://news.ycombinator.com/item?id=50805617",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T08:17:34.000Z",
-   "hn": {
-    "id": "50805617",
-    "points": 1521,
-    "comments": 260
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "81b7bc2ff08e",
-   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-   "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T01:43:08.000Z",
-   "hn": {
-    "id": "50803268",
-    "points": 358,
-    "comments": 227
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "c30163424069",
-   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-   "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T23:34:06.000Z",
-   "hn": {
-    "id": "50802204",
-    "points": 749,
-    "comments": 710
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "70f523d22d62",
-   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T21:20:41.000Z",
-   "hn": {
-    "id": "50800830",
-    "points": 361,
-    "comments": 123
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "0f1aacf2f0d9",
-   "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-   "url": "https://defyallchallenges.com/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T19:11:24.000Z",
-   "hn": {
-    "id": "50799160",
-    "points": 524,
-    "comments": 105
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "d4327896f5ce",
-   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-   "url": "https://news.ycombinator.com/item?id=50796504",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-07T15:39:06.000Z",
-   "hn": {
-    "id": "50796504",
-    "points": 481,
-    "comments": 434
-   },
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "bbd941bb7ac7",
-   "title": "Zig, C, Rust and Go: Which One for Which Job",
-   "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T18:09:06.185Z",
-   "score": 52,
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "cfbb648c26bf",
-   "title": "Formatting code blocks in HTML",
-   "url": "https://ratfactor.com/cards/html-code-blocks",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T15:53:10.262Z",
-   "score": 22,
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "8fd5693d5e9a",
-   "title": "Gödel’s letter to von Neumann (1956)",
-   "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T03:14:49.020Z",
-   "score": 40,
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "44a46df966f5",
-   "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
-   "url": "https://kerkour.com/rust-fast-cryptography",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-07T20:22:45.978Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "c23e5b105743",
-   "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T00:14:13.754Z",
-   "score": 17,
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "454f4efeb323",
-   "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
-   "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T00:11:48.153Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "32a73805d662",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "url": "https://openai.com/index/vulnerability-response-with-ai",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-08T18:00:00.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "cc87b25e8611",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "9d8294588bf0",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "url": "https://openai.com/index/millennium-expands-openai-access",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-08T05:00:00.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "dae8af6d8553",
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "sources": [
-    "DeepMind"
-   ],
-   "publishedAt": "2026-12-08T14:20:38.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "94ad389918e9",
-   "title": "[$] Debian APT may obsolete some repository configurations in 2027",
-   "url": "https://lwn.net/Articles/1108845/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-08T15:00:11.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "764965d0975f",
-   "title": "Making sites using Cloudflare easier to find",
-   "url": "https://blog.cloudflare.com/ai-discovery/",
-   "sources": [
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-08T19:06:08.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
-  },
-  {
-   "id": "889eea407518",
-   "title": "What’s a “software factory” anyway?",
-   "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-08T16:59:28.000Z",
-   "firstSeenAt": "2026-12-08T21:16:40.340Z"
   }
  ]
 }
