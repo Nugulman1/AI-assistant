@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T04:14:47.942Z",
+ "generatedAt": "2026-12-16T09:27:30.400Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -30,10 +30,10 @@
    "publishedAt": "2026-12-15T09:34:54.291Z",
    "hn": {
     "id": "50912948",
-    "points": 320,
-    "comments": 57
+    "points": 641,
+    "comments": 144
    },
-   "score": 24,
+   "score": 30,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -47,10 +47,10 @@
    "publishedAt": "2026-12-14T19:25:33.000Z",
    "hn": {
     "id": "50895419",
-    "points": 504,
-    "comments": 174
+    "points": 507,
+    "comments": 177
    },
-   "score": 57,
+   "score": 59,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -64,8 +64,8 @@
    "publishedAt": "2026-12-14T18:00:00.000Z",
    "hn": {
     "id": "50895017",
-    "points": 1669,
-    "comments": 1441
+    "points": 1676,
+    "comments": 1449
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -80,10 +80,10 @@
    "publishedAt": "2026-12-14T13:24:54.193Z",
    "hn": {
     "id": "50894248",
-    "points": 541,
-    "comments": 219
+    "points": 545,
+    "comments": 220
    },
-   "score": 138,
+   "score": 139,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -95,12 +95,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-15T02:56:49.280Z",
-   "score": 118,
+   "score": 126,
    "firstSeenAt": "2026-12-15T06:27:53.123Z",
    "hn": {
     "id": "50905666",
-    "points": 360,
-    "comments": 123
+    "points": 429,
+    "comments": 151
    }
   },
   {
@@ -115,8 +115,8 @@
    "firstSeenAt": "2026-12-14T00:43:26.776Z",
    "hn": {
     "id": "50899404",
-    "points": 907,
-    "comments": 434
+    "points": 919,
+    "comments": 437
    }
   },
   {
@@ -271,21 +271,82 @@
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
   },
   {
-   "id": "d73b43d5c235",
-   "title": "Anneal : Formal verification for Rust programs in Lean 4",
-   "url": "https://anneal.rs/",
+   "id": "36c4e3a57063",
+   "title": "I figured out how to handle cell phones in my classroom",
+   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
    "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-08T16:16:08.202Z",
-   "score": 19,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z",
+   "publishedAt": "2026-12-16T04:54:00.000Z",
    "hn": {
-    "id": "50818064",
-    "points": 770,
-    "comments": 219
-   }
+    "id": "50915069",
+    "points": 325,
+    "comments": 211
+   },
+   "firstSeenAt": "2026-12-16T09:27:30.400Z"
+  },
+  {
+   "id": "e04ac360ed23",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T22:07:20.000Z",
+   "hn": {
+    "id": "50911482",
+    "points": 410,
+    "comments": 118
+   },
+   "firstSeenAt": "2026-12-16T09:27:30.400Z"
+  },
+  {
+   "id": "9ac42ff3e212",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-15T18:02:09.000Z",
+   "hn": {
+    "id": "50908326",
+    "points": 343,
+    "comments": 282
+   },
+   "firstSeenAt": "2026-12-16T09:27:30.400Z"
+  },
+  {
+   "id": "652e30043148",
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "url": "https://huggingface.co/papers/2612.24800",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-14T19:00:00.000Z",
+   "score": 25,
+   "firstSeenAt": "2026-12-16T09:27:30.400Z"
+  },
+  {
+   "id": "de9ed562e885",
+   "title": "Finding scientific opportunities for artificial intelligence",
+   "url": "https://huggingface.co/papers/2612.23625",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-14T19:00:00.000Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-16T09:27:30.400Z"
+  },
+  {
+   "id": "cc28a62b65c2",
+   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+   "url": "https://huggingface.co/papers/2612.24999",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-14T19:00:00.000Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
   {
    "id": "99279744a8b4",
@@ -297,8 +358,8 @@
    "publishedAt": "2026-12-16T00:36:57.000Z",
    "hn": {
     "id": "50913048",
-    "points": 467,
-    "comments": 216
+    "points": 778,
+    "comments": 268
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -312,8 +373,8 @@
    "publishedAt": "2026-12-15T20:48:44.000Z",
    "hn": {
     "id": "50910525",
-    "points": 347,
-    "comments": 100
+    "points": 370,
+    "comments": 104
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -327,8 +388,8 @@
    "publishedAt": "2026-12-15T19:14:36.000Z",
    "hn": {
     "id": "50909348",
-    "points": 669,
-    "comments": 254
+    "points": 850,
+    "comments": 308
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -342,8 +403,8 @@
    "publishedAt": "2026-12-15T16:03:32.000Z",
    "hn": {
     "id": "50906571",
-    "points": 1903,
-    "comments": 982
+    "points": 2160,
+    "comments": 1076
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -357,8 +418,8 @@
    "publishedAt": "2026-12-15T15:26:14.000Z",
    "hn": {
     "id": "50906074",
-    "points": 586,
-    "comments": 426
+    "points": 610,
+    "comments": 441
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -372,8 +433,8 @@
    "publishedAt": "2026-12-15T11:35:41.000Z",
    "hn": {
     "id": "50903585",
-    "points": 545,
-    "comments": 357
+    "points": 560,
+    "comments": 378
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -387,7 +448,7 @@
    "publishedAt": "2026-12-14T21:12:33.000Z",
    "hn": {
     "id": "50897197",
-    "points": 309,
+    "points": 310,
     "comments": 77
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
@@ -402,8 +463,8 @@
    "publishedAt": "2026-12-14T18:25:33.000Z",
    "hn": {
     "id": "50894420",
-    "points": 326,
-    "comments": 553
+    "points": 328,
+    "comments": 556
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -415,7 +476,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T17:59:09.958Z",
-   "score": 18,
+   "score": 19,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -426,7 +487,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T17:05:19.472Z",
-   "score": 24,
+   "score": 29,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -437,7 +498,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T13:41:36.281Z",
-   "score": 33,
+   "score": 39,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -448,7 +509,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T18:09:15.437Z",
-   "score": 12,
+   "score": 15,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -459,7 +520,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T13:58:30.344Z",
-   "score": 15,
+   "score": 18,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -470,7 +531,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T14:28:57.882Z",
-   "score": 10,
+   "score": 12,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -481,7 +542,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T14:53:50.296Z",
-   "score": 15,
+   "score": 16,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -492,7 +553,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 10,
+   "score": 33,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -503,7 +564,7 @@
     "HF Papers"
    ],
    "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 1,
+   "score": 8,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -606,8 +667,8 @@
    "publishedAt": "2026-12-14T20:43:21.000Z",
    "hn": {
     "id": "50896804",
-    "points": 459,
-    "comments": 159
+    "points": 461,
+    "comments": 160
    },
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
@@ -621,8 +682,8 @@
    "publishedAt": "2026-12-14T19:14:50.000Z",
    "hn": {
     "id": "50895210",
-    "points": 421,
-    "comments": 204
+    "points": 423,
+    "comments": 214
    },
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
@@ -636,7 +697,7 @@
    "publishedAt": "2026-12-14T15:21:29.000Z",
    "hn": {
     "id": "50891222",
-    "points": 320,
+    "points": 321,
     "comments": 133
    },
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
@@ -649,7 +710,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T13:21:48.154Z",
-   "score": 104,
+   "score": 124,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -660,7 +721,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T09:23:00.552Z",
-   "score": 37,
+   "score": 39,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -671,7 +732,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T02:49:59.857Z",
-   "score": 35,
+   "score": 38,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -682,7 +743,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T02:29:31.564Z",
-   "score": 27,
+   "score": 28,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -812,7 +873,7 @@
    "publishedAt": "2026-12-14T18:28:49.000Z",
    "hn": {
     "id": "50894458",
-    "points": 938,
+    "points": 944,
     "comments": 113
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
@@ -827,7 +888,7 @@
    "publishedAt": "2026-12-14T18:00:33.000Z",
    "hn": {
     "id": "50893962",
-    "points": 412,
+    "points": 414,
     "comments": 179
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
@@ -857,8 +918,8 @@
    "publishedAt": "2026-12-14T16:32:17.000Z",
    "hn": {
     "id": "50892409",
-    "points": 547,
-    "comments": 118
+    "points": 552,
+    "comments": 119
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -902,7 +963,7 @@
    "publishedAt": "2026-12-14T12:40:17.000Z",
    "hn": {
     "id": "50889013",
-    "points": 2330,
+    "points": 2338,
     "comments": 998
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
@@ -917,8 +978,8 @@
    "publishedAt": "2026-12-14T11:52:31.000Z",
    "hn": {
     "id": "50888574",
-    "points": 1761,
-    "comments": 278
+    "points": 1766,
+    "comments": 279
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -932,8 +993,8 @@
    "publishedAt": "2026-12-14T10:40:24.000Z",
    "hn": {
     "id": "50888073",
-    "points": 547,
-    "comments": 230
+    "points": 548,
+    "comments": 231
    },
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
@@ -1016,7 +1077,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-14T23:59:53.362Z",
-   "score": 48,
+   "score": 49,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -1038,7 +1099,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T04:13:52.135Z",
-   "score": 106,
+   "score": 117,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -3334,174 +3395,6 @@
    ],
    "publishedAt": "2026-12-09T16:27:02.000Z",
    "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "822d43672cad",
-   "title": "After the Lead Detonation in Iowa",
-   "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T20:58:32.000Z",
-   "hn": {
-    "id": "50814491",
-    "points": 369,
-    "comments": 240
-   },
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "35c58d1d62c1",
-   "title": "Vega",
-   "url": "https://www.nianticspatial.com/blog/vega",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T19:19:10.000Z",
-   "hn": {
-    "id": "50813095",
-    "points": 494,
-    "comments": 130
-   },
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "bb3d53942d34",
-   "title": "State of AI, 2026",
-   "url": "https://openrouter.ai/state-of-ai/2026",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T17:00:16.000Z",
-   "hn": {
-    "id": "50810899",
-    "points": 618,
-    "comments": 198
-   },
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "1df66038322e",
-   "title": "Local LLM development is here?",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T11:43:29.000Z",
-   "hn": {
-    "id": "50806994",
-    "points": 499,
-    "comments": 420
-   },
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "a2897c0d55fc",
-   "title": "Making rustc faster with TPDE",
-   "url": "https://technop.org/blog/tpde/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T23:03:28.779Z",
-   "score": 59,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "9f58cbdd4452",
-   "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
-   "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T20:27:03.459Z",
-   "score": 34,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "b0c5abc71e6a",
-   "title": "Inside the Intel 8087 chip: logarithm algorithms",
-   "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T18:49:35.333Z",
-   "score": 11,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "866537f71701",
-   "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-   "url": "https://huggingface.co/papers/2612.12517",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-07T19:00:00.000Z",
-   "score": 26,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "0a9233d939a5",
-   "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-   "url": "https://huggingface.co/papers/2612.12838",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-07T19:00:00.000Z",
-   "score": 14,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "ffb92e7f224a",
-   "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-   "url": "https://huggingface.co/papers/2612.13684",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-07T19:00:00.000Z",
-   "score": 5,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "8b560a012b10",
-   "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-   "url": "https://huggingface.co/papers/2612.12434",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-07T19:00:00.000Z",
-   "score": 3,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "92ab4a24329e",
-   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-   "url": "https://huggingface.co/papers/2612.13700",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-07T19:00:00.000Z",
-   "score": 3,
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "9a633cb62f88",
-   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-   "sources": [
-    "Simon Willison"
-   ],
-   "publishedAt": "2026-12-09T04:01:29.000Z",
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
-  },
-  {
-   "id": "c24a355f97c9",
-   "title": "Correct Software II: What Went Wrong",
-   "url": "http://brooker.co.za/blog/2026/12/08/incorrectness.html",
-   "sources": [
-    "Marc Brooker"
-   ],
-   "publishedAt": "2026-12-08T00:00:00.000Z",
-   "firstSeenAt": "2026-12-09T05:23:31.656Z"
   }
  ]
 }
