@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T19:23:39.036Z",
+ "generatedAt": "2026-12-17T01:43:36.898Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -20,6 +20,23 @@
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
+   "id": "3f70e2191e2e",
+   "title": "Own Your Phone Initiative",
+   "url": "https://www.ownyourphone.org/",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T19:08:26.447Z",
+   "hn": {
+    "id": "50925154",
+    "points": 678,
+    "comments": 222
+   },
+   "score": 43,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
    "id": "a20a939e35b4",
    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
@@ -30,8 +47,8 @@
    "publishedAt": "2026-12-15T09:34:54.291Z",
    "hn": {
     "id": "50912948",
-    "points": 969,
-    "comments": 307
+    "points": 998,
+    "comments": 318
    },
    "score": 36,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
@@ -95,12 +112,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-15T02:56:49.280Z",
-   "score": 137,
+   "score": 141,
    "firstSeenAt": "2026-12-15T06:27:53.123Z",
    "hn": {
     "id": "50905666",
-    "points": 506,
-    "comments": 191
+    "points": 516,
+    "comments": 198
    }
   },
   {
@@ -254,21 +271,216 @@
    }
   },
   {
-   "id": "c4d12c020c93",
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "id": "ae943c8f3d36",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
    "sources": [
-    "Hacker News",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T23:28:40.000Z",
+   "hn": {
+    "id": "50927814",
+    "points": 846,
+    "comments": 374
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "6d4819b4d7e6",
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T19:19:40.000Z",
+   "hn": {
+    "id": "50924548",
+    "points": 323,
+    "comments": 94
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "bb39e611ba3a",
+   "title": "The end of Anna's Archive",
+   "url": "https://annas-archive.gl/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T18:58:40.000Z",
+   "hn": {
+    "id": "50924202",
+    "points": 2327,
+    "comments": 552
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "d46bf1f101ad",
+   "title": "AI undermines decades of research on effective problem solving",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T16:23:17.000Z",
+   "hn": {
+    "id": "50921804",
+    "points": 371,
+    "comments": 164
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "bc9e82c2ed0c",
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "url": "https://www.allstate.com/serviceupdate",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T16:22:03.000Z",
+   "hn": {
+    "id": "50921788",
+    "points": 419,
+    "comments": 324
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "07fc61cf5d9f",
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "url": "https://github.com/saadkamal/opensky",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T15:19:06.000Z",
+   "hn": {
+    "id": "50920909",
+    "points": 431,
+    "comments": 112
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "8eb0b20de3aa",
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T14:29:14.000Z",
+   "hn": {
+    "id": "50920167",
+    "points": 427,
+    "comments": 195
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "4d5cb1610999",
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "sources": [
     "Lobsters"
    ],
-   "publishedAt": "2026-12-08T19:57:30.000Z",
-   "hn": {
-    "id": "50813672",
-    "points": 499,
-    "comments": 207
-   },
+   "publishedAt": "2026-12-16T19:57:12.951Z",
+   "score": 184,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "86423bdb1c5b",
+   "title": "Feed readers have design issues",
+   "url": "https://dynomight.net/feed-readers/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T21:10:20.167Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "6e2da97c3f7a",
+   "title": "Decoupling the Unix Dynamic Linker from the C Library",
+   "url": "https://arxiv.org/abs/2612.23815",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T15:13:49.547Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "c32693ba55ad",
+   "title": "Rewriting Paperback in Rust, mostly by hand",
+   "url": "https://quin.fyi/posts/paperback-rust.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T11:11:30.312Z",
    "score": 14,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "715fceaa2621",
+   "title": "Post-quantum JWT and HTTP headers",
+   "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T15:54:06.809Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "b73710a17d4f",
+   "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+   "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T11:27:40.701Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "a56a40bb86bc",
+   "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+   "url": "https://hexagonmath.org/pdf/2612.02490v1",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T12:11:31.112Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "057414f2b5dc",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-16T20:03:38.000Z",
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "23695ecd0b83",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-16T16:00:35.000Z",
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "8f1996a451e2",
+   "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+   "url": "https://lwn.net/Articles/1112856/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-17T00:15:32.000Z",
+   "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
    "id": "6d1aade10c4e",
@@ -280,8 +492,8 @@
    "publishedAt": "2026-12-16T16:03:28.000Z",
    "hn": {
     "id": "50921547",
-    "points": 470,
-    "comments": 215
+    "points": 637,
+    "comments": 301
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -295,8 +507,8 @@
    "publishedAt": "2026-12-16T15:54:59.000Z",
    "hn": {
     "id": "50921426",
-    "points": 378,
-    "comments": 135
+    "points": 558,
+    "comments": 222
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -310,8 +522,8 @@
    "publishedAt": "2026-12-16T12:26:54.000Z",
    "hn": {
     "id": "50918608",
-    "points": 377,
-    "comments": 363
+    "points": 405,
+    "comments": 405
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -325,8 +537,8 @@
    "publishedAt": "2026-12-16T11:02:32.000Z",
    "hn": {
     "id": "50917761",
-    "points": 552,
-    "comments": 331
+    "points": 560,
+    "comments": 336
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -340,8 +552,8 @@
    "publishedAt": "2026-12-16T10:14:21.000Z",
    "hn": {
     "id": "50917360",
-    "points": 391,
-    "comments": 77
+    "points": 444,
+    "comments": 86
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -355,8 +567,8 @@
    "publishedAt": "2026-12-16T09:09:48.000Z",
    "hn": {
     "id": "50916849",
-    "points": 301,
-    "comments": 203
+    "points": 328,
+    "comments": 219
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -370,8 +582,8 @@
    "publishedAt": "2026-12-16T03:26:39.000Z",
    "hn": {
     "id": "50914441",
-    "points": 454,
-    "comments": 268
+    "points": 500,
+    "comments": 288
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -385,8 +597,8 @@
    "publishedAt": "2026-12-15T21:57:34.000Z",
    "hn": {
     "id": "50911359",
-    "points": 364,
-    "comments": 422
+    "points": 385,
+    "comments": 437
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -398,7 +610,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T09:04:45.204Z",
-   "score": 43,
+   "score": 50,
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
   {
@@ -409,7 +621,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T16:05:15.037Z",
-   "score": 28,
+   "score": 64,
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
   {
@@ -420,7 +632,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T23:31:22.443Z",
-   "score": 28,
+   "score": 36,
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
   {
@@ -524,8 +736,8 @@
    "publishedAt": "2026-12-16T04:54:00.000Z",
    "hn": {
     "id": "50915069",
-    "points": 601,
-    "comments": 463
+    "points": 627,
+    "comments": 493
    },
    "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
@@ -539,8 +751,8 @@
    "publishedAt": "2026-12-15T22:07:20.000Z",
    "hn": {
     "id": "50911482",
-    "points": 596,
-    "comments": 174
+    "points": 607,
+    "comments": 179
    },
    "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
@@ -554,8 +766,8 @@
    "publishedAt": "2026-12-15T18:02:09.000Z",
    "hn": {
     "id": "50908326",
-    "points": 403,
-    "comments": 320
+    "points": 413,
+    "comments": 334
    },
    "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
@@ -602,8 +814,8 @@
    "publishedAt": "2026-12-16T00:36:57.000Z",
    "hn": {
     "id": "50913048",
-    "points": 1120,
-    "comments": 382
+    "points": 1168,
+    "comments": 394
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -617,7 +829,7 @@
    "publishedAt": "2026-12-15T20:48:44.000Z",
    "hn": {
     "id": "50910525",
-    "points": 401,
+    "points": 404,
     "comments": 115
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
@@ -632,8 +844,8 @@
    "publishedAt": "2026-12-15T19:14:36.000Z",
    "hn": {
     "id": "50909348",
-    "points": 1070,
-    "comments": 411
+    "points": 1098,
+    "comments": 432
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -647,8 +859,8 @@
    "publishedAt": "2026-12-15T16:03:32.000Z",
    "hn": {
     "id": "50906571",
-    "points": 2454,
-    "comments": 1235
+    "points": 2481,
+    "comments": 1254
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -662,8 +874,8 @@
    "publishedAt": "2026-12-15T15:26:14.000Z",
    "hn": {
     "id": "50906074",
-    "points": 646,
-    "comments": 458
+    "points": 659,
+    "comments": 460
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -677,8 +889,8 @@
    "publishedAt": "2026-12-15T11:35:41.000Z",
    "hn": {
     "id": "50903585",
-    "points": 575,
-    "comments": 389
+    "points": 584,
+    "comments": 392
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -720,7 +932,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T17:59:09.958Z",
-   "score": 26,
+   "score": 27,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
   {
@@ -954,7 +1166,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T13:21:48.154Z",
-   "score": 153,
+   "score": 159,
    "firstSeenAt": "2026-12-15T15:18:56.566Z"
   },
   {
@@ -1343,7 +1555,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-15T04:13:52.135Z",
-   "score": 131,
+   "score": 134,
    "firstSeenAt": "2026-12-15T06:27:53.123Z"
   },
   {
@@ -3313,332 +3525,6 @@
    ],
    "publishedAt": "2026-12-10T00:10:15.000Z",
    "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "01e446e724c0",
-   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T19:55:07.000Z",
-   "hn": {
-    "id": "50827884",
-    "points": 658,
-    "comments": 277
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "5f4091683812",
-   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-   "url": "https://twitter.com/i/trending/2130681329087906197",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T18:43:50.000Z",
-   "hn": {
-    "id": "50826766",
-    "points": 1134,
-    "comments": 669
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "b0a7e1f9bc06",
-   "title": "The internet needs new locks. Don't let NSA pick them",
-   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T18:16:47.000Z",
-   "hn": {
-    "id": "50826306",
-    "points": 1284,
-    "comments": 534
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "653aa9a9ff91",
-   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-   "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T17:39:04.000Z",
-   "hn": {
-    "id": "50825765",
-    "points": 555,
-    "comments": 379
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "0c723064f3e2",
-   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T17:01:47.000Z",
-   "hn": {
-    "id": "50825254",
-    "points": 495,
-    "comments": 188
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "ca703b2957d0",
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "url": "https://weightspacelabs.ai/theta/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T14:59:58.000Z",
-   "hn": {
-    "id": "50823377",
-    "points": 600,
-    "comments": 199
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "d724972858ae",
-   "title": "Why are we taking AI executives seriously?",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T14:23:33.000Z",
-   "hn": {
-    "id": "50822944",
-    "points": 843,
-    "comments": 784
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "99285392082d",
-   "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-   "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T05:08:06.000Z",
-   "hn": {
-    "id": "50818663",
-    "points": 496,
-    "comments": 267
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "6130e30c0c4d",
-   "title": "I am curious about the anti-AI motivations",
-   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T18:25:27.000Z",
-   "hn": {
-    "id": "50812260",
-    "points": 502,
-    "comments": 1289
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "5074b5c36e31",
-   "title": "Frank Miller has died",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T17:15:28.000Z",
-   "hn": {
-    "id": "50811152",
-    "points": 342,
-    "comments": 152
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "11a77dd5a0e9",
-   "title": "Life has seven secrets but I can only remember one at a time",
-   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T16:36:12.000Z",
-   "hn": {
-    "id": "50810573",
-    "points": 365,
-    "comments": 126
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "7a555a4b816e",
-   "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
-   "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-08T12:29:24.000Z",
-   "hn": {
-    "id": "50807349",
-    "points": 301,
-    "comments": 6
-   },
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "f9f30098e3a7",
-   "title": "Proofs for free",
-   "url": "https://elm-lang.org/news/proofs-for-free",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T14:33:41.902Z",
-   "score": 86,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "60c98a663be1",
-   "title": "What is your personal infosec setup?",
-   "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T10:38:00.708Z",
-   "score": 40,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "25d088c26294",
-   "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
-   "url": "https://neovim.io/news/release-0.13/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T18:36:16.507Z",
-   "score": 74,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "3d6df33eaacc",
-   "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-   "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T11:44:20.844Z",
-   "score": 23,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "7d81be0d1c27",
-   "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-   "url": "https://www.slcyber.io/research/nemesiis-writeup",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T08:15:30.312Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "312f01b24447",
-   "title": "An open letter to web framework authors",
-   "url": "https://open-letter-web-devs.stardustdb.com/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-08T16:14:06.799Z",
-   "score": 21,
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "550e879ddd76",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-09T18:00:00.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "cb517d005a38",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-09T16:00:00.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "e76431827bf2",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-09T09:00:00.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "2bb06643ac9e",
-   "title": "[$] More debate around the hierarchical bandwidth server",
-   "url": "https://lwn.net/Articles/1110599/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-09T14:53:50.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "635cc92de2e9",
-   "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-   "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-   "sources": [
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-09T20:27:24.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "7bda6312b38a",
-   "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-   "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-   "sources": [
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-09T14:00:00.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "b7804f40c809",
-   "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-   "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-   "sources": [
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-09T14:00:00.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
-  },
-  {
-   "id": "0dde7744e969",
-   "title": "Building a bare-metal cloud provider with 48 people: Railway",
-   "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-09T16:27:02.000Z",
-   "firstSeenAt": "2026-12-09T23:59:21.660Z"
   }
  ]
 }
