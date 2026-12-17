@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:43:36.898Z",
+ "generatedAt": "2026-12-17T15:43:47.063Z",
  "items": [
   {
    "id": "b853306c1109",
@@ -20,6 +20,40 @@
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
   },
   {
+   "id": "b5bd8a025f35",
+   "title": "Linux privilege escalation on every kernel from v4.20",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T22:54:22.639Z",
+   "hn": {
+    "id": "50928210",
+    "points": 556,
+    "comments": 233
+   },
+   "score": 41,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "a495c873ee90",
+   "title": "Upcoming Critical PHP Security Release",
+   "url": "https://www.php.net/archive/2026.php",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T19:56:01.000Z",
+   "hn": {
+    "id": "50925121",
+    "points": 354,
+    "comments": 218
+   },
+   "score": 14,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
    "id": "3f70e2191e2e",
    "title": "Own Your Phone Initiative",
    "url": "https://www.ownyourphone.org/",
@@ -30,11 +64,45 @@
    "publishedAt": "2026-12-16T19:08:26.447Z",
    "hn": {
     "id": "50925154",
-    "points": 678,
-    "comments": 222
+    "points": 1546,
+    "comments": 437
    },
-   "score": 43,
+   "score": 93,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
+  },
+  {
+   "id": "bb39e611ba3a",
+   "title": "The end of Anna's Archive",
+   "url": "https://annas-archive.gl/",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T18:58:40.000Z",
+   "hn": {
+    "id": "50924202",
+    "points": 3630,
+    "comments": 939
+   },
+   "firstSeenAt": "2026-12-17T01:43:36.898Z",
+   "score": 135
+  },
+  {
+   "id": "4d5cb1610999",
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T18:53:47.000Z",
+   "score": 491,
+   "firstSeenAt": "2026-12-17T01:43:36.898Z",
+   "hn": {
+    "id": "50924121",
+    "points": 710,
+    "comments": 154
+   }
   },
   {
    "id": "a20a939e35b4",
@@ -47,8 +115,8 @@
    "publishedAt": "2026-12-15T09:34:54.291Z",
    "hn": {
     "id": "50912948",
-    "points": 998,
-    "comments": 318
+    "points": 1016,
+    "comments": 332
    },
    "score": 36,
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
@@ -271,6 +339,270 @@
    }
   },
   {
+   "id": "45a93c46fa75",
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-17T14:24:52.000Z",
+   "hn": {
+    "id": "50936183",
+    "points": 315,
+    "comments": 53
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "5305cc29dec7",
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-17T09:18:12.000Z",
+   "hn": {
+    "id": "50933107",
+    "points": 468,
+    "comments": 214
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "3d0c313841b4",
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "url": "https://news.ycombinator.com/item?id=50927980",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T23:44:46.000Z",
+   "hn": {
+    "id": "50927980",
+    "points": 2229,
+    "comments": 898
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "eb0a3fbf4a08",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T23:02:25.000Z",
+   "hn": {
+    "id": "50927560",
+    "points": 412,
+    "comments": 116
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "be901542c0f0",
+   "title": "Windscribe Is Leaving Canada",
+   "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T22:05:48.000Z",
+   "hn": {
+    "id": "50926931",
+    "points": 698,
+    "comments": 151
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "46a107ca0988",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T20:07:25.000Z",
+   "hn": {
+    "id": "50925298",
+    "points": 347,
+    "comments": 134
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "82c50b68cd11",
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T18:45:47.000Z",
+   "hn": {
+    "id": "50923985",
+    "points": 406,
+    "comments": 100
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "3ce37fa06bf0",
+   "title": "Hebrew Wikipedia's Erasure of Palestinians",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T17:57:20.000Z",
+   "hn": {
+    "id": "50923220",
+    "points": 387,
+    "comments": 96
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "95fbe390efb8",
+   "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+   "url": "https://blog.ui.com/article/introducing-unifi-remote",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-16T12:02:30.000Z",
+   "hn": {
+    "id": "50918356",
+    "points": 300,
+    "comments": 129
+   },
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "4e9ab03b985e",
+   "title": "Introducing HTC, The Haskell Typechecker",
+   "url": "https://artingh.com/posts/introducing-htc/index.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-17T12:36:56.096Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "18017fe75933",
+   "title": "RIP, Kovacs",
+   "url": "https://aphyr.com/posts/432-rip-kovacs",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-17T06:02:31.099Z",
+   "score": 36,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "7b75da981809",
+   "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+   "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T21:47:54.978Z",
+   "score": 34,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "f278ee661c1d",
+   "title": "Faster Program Loading on Linux",
+   "url": "https://arxiv.org/abs/2612.23814",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-16T21:17:52.921Z",
+   "score": 20,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "57fa64c29c2f",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "https://huggingface.co/papers/2612.25958",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-15T19:00:00.000Z",
+   "score": 53,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "e18d50b4bca9",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "url": "https://huggingface.co/papers/2612.26075",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-15T19:00:00.000Z",
+   "score": 40,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "a6bdc50cf095",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+   "url": "https://huggingface.co/papers/2612.26709",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-15T19:00:00.000Z",
+   "score": 32,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "852911b8efe3",
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+   "url": "https://huggingface.co/papers/2612.26190",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-15T19:00:00.000Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "e7565dd661c4",
+   "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+   "url": "https://huggingface.co/papers/2612.26079",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-15T19:00:00.000Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "3bf7f4bcfffb",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-17T00:00:00.000Z",
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "b9de1aecdba0",
+   "title": "[$] The trouble with FUSE mounts in user namespaces",
+   "url": "https://lwn.net/Articles/1112005/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-17T15:27:30.000Z",
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
+   "id": "5a75674da0fb",
+   "title": "Owning the story and outsourcing visuals to AI",
+   "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+   "sources": [
+    "Martin Fowler"
+   ],
+   "publishedAt": "2026-12-17T14:36:00.000Z",
+   "firstSeenAt": "2026-12-17T15:43:47.063Z"
+  },
+  {
    "id": "ae943c8f3d36",
    "title": "I don't want your goddamn Claude output",
    "url": "https://news.ycombinator.com/item?id=50927814",
@@ -280,8 +612,8 @@
    "publishedAt": "2026-12-16T23:28:40.000Z",
    "hn": {
     "id": "50927814",
-    "points": 846,
-    "comments": 374
+    "points": 1699,
+    "comments": 763
    },
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
@@ -295,23 +627,8 @@
    "publishedAt": "2026-12-16T19:19:40.000Z",
    "hn": {
     "id": "50924548",
-    "points": 323,
-    "comments": 94
-   },
-   "firstSeenAt": "2026-12-17T01:43:36.898Z"
-  },
-  {
-   "id": "bb39e611ba3a",
-   "title": "The end of Anna's Archive",
-   "url": "https://annas-archive.gl/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-16T18:58:40.000Z",
-   "hn": {
-    "id": "50924202",
-    "points": 2327,
-    "comments": 552
+    "points": 542,
+    "comments": 144
    },
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
@@ -325,8 +642,8 @@
    "publishedAt": "2026-12-16T16:23:17.000Z",
    "hn": {
     "id": "50921804",
-    "points": 371,
-    "comments": 164
+    "points": 574,
+    "comments": 240
    },
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
@@ -340,8 +657,8 @@
    "publishedAt": "2026-12-16T16:22:03.000Z",
    "hn": {
     "id": "50921788",
-    "points": 419,
-    "comments": 324
+    "points": 540,
+    "comments": 391
    },
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
@@ -355,8 +672,8 @@
    "publishedAt": "2026-12-16T15:19:06.000Z",
    "hn": {
     "id": "50920909",
-    "points": 431,
-    "comments": 112
+    "points": 577,
+    "comments": 149
    },
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
@@ -370,20 +687,9 @@
    "publishedAt": "2026-12-16T14:29:14.000Z",
    "hn": {
     "id": "50920167",
-    "points": 427,
-    "comments": 195
+    "points": 506,
+    "comments": 247
    },
-   "firstSeenAt": "2026-12-17T01:43:36.898Z"
-  },
-  {
-   "id": "4d5cb1610999",
-   "title": "Internet Friends",
-   "url": "https://xkcd.com/3338/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-16T19:57:12.951Z",
-   "score": 184,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
@@ -394,7 +700,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T21:10:20.167Z",
-   "score": 17,
+   "score": 48,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
@@ -405,7 +711,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T15:13:49.547Z",
-   "score": 15,
+   "score": 24,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
@@ -416,7 +722,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T11:11:30.312Z",
-   "score": 14,
+   "score": 19,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
@@ -427,7 +733,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T15:54:06.809Z",
-   "score": 15,
+   "score": 18,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
@@ -438,7 +744,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T11:27:40.701Z",
-   "score": 15,
+   "score": 21,
    "firstSeenAt": "2026-12-17T01:43:36.898Z"
   },
   {
@@ -492,8 +798,8 @@
    "publishedAt": "2026-12-16T16:03:28.000Z",
    "hn": {
     "id": "50921547",
-    "points": 637,
-    "comments": 301
+    "points": 731,
+    "comments": 331
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -507,8 +813,8 @@
    "publishedAt": "2026-12-16T15:54:59.000Z",
    "hn": {
     "id": "50921426",
-    "points": 558,
-    "comments": 222
+    "points": 607,
+    "comments": 246
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -522,8 +828,8 @@
    "publishedAt": "2026-12-16T12:26:54.000Z",
    "hn": {
     "id": "50918608",
-    "points": 405,
-    "comments": 405
+    "points": 420,
+    "comments": 422
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -537,8 +843,8 @@
    "publishedAt": "2026-12-16T11:02:32.000Z",
    "hn": {
     "id": "50917761",
-    "points": 560,
-    "comments": 336
+    "points": 575,
+    "comments": 346
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -552,8 +858,8 @@
    "publishedAt": "2026-12-16T10:14:21.000Z",
    "hn": {
     "id": "50917360",
-    "points": 444,
-    "comments": 86
+    "points": 476,
+    "comments": 92
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -567,8 +873,8 @@
    "publishedAt": "2026-12-16T09:09:48.000Z",
    "hn": {
     "id": "50916849",
-    "points": 328,
-    "comments": 219
+    "points": 335,
+    "comments": 238
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -582,8 +888,8 @@
    "publishedAt": "2026-12-16T03:26:39.000Z",
    "hn": {
     "id": "50914441",
-    "points": 500,
-    "comments": 288
+    "points": 511,
+    "comments": 296
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -597,8 +903,8 @@
    "publishedAt": "2026-12-15T21:57:34.000Z",
    "hn": {
     "id": "50911359",
-    "points": 385,
-    "comments": 437
+    "points": 399,
+    "comments": 450
    },
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
@@ -610,7 +916,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T09:04:45.204Z",
-   "score": 50,
+   "score": 57,
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
   {
@@ -621,7 +927,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-16T16:05:15.037Z",
-   "score": 64,
+   "score": 85,
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
   },
   {
@@ -736,8 +1042,8 @@
    "publishedAt": "2026-12-16T04:54:00.000Z",
    "hn": {
     "id": "50915069",
-    "points": 627,
-    "comments": 493
+    "points": 655,
+    "comments": 516
    },
    "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
@@ -751,8 +1057,8 @@
    "publishedAt": "2026-12-15T22:07:20.000Z",
    "hn": {
     "id": "50911482",
-    "points": 607,
-    "comments": 179
+    "points": 613,
+    "comments": 184
    },
    "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
@@ -766,8 +1072,8 @@
    "publishedAt": "2026-12-15T18:02:09.000Z",
    "hn": {
     "id": "50908326",
-    "points": 413,
-    "comments": 334
+    "points": 420,
+    "comments": 338
    },
    "firstSeenAt": "2026-12-16T09:27:30.400Z"
   },
@@ -814,8 +1120,8 @@
    "publishedAt": "2026-12-16T00:36:57.000Z",
    "hn": {
     "id": "50913048",
-    "points": 1168,
-    "comments": 394
+    "points": 1202,
+    "comments": 401
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -829,8 +1135,8 @@
    "publishedAt": "2026-12-15T20:48:44.000Z",
    "hn": {
     "id": "50910525",
-    "points": 404,
-    "comments": 115
+    "points": 408,
+    "comments": 117
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -844,8 +1150,8 @@
    "publishedAt": "2026-12-15T19:14:36.000Z",
    "hn": {
     "id": "50909348",
-    "points": 1098,
-    "comments": 432
+    "points": 1115,
+    "comments": 440
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -859,8 +1165,8 @@
    "publishedAt": "2026-12-15T16:03:32.000Z",
    "hn": {
     "id": "50906571",
-    "points": 2481,
-    "comments": 1254
+    "points": 2503,
+    "comments": 1270
    },
    "firstSeenAt": "2026-12-16T04:14:47.942Z"
   },
@@ -3315,216 +3621,6 @@
    ],
    "publishedAt": "2026-12-10T17:36:16.000Z",
    "firstSeenAt": "2026-12-11T02:29:28.404Z"
-  },
-  {
-   "id": "1eeca6e0621d",
-   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-10T04:24:35.000Z",
-   "hn": {
-    "id": "50833479",
-    "points": 445,
-    "comments": 348
-   },
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "b1f8eb989256",
-   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-   "url": "https://olo-desktop.com/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T21:29:44.000Z",
-   "hn": {
-    "id": "50829167",
-    "points": 592,
-    "comments": 295
-   },
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "1717187d1159",
-   "title": "After Oakland installed classroom air purifiers, kids missed less school",
-   "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T21:16:45.000Z",
-   "hn": {
-    "id": "50828982",
-    "points": 735,
-    "comments": 364
-   },
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "177911766bc5",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T18:24:12.000Z",
-   "hn": {
-    "id": "50826435",
-    "points": 454,
-    "comments": 156
-   },
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "34d2663a43ca",
-   "title": "Ask HN: What are the best resources/examples for writing well?",
-   "url": "https://news.ycombinator.com/item?id=50820868",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T10:29:58.000Z",
-   "hn": {
-    "id": "50820868",
-    "points": 411,
-    "comments": 243
-   },
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "8952831a2600",
-   "title": "GameStop exits its entire Bitcoin position at below purchase price",
-   "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-09T00:32:14.000Z",
-   "hn": {
-    "id": "50816784",
-    "points": 304,
-    "comments": 210
-   },
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "98c783eeb362",
-   "title": "This Month in Redox - November 2026",
-   "url": "https://www.redox-os.org/news/this-month-261130/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-10T04:19:40.871Z",
-   "score": 26,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "74b7e615934f",
-   "title": "Lobsters NYC Meetup on the 11th of December",
-   "url": "https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T20:59:55.661Z",
-   "score": 17,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "bcfb4f214004",
-   "title": "Building a home wifi router",
-   "url": "https://www.youtube.com/watch?v=XJ351LOvpf0",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T20:51:04.412Z",
-   "score": 17,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "a804896fd721",
-   "title": "Why UUIDs won't protect your secrets",
-   "url": "https://alexsci.com/blog/uuids-and-idor/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T22:17:42.680Z",
-   "score": 19,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "a551dbe46c27",
-   "title": "Managing Ubuntu desktops",
-   "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-09T16:40:28.388Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "5eea0b719296",
-   "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-   "url": "https://huggingface.co/papers/2612.15097",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-08T19:00:00.000Z",
-   "score": 42,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "d8ffd718ba3a",
-   "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-   "url": "https://huggingface.co/papers/2612.13082",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-08T19:00:00.000Z",
-   "score": 38,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "c5ca59c62b5b",
-   "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
-   "url": "https://huggingface.co/papers/2612.14240",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-08T19:00:00.000Z",
-   "score": 29,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "db37a8d91c7a",
-   "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-   "url": "https://huggingface.co/papers/2612.13254",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-08T19:00:00.000Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "03d88a86c9e7",
-   "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-   "url": "https://huggingface.co/papers/2612.15486",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-08T19:00:00.000Z",
-   "score": 21,
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
-  },
-  {
-   "id": "ddfa881cd123",
-   "title": "[$] LWN.net Weekly Edition for December 10, 2026",
-   "url": "https://lwn.net/Articles/1111140/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-10T00:10:15.000Z",
-   "firstSeenAt": "2026-12-10T09:15:56.531Z"
   }
  ]
 }
