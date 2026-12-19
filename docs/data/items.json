@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T14:56:02.243Z",
+ "generatedAt": "2026-12-19T23:46:31.647Z",
  "items": [
   {
    "id": "1e81f7a864f1",
@@ -12,8 +12,8 @@
    "publishedAt": "2026-12-18T00:00:00.000Z",
    "hn": {
     "id": "50960304",
-    "points": 613,
-    "comments": 641
+    "points": 748,
+    "comments": 765
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -28,10 +28,10 @@
    "publishedAt": "2026-12-18T23:17:24.000Z",
    "hn": {
     "id": "50958822",
-    "points": 518,
-    "comments": 131
+    "points": 560,
+    "comments": 148
    },
-   "score": 55,
+   "score": 87,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -45,8 +45,8 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "hn": {
     "id": "50953208",
-    "points": 457,
-    "comments": 204
+    "points": 470,
+    "comments": 208
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -60,7 +60,24 @@
    ],
    "publishedAt": "2026-12-18T14:53:37.000Z",
    "firstSeenAt": "2026-12-18T15:41:33.130Z",
-   "score": 38
+   "score": 49
+  },
+  {
+   "id": "74e66f6ffe4d",
+   "title": "The irony behind Anna's Archive shutdown",
+   "url": "https://carette.xyz/posts/money_vs_justice/",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-18T12:27:33.000Z",
+   "score": 182,
+   "firstSeenAt": "2026-12-18T15:41:33.130Z",
+   "hn": {
+    "id": "50950493",
+    "points": 300,
+    "comments": 96
+   }
   },
   {
    "id": "98485e87b11c",
@@ -298,6 +315,173 @@
    "score": 12
   },
   {
+   "id": "d28a5b66f5ed",
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T19:18:21.000Z",
+   "hn": {
+    "id": "50968901",
+    "points": 325,
+    "comments": 56
+   },
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "dbac23fc743d",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T18:29:30.000Z",
+   "hn": {
+    "id": "50968353",
+    "points": 935,
+    "comments": 327
+   },
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "d608a5b0482f",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T16:14:51.000Z",
+   "hn": {
+    "id": "50966598",
+    "points": 1572,
+    "comments": 395
+   },
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "c8674f293dc3",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://twitter.com/mark_k/status/2134189805395120497",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T14:06:24.000Z",
+   "hn": {
+    "id": "50965083",
+    "points": 1854,
+    "comments": 678
+   },
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "4980d15ecb35",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T13:39:22.000Z",
+   "hn": {
+    "id": "50964854",
+    "points": 319,
+    "comments": 201
+   },
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "617b105302e2",
+   "title": "The wastefulness of tech",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T13:30:02.000Z",
+   "hn": {
+    "id": "50964784",
+    "points": 405,
+    "comments": 270
+   },
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "6d0aa04fdb47",
+   "title": "Are we over Electron yet?",
+   "url": "https://areweoverelectronyet.com",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T17:56:52.295Z",
+   "score": 23,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "2db2c8cac90f",
+   "title": "Now you can change GNOME default terminal",
+   "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T11:16:40.355Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "059e2e5ff050",
+   "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
+   "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T19:15:33.259Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "f1512f6a9363",
+   "title": "XMPP Channel Binding",
+   "url": "https://blog.prosody.im/channel-binding/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T10:50:04.257Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "43fbed713bc5",
+   "title": "Progress on Fearless SIMD since v1.0",
+   "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T13:32:48.208Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "f9ba1654410c",
+   "title": "The internet didn't get worse, you just got old",
+   "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T07:54:43.395Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
+   "id": "7f410c813295",
+   "title": "OpenWrt: Changes to the Security Support Policy",
+   "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T02:05:49.207Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-19T23:46:31.647Z"
+  },
+  {
    "id": "1dfcfc69a695",
    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
    "url": "https://news.ycombinator.com/item?id=50962809",
@@ -307,8 +491,8 @@
    "publishedAt": "2026-12-19T08:04:59.000Z",
    "hn": {
     "id": "50962809",
-    "points": 573,
-    "comments": 160
+    "points": 1049,
+    "comments": 309
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -322,8 +506,8 @@
    "publishedAt": "2026-12-19T05:17:10.000Z",
    "hn": {
     "id": "50961743",
-    "points": 331,
-    "comments": 163
+    "points": 357,
+    "comments": 184
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -337,8 +521,8 @@
    "publishedAt": "2026-12-19T03:07:18.000Z",
    "hn": {
     "id": "50960937",
-    "points": 331,
-    "comments": 111
+    "points": 398,
+    "comments": 152
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -352,8 +536,8 @@
    "publishedAt": "2026-12-19T01:31:44.000Z",
    "hn": {
     "id": "50960211",
-    "points": 326,
-    "comments": 202
+    "points": 421,
+    "comments": 264
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -367,8 +551,8 @@
    "publishedAt": "2026-12-18T21:51:46.000Z",
    "hn": {
     "id": "50957839",
-    "points": 326,
-    "comments": 132
+    "points": 345,
+    "comments": 155
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -382,8 +566,8 @@
    "publishedAt": "2026-12-18T21:47:17.000Z",
    "hn": {
     "id": "50957790",
-    "points": 586,
-    "comments": 504
+    "points": 685,
+    "comments": 661
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -397,8 +581,8 @@
    "publishedAt": "2026-12-18T21:24:54.000Z",
    "hn": {
     "id": "50957517",
-    "points": 639,
-    "comments": 186
+    "points": 739,
+    "comments": 227
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -412,8 +596,8 @@
    "publishedAt": "2026-12-18T20:56:56.000Z",
    "hn": {
     "id": "50957204",
-    "points": 317,
-    "comments": 123
+    "points": 350,
+    "comments": 129
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -427,8 +611,8 @@
    "publishedAt": "2026-12-18T20:50:26.000Z",
    "hn": {
     "id": "50957123",
-    "points": 407,
-    "comments": 245
+    "points": 447,
+    "comments": 273
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -442,8 +626,8 @@
    "publishedAt": "2026-12-18T20:06:49.000Z",
    "hn": {
     "id": "50956647",
-    "points": 346,
-    "comments": 67
+    "points": 402,
+    "comments": 75
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -457,8 +641,8 @@
    "publishedAt": "2026-12-18T19:57:18.000Z",
    "hn": {
     "id": "50956530",
-    "points": 366,
-    "comments": 106
+    "points": 409,
+    "comments": 116
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -472,8 +656,8 @@
    "publishedAt": "2026-12-18T18:04:36.000Z",
    "hn": {
     "id": "50954980",
-    "points": 325,
-    "comments": 26
+    "points": 353,
+    "comments": 27
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -487,8 +671,8 @@
    "publishedAt": "2026-12-18T14:18:32.000Z",
    "hn": {
     "id": "50951802",
-    "points": 322,
-    "comments": 137
+    "points": 334,
+    "comments": 140
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -500,7 +684,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T23:15:58.132Z",
-   "score": 89,
+   "score": 150,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -511,7 +695,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T21:14:25.742Z",
-   "score": 11,
+   "score": 13,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -522,7 +706,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T00:18:44.826Z",
-   "score": 10,
+   "score": 16,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -533,7 +717,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T23:51:53.519Z",
-   "score": 22,
+   "score": 29,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -566,8 +750,8 @@
    "publishedAt": "2026-12-18T18:20:59.000Z",
    "hn": {
     "id": "50955223",
-    "points": 487,
-    "comments": 92
+    "points": 512,
+    "comments": 97
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -581,8 +765,8 @@
    "publishedAt": "2026-12-18T18:06:01.000Z",
    "hn": {
     "id": "50955002",
-    "points": 1311,
-    "comments": 350
+    "points": 1434,
+    "comments": 377
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -596,8 +780,8 @@
    "publishedAt": "2026-12-18T16:33:12.000Z",
    "hn": {
     "id": "50953587",
-    "points": 758,
-    "comments": 616
+    "points": 807,
+    "comments": 659
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -611,8 +795,8 @@
    "publishedAt": "2026-12-18T16:15:01.000Z",
    "hn": {
     "id": "50953345",
-    "points": 731,
-    "comments": 407
+    "points": 793,
+    "comments": 440
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -626,7 +810,7 @@
    "publishedAt": "2026-12-18T14:10:45.000Z",
    "hn": {
     "id": "50951711",
-    "points": 322,
+    "points": 326,
     "comments": 82
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
@@ -641,8 +825,8 @@
    "publishedAt": "2026-12-18T12:25:18.000Z",
    "hn": {
     "id": "50950472",
-    "points": 361,
-    "comments": 144
+    "points": 369,
+    "comments": 169
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -656,8 +840,8 @@
    "publishedAt": "2026-12-18T08:44:07.000Z",
    "hn": {
     "id": "50948647",
-    "points": 534,
-    "comments": 188
+    "points": 544,
+    "comments": 190
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -671,8 +855,8 @@
    "publishedAt": "2026-12-18T03:26:32.000Z",
    "hn": {
     "id": "50946561",
-    "points": 354,
-    "comments": 146
+    "points": 361,
+    "comments": 147
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -699,7 +883,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T13:14:33.331Z",
-   "score": 20,
+   "score": 21,
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
   {
@@ -710,7 +894,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T10:45:21.803Z",
-   "score": 16,
+   "score": 18,
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
   {
@@ -838,8 +1022,8 @@
    "publishedAt": "2026-12-18T13:33:32.000Z",
    "hn": {
     "id": "50951237",
-    "points": 1249,
-    "comments": 326
+    "points": 1275,
+    "comments": 333
    },
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
@@ -853,8 +1037,8 @@
    "publishedAt": "2026-12-18T12:24:05.000Z",
    "hn": {
     "id": "50950460",
-    "points": 823,
-    "comments": 489
+    "points": 830,
+    "comments": 501
    },
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
@@ -868,8 +1052,8 @@
    "publishedAt": "2026-12-18T11:30:32.000Z",
    "hn": {
     "id": "50950000",
-    "points": 477,
-    "comments": 377
+    "points": 482,
+    "comments": 386
    },
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
@@ -883,8 +1067,8 @@
    "publishedAt": "2026-12-18T05:40:48.000Z",
    "hn": {
     "id": "50947421",
-    "points": 696,
-    "comments": 184
+    "points": 714,
+    "comments": 188
    },
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
@@ -898,8 +1082,8 @@
    "publishedAt": "2026-12-18T04:55:30.000Z",
    "hn": {
     "id": "50947153",
-    "points": 850,
-    "comments": 291
+    "points": 863,
+    "comments": 293
    },
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
@@ -979,17 +1163,6 @@
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
   {
-   "id": "74e66f6ffe4d",
-   "title": "The irony behind Anna's Archive shutdown",
-   "url": "https://carette.xyz/posts/money_vs_justice/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T13:50:31.976Z",
-   "score": 173,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
    "id": "f1f69316bfdb",
    "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
    "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
@@ -997,7 +1170,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T08:06:49.695Z",
-   "score": 46,
+   "score": 47,
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
   {
@@ -1008,7 +1181,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T09:03:12.453Z",
-   "score": 55,
+   "score": 56,
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
   {
@@ -1019,7 +1192,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T11:40:34.844Z",
-   "score": 73,
+   "score": 77,
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
   },
   {
