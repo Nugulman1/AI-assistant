@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:46:31.647Z",
+ "generatedAt": "2026-12-20T15:11:02.641Z",
  "items": [
   {
    "id": "1e81f7a864f1",
@@ -12,8 +12,8 @@
    "publishedAt": "2026-12-18T00:00:00.000Z",
    "hn": {
     "id": "50960304",
-    "points": 748,
-    "comments": 765
+    "points": 792,
+    "comments": 809
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -28,11 +28,45 @@
    "publishedAt": "2026-12-18T23:17:24.000Z",
    "hn": {
     "id": "50958822",
-    "points": 560,
-    "comments": 148
+    "points": 574,
+    "comments": 153
    },
-   "score": 87,
+   "score": 100,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
+  },
+  {
+   "id": "5d2209092211",
+   "title": "What code looks like when you're blind",
+   "url": "https://quin.fyi/posts/what-code-looks-like.html",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-18T23:15:58.132Z",
+   "score": 184,
+   "firstSeenAt": "2026-12-19T14:56:02.243Z",
+   "hn": {
+    "id": "50965110",
+    "points": 437,
+    "comments": 54
+   }
+  },
+  {
+   "id": "abcc08cba2d1",
+   "title": "I think City Wikis could make the internet kinda fun again",
+   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-18T18:47:10.000Z",
+   "score": 29,
+   "firstSeenAt": "2026-12-19T14:56:02.243Z",
+   "hn": {
+    "id": "50955613",
+    "points": 327,
+    "comments": 110
+   }
   },
   {
    "id": "3aeade938fba",
@@ -45,8 +79,8 @@
    "publishedAt": "2026-12-18T08:00:00.000Z",
    "hn": {
     "id": "50953208",
-    "points": 470,
-    "comments": 208
+    "points": 477,
+    "comments": 213
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -60,7 +94,7 @@
    ],
    "publishedAt": "2026-12-18T14:53:37.000Z",
    "firstSeenAt": "2026-12-18T15:41:33.130Z",
-   "score": 49
+   "score": 55
   },
   {
    "id": "74e66f6ffe4d",
@@ -298,21 +332,253 @@
    }
   },
   {
-   "id": "3b0b58cb76cb",
-   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+   "id": "293a93e68933",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
    "sources": [
-    "Hacker News",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-20T12:37:23.000Z",
+   "hn": {
+    "id": "50976255",
+    "points": 531,
+    "comments": 257
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "6d89e8592c1d",
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-20T07:48:49.000Z",
+   "hn": {
+    "id": "50974454",
+    "points": 317,
+    "comments": 84
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "63cf05c9cb3f",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-20T02:44:21.000Z",
+   "hn": {
+    "id": "50972876",
+    "points": 461,
+    "comments": 216
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "ad133227789f",
+   "title": "Claudnt: A chatbot that refuses every request",
+   "url": "https://www.daniellitt.com/research-preview/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-20T02:16:33.000Z",
+   "hn": {
+    "id": "50972693",
+    "points": 357,
+    "comments": 66
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "53b2031ed341",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-20T00:59:15.000Z",
+   "hn": {
+    "id": "50972208",
+    "points": 321,
+    "comments": 252
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "7bbd39d1de25",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T22:47:07.000Z",
+   "hn": {
+    "id": "50971112",
+    "points": 879,
+    "comments": 399
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "16f0ef0ed4e7",
+   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T15:58:33.000Z",
+   "hn": {
+    "id": "50966333",
+    "points": 338,
+    "comments": 103
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "73562f1d93a2",
+   "title": "1Password to stop using Linux devices after fake job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T15:15:45.000Z",
+   "hn": {
+    "id": "50965782",
+    "points": 423,
+    "comments": 378
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "6ef56e4d176b",
+   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T03:48:35.000Z",
+   "hn": {
+    "id": "50961166",
+    "points": 389,
+    "comments": 206
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "6fd4ea654686",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-19T03:32:27.000Z",
+   "hn": {
+    "id": "50961089",
+    "points": 307,
+    "comments": 42
+   },
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "50cf4992409c",
+   "title": "Adobe Must Die",
+   "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+   "sources": [
     "Lobsters"
    ],
-   "publishedAt": "2026-12-12T17:42:47.000Z",
-   "hn": {
-    "id": "50867581",
-    "points": 398,
-    "comments": 127
-   },
-   "firstSeenAt": "2026-12-13T09:00:00.549Z",
-   "score": 12
+   "publishedAt": "2026-12-20T04:13:26.955Z",
+   "score": 50,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "f4d602856026",
+   "title": "The idea was so cool, I just had to try it",
+   "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-20T14:13:15.853Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "980d65e96ff4",
+   "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-20T05:42:33.240Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "87d4c1d0e8ff",
+   "title": "Pwning the Wii: Contentbomb",
+   "url": "https://layle.me/posts/contentbomb/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-20T08:49:29.883Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "2c39a11c4d8d",
+   "title": "Brilliant Computer Chip Diné Weaving",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-20T00:07:26.216Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "2ce1932697b2",
+   "title": "Is this a pigeon? (×300)",
+   "url": "https://johnlian.net/posts/wingdex/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-20T02:30:47.427Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "a73a9e3abfb3",
+   "title": "Nitrokey is now  FIDO Level 2 certified",
+   "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T21:14:39.370Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "8eeea7a52172",
+   "title": "Semantic Versioning is Dead",
+   "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T15:55:05.626Z",
+   "score": 19,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
+  },
+  {
+   "id": "741e62b38933",
+   "title": "Linear scan register allocation in Datalog",
+   "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-19T17:59:56.415Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-20T15:11:02.641Z"
   },
   {
    "id": "d28a5b66f5ed",
@@ -324,8 +590,8 @@
    "publishedAt": "2026-12-19T19:18:21.000Z",
    "hn": {
     "id": "50968901",
-    "points": 325,
-    "comments": 56
+    "points": 761,
+    "comments": 134
    },
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
@@ -339,8 +605,8 @@
    "publishedAt": "2026-12-19T18:29:30.000Z",
    "hn": {
     "id": "50968353",
-    "points": 935,
-    "comments": 327
+    "points": 1649,
+    "comments": 497
    },
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
@@ -354,8 +620,8 @@
    "publishedAt": "2026-12-19T16:14:51.000Z",
    "hn": {
     "id": "50966598",
-    "points": 1572,
-    "comments": 395
+    "points": 2012,
+    "comments": 478
    },
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
@@ -369,8 +635,8 @@
    "publishedAt": "2026-12-19T14:06:24.000Z",
    "hn": {
     "id": "50965083",
-    "points": 1854,
-    "comments": 678
+    "points": 2664,
+    "comments": 884
    },
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
@@ -384,8 +650,8 @@
    "publishedAt": "2026-12-19T13:39:22.000Z",
    "hn": {
     "id": "50964854",
-    "points": 319,
-    "comments": 201
+    "points": 341,
+    "comments": 216
    },
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
@@ -399,8 +665,8 @@
    "publishedAt": "2026-12-19T13:30:02.000Z",
    "hn": {
     "id": "50964784",
-    "points": 405,
-    "comments": 270
+    "points": 443,
+    "comments": 298
    },
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
@@ -412,7 +678,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T17:56:52.295Z",
-   "score": 23,
+   "score": 42,
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
   {
@@ -423,7 +689,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T11:16:40.355Z",
-   "score": 26,
+   "score": 32,
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
   {
@@ -434,7 +700,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T19:15:33.259Z",
-   "score": 10,
+   "score": 19,
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
   {
@@ -445,7 +711,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T10:50:04.257Z",
-   "score": 18,
+   "score": 21,
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
   {
@@ -456,7 +722,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T13:32:48.208Z",
-   "score": 13,
+   "score": 18,
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
   {
@@ -467,7 +733,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T07:54:43.395Z",
-   "score": 15,
+   "score": 18,
    "firstSeenAt": "2026-12-19T23:46:31.647Z"
   },
   {
@@ -491,8 +757,8 @@
    "publishedAt": "2026-12-19T08:04:59.000Z",
    "hn": {
     "id": "50962809",
-    "points": 1049,
-    "comments": 309
+    "points": 1151,
+    "comments": 375
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -506,8 +772,8 @@
    "publishedAt": "2026-12-19T05:17:10.000Z",
    "hn": {
     "id": "50961743",
-    "points": 357,
-    "comments": 184
+    "points": 372,
+    "comments": 189
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -521,8 +787,8 @@
    "publishedAt": "2026-12-19T03:07:18.000Z",
    "hn": {
     "id": "50960937",
-    "points": 398,
-    "comments": 152
+    "points": 426,
+    "comments": 160
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -536,8 +802,8 @@
    "publishedAt": "2026-12-19T01:31:44.000Z",
    "hn": {
     "id": "50960211",
-    "points": 421,
-    "comments": 264
+    "points": 435,
+    "comments": 270
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -551,8 +817,8 @@
    "publishedAt": "2026-12-18T21:51:46.000Z",
    "hn": {
     "id": "50957839",
-    "points": 345,
-    "comments": 155
+    "points": 350,
+    "comments": 161
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -566,8 +832,8 @@
    "publishedAt": "2026-12-18T21:47:17.000Z",
    "hn": {
     "id": "50957790",
-    "points": 685,
-    "comments": 661
+    "points": 708,
+    "comments": 687
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -581,8 +847,8 @@
    "publishedAt": "2026-12-18T21:24:54.000Z",
    "hn": {
     "id": "50957517",
-    "points": 739,
-    "comments": 227
+    "points": 758,
+    "comments": 242
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -596,8 +862,8 @@
    "publishedAt": "2026-12-18T20:56:56.000Z",
    "hn": {
     "id": "50957204",
-    "points": 350,
-    "comments": 129
+    "points": 353,
+    "comments": 135
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -611,8 +877,8 @@
    "publishedAt": "2026-12-18T20:50:26.000Z",
    "hn": {
     "id": "50957123",
-    "points": 447,
-    "comments": 273
+    "points": 457,
+    "comments": 276
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -626,8 +892,8 @@
    "publishedAt": "2026-12-18T20:06:49.000Z",
    "hn": {
     "id": "50956647",
-    "points": 402,
-    "comments": 75
+    "points": 415,
+    "comments": 78
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
@@ -641,7 +907,7 @@
    "publishedAt": "2026-12-18T19:57:18.000Z",
    "hn": {
     "id": "50956530",
-    "points": 409,
+    "points": 417,
     "comments": 116
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
@@ -656,7 +922,7 @@
    "publishedAt": "2026-12-18T18:04:36.000Z",
    "hn": {
     "id": "50954980",
-    "points": 353,
+    "points": 362,
     "comments": 27
    },
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
@@ -677,17 +943,6 @@
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
-   "id": "5d2209092211",
-   "title": "What code looks like when you're blind",
-   "url": "https://quin.fyi/posts/what-code-looks-like.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T23:15:58.132Z",
-   "score": 150,
-   "firstSeenAt": "2026-12-19T14:56:02.243Z"
-  },
-  {
    "id": "3d23ea550bb6",
    "title": "It took me 13 years to build a successor to Excel VBA",
    "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
@@ -695,7 +950,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-18T21:14:25.742Z",
-   "score": 13,
+   "score": 17,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -706,18 +961,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-19T00:18:44.826Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-19T14:56:02.243Z"
-  },
-  {
-   "id": "abcc08cba2d1",
-   "title": "I think City Wikis could make the internet kinda fun again",
-   "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T23:51:53.519Z",
-   "score": 29,
+   "score": 21,
    "firstSeenAt": "2026-12-19T14:56:02.243Z"
   },
   {
@@ -750,8 +994,8 @@
    "publishedAt": "2026-12-18T18:20:59.000Z",
    "hn": {
     "id": "50955223",
-    "points": 512,
-    "comments": 97
+    "points": 527,
+    "comments": 101
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -765,8 +1009,8 @@
    "publishedAt": "2026-12-18T18:06:01.000Z",
    "hn": {
     "id": "50955002",
-    "points": 1434,
-    "comments": 377
+    "points": 1464,
+    "comments": 388
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -780,8 +1024,8 @@
    "publishedAt": "2026-12-18T16:33:12.000Z",
    "hn": {
     "id": "50953587",
-    "points": 807,
-    "comments": 659
+    "points": 820,
+    "comments": 671
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -795,8 +1039,8 @@
    "publishedAt": "2026-12-18T16:15:01.000Z",
    "hn": {
     "id": "50953345",
-    "points": 793,
-    "comments": 440
+    "points": 806,
+    "comments": 450
    },
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
@@ -3541,292 +3785,6 @@
    "publishedAt": "2026-12-12T14:54:26.968Z",
    "score": 14,
    "firstSeenAt": "2026-12-14T00:43:26.776Z"
-  },
-  {
-   "id": "9bb58167b7f2",
-   "title": "The extended Riemann hypothesis",
-   "url": "https://math.mit.edu/~drew/erh/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T22:48:46.000Z",
-   "hn": {
-    "id": "50870672",
-    "points": 478,
-    "comments": 291
-   },
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "5a7841d2cc85",
-   "title": "I found re-used images in Alzheimer's papers",
-   "url": "https://science.caseyhandmer.com/alzheimers/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T21:44:48.000Z",
-   "hn": {
-    "id": "50870018",
-    "points": 736,
-    "comments": 322
-   },
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "b802c9540d92",
-   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-   "url": "https://github.com/McFredward/TableTop-Beamer",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T17:02:50.000Z",
-   "hn": {
-    "id": "50867196",
-    "points": 408,
-    "comments": 86
-   },
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "302e6d368ae8",
-   "title": "Ask HN: What are your favorite niche books?",
-   "url": "https://news.ycombinator.com/item?id=50865757",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T14:19:14.000Z",
-   "hn": {
-    "id": "50865757",
-    "points": 475,
-    "comments": 518
-   },
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "06b89ba8a61b",
-   "title": "JXL Art Gallery – JPEG XL",
-   "url": "https://jpegxl.info/art/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T21:08:58.419Z",
-   "score": 88,
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "ec7d7c6ee3cf",
-   "title": "How I compute: an opinionated nerd post for computer nerds",
-   "url": "https://carette.xyz/posts/how_do_i_compute/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T18:42:51.087Z",
-   "score": 19,
-   "firstSeenAt": "2026-12-13T09:00:00.549Z"
-  },
-  {
-   "id": "672f85fba041",
-   "title": "The abc conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T18:11:14.000Z",
-   "hn": {
-    "id": "50867875",
-    "points": 624,
-    "comments": 584
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "3d790f083a0e",
-   "title": "Apple Store subscription trial sign-ups",
-   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T10:14:16.000Z",
-   "hn": {
-    "id": "50864336",
-    "points": 490,
-    "comments": 288
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "5756eef17ec6",
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T06:09:21.000Z",
-   "hn": {
-    "id": "50863065",
-    "points": 766,
-    "comments": 212
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "3c41d53a6433",
-   "title": "Notes on the TRACE Act",
-   "url": "https://neilmacintyre.com/posts/trace-act/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T05:16:54.000Z",
-   "hn": {
-    "id": "50862859",
-    "points": 350,
-    "comments": 147
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "c92fdd8effab",
-   "title": "How Diplomats See the World",
-   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-12T01:09:04.000Z",
-   "hn": {
-    "id": "50861500",
-    "points": 895,
-    "comments": 206
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "76cf2a922ea1",
-   "title": "Ask HN: Technical books for learning AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-11T15:57:15.000Z",
-   "hn": {
-    "id": "50854831",
-    "points": 359,
-    "comments": 147
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "fe45bdcb0619",
-   "title": "Radius",
-   "url": "https://earendil.com/posts/radius/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-11T14:57:28.000Z",
-   "hn": {
-    "id": "50853931",
-    "points": 319,
-    "comments": 218
-   },
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "4092fe9168d3",
-   "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
-   "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T09:20:25.918Z",
-   "score": 58,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "f325630bec02",
-   "title": "We can do better than realloc",
-   "url": "https://belkadan.com/blog/2026/12/realloc/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T19:18:59.650Z",
-   "score": 38,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "38c3e7909492",
-   "title": "Miser: an economical Common Lisp",
-   "url": "https://www.stylewarning.com/posts/miser/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T17:16:35.583Z",
-   "score": 41,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "4587d07142a0",
-   "title": "EmacsConf 2026",
-   "url": "https://www.emacsconf.org/2026/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T18:35:58.596Z",
-   "score": 57,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "f68bfa0b7fd7",
-   "title": "An offline computer fed through a webcam data diode",
-   "url": "https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T17:39:19.969Z",
-   "score": 32,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "cd6d129c2e51",
-   "title": "Common Lisp data structures",
-   "url": "https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T13:26:46.104Z",
-   "score": 23,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "06d69b8e12a7",
-   "title": "Reminder: London meetup tomorrow at 1pm",
-   "url": "https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T12:15:52.607Z",
-   "score": 18,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "8cece4f7c684",
-   "title": "L4 In Small Pieces",
-   "url": "https://tk.inc/blog/l4-in-small-pieces/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T02:02:12.975Z",
-   "score": 41,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
-  },
-  {
-   "id": "bc3195628164",
-   "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
-   "url": "https://eprint.iacr.org/2026/3187",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-12T00:24:54.716Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-13T01:03:19.053Z"
   }
  ]
 }
