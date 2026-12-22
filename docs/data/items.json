@@ -1,6 +1,22 @@
 {
- "generatedAt": "2026-12-21T18:49:12.177Z",
+ "generatedAt": "2026-12-22T02:35:42.958Z",
  "items": [
+  {
+   "id": "945597f48594",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "sources": [
+    "Hacker News",
+    "Anthropic"
+   ],
+   "publishedAt": "2026-12-21T00:00:00.000Z",
+   "hn": {
+    "id": "50995718",
+    "points": 1002,
+    "comments": 1162
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
   {
    "id": "6c6bf9729b70",
    "title": "OpenAI Voyager",
@@ -12,8 +28,8 @@
    "publishedAt": "2026-12-21T13:58:01.000Z",
    "hn": {
     "id": "50990681",
-    "points": 412,
-    "comments": 310
+    "points": 552,
+    "comments": 398
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -28,11 +44,27 @@
    "publishedAt": "2026-12-21T09:47:28.000Z",
    "hn": {
     "id": "50988234",
-    "points": 364,
-    "comments": 112
+    "points": 423,
+    "comments": 133
    },
-   "score": 51,
+   "score": 77,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
+  },
+  {
+   "id": "161319e6b534",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T06:00:00.000Z",
+   "firstSeenAt": "2026-12-21T18:49:12.177Z",
+   "hn": {
+    "id": "50990663",
+    "points": 340,
+    "comments": 158
+   }
   },
   {
    "id": "1e81f7a864f1",
@@ -349,6 +381,268 @@
    }
   },
   {
+   "id": "93b81fb35a5e",
+   "title": "Opus 5.6 can't write a tokenizer",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T23:34:20.000Z",
+   "hn": {
+    "id": "50999227",
+    "points": 870,
+    "comments": 296
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "1ffb32e6c778",
+   "title": "Don't cancel your subscriptions, open-source your traces",
+   "url": "https://www.jonat.li/writing/share-your-traces",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T20:45:25.000Z",
+   "hn": {
+    "id": "50997088",
+    "points": 671,
+    "comments": 146
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "71764760ee5e",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T19:52:37.000Z",
+   "hn": {
+    "id": "50996047",
+    "points": 472,
+    "comments": 52
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "7a9108268539",
+   "title": "Claude sabotaged latest Strata release?",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T18:40:23.000Z",
+   "hn": {
+    "id": "50994725",
+    "points": 397,
+    "comments": 88
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "883991bc21da",
+   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T18:04:34.000Z",
+   "hn": {
+    "id": "50994244",
+    "points": 608,
+    "comments": 328
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "9f4f64342677",
+   "title": "Google Antigravity on Android and iOS",
+   "url": "https://antigravity.google/blog/antigravity-mobile/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T17:48:14.000Z",
+   "hn": {
+    "id": "50994007",
+    "points": 386,
+    "comments": 136
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "4377390698f3",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T17:05:56.000Z",
+   "hn": {
+    "id": "50993391",
+    "points": 714,
+    "comments": 209
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "bd1888c24de1",
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T12:54:46.000Z",
+   "hn": {
+    "id": "50989948",
+    "points": 330,
+    "comments": 128
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "56d175c4996f",
+   "title": "Anthropic designed Rattle to prevent ML research",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T03:09:08.000Z",
+   "hn": {
+    "id": "50984921",
+    "points": 301,
+    "comments": 99
+   },
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "72e9c9e4be64",
+   "title": "How well does your favorite database simplify a WHERE filter?",
+   "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T14:10:09.241Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "dd9f3da5a0ee",
+   "title": "Lockfree Programming: A Mental Model (2023)",
+   "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T21:50:17.394Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "9b8cdbf3fe51",
+   "title": "The Death of Flash",
+   "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T23:11:01.739Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "e97e8a1170c4",
+   "title": "OpenWrt 25.12.7 - Service Release",
+   "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T18:36:17.648Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "afdb960efa74",
+   "title": "The NetBSD Underneath Xen, NVMM and ZFS",
+   "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T16:32:04.672Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "ecc2c19ff353",
+   "title": "Temporal v1.0: temporal_rs is now temporal",
+   "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T12:20:06.101Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "f4d3a5e10339",
+   "title": "GitHub Apps now trust Actions workflows as credentials",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-21T12:23:37.471Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "02568edd5c6a",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "sources": [
+    "Anthropic"
+   ],
+   "publishedAt": "2026-12-21T00:00:00.000Z",
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "996a2b0ffaad",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-21T00:00:00.000Z",
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "1c9692f31592",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "sources": [
+    "OpenAI"
+   ],
+   "publishedAt": "2026-12-21T00:00:00.000Z",
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "7f261ffd7950",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "sources": [
+    "Simon Willison"
+   ],
+   "publishedAt": "2026-12-21T23:47:39.000Z",
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
+   "id": "83de79c27156",
+   "title": "Fragments: December 21",
+   "url": "https://martinfowler.com/fragments/2026-12-21.html",
+   "sources": [
+    "Martin Fowler"
+   ],
+   "publishedAt": "2026-12-21T20:38:00.000Z",
+   "firstSeenAt": "2026-12-22T02:35:42.958Z"
+  },
+  {
    "id": "72623fe19413",
    "title": "I hope Anthropic don’t bring an end to our luck",
    "url": "https://simmsreeve.com/blog/lucky/",
@@ -358,8 +652,8 @@
    "publishedAt": "2026-12-21T14:47:45.000Z",
    "hn": {
     "id": "50991352",
-    "points": 770,
-    "comments": 384
+    "points": 865,
+    "comments": 454
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -373,8 +667,8 @@
    "publishedAt": "2026-12-21T12:23:01.000Z",
    "hn": {
     "id": "50989599",
-    "points": 364,
-    "comments": 122
+    "points": 468,
+    "comments": 168
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -388,8 +682,8 @@
    "publishedAt": "2026-12-21T09:32:34.000Z",
    "hn": {
     "id": "50988103",
-    "points": 1213,
-    "comments": 494
+    "points": 1315,
+    "comments": 546
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -403,8 +697,8 @@
    "publishedAt": "2026-12-21T01:58:31.000Z",
    "hn": {
     "id": "50984235",
-    "points": 306,
-    "comments": 210
+    "points": 318,
+    "comments": 220
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -418,8 +712,8 @@
    "publishedAt": "2026-12-21T01:30:52.000Z",
    "hn": {
     "id": "50984048",
-    "points": 557,
-    "comments": 127
+    "points": 564,
+    "comments": 128
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -433,8 +727,8 @@
    "publishedAt": "2026-12-21T00:50:08.000Z",
    "hn": {
     "id": "50983734",
-    "points": 560,
-    "comments": 259
+    "points": 573,
+    "comments": 273
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -448,7 +742,7 @@
    "publishedAt": "2026-12-21T00:41:17.000Z",
    "hn": {
     "id": "50983657",
-    "points": 588,
+    "points": 597,
     "comments": 217
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
@@ -463,8 +757,8 @@
    "publishedAt": "2026-12-20T23:50:36.000Z",
    "hn": {
     "id": "50983207",
-    "points": 1652,
-    "comments": 870
+    "points": 1714,
+    "comments": 895
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -478,8 +772,8 @@
    "publishedAt": "2026-12-20T23:00:07.000Z",
    "hn": {
     "id": "50982847",
-    "points": 522,
-    "comments": 551
+    "points": 563,
+    "comments": 608
    },
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
@@ -491,7 +785,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T10:44:11.821Z",
-   "score": 59,
+   "score": 75,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -502,7 +796,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T01:56:05.121Z",
-   "score": 36,
+   "score": 43,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -513,7 +807,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T10:47:39.081Z",
-   "score": 22,
+   "score": 43,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -524,7 +818,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T05:25:36.825Z",
-   "score": 16,
+   "score": 21,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -535,7 +829,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T09:56:42.867Z",
-   "score": 11,
+   "score": 20,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -546,7 +840,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-20T23:53:22.463Z",
-   "score": 14,
+   "score": 20,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -557,7 +851,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-20T17:59:44.304Z",
-   "score": 23,
+   "score": 27,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -568,7 +862,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T04:19:21.997Z",
-   "score": 10,
+   "score": 14,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -579,7 +873,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T02:13:03.715Z",
-   "score": 25,
+   "score": 32,
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -590,16 +884,6 @@
     "Anthropic"
    ],
    "publishedAt": "2026-12-21T00:00:00.000Z",
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "161319e6b534",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-21T06:00:00.000Z",
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
   },
   {
@@ -642,8 +926,8 @@
    "publishedAt": "2026-12-20T19:52:05.000Z",
    "hn": {
     "id": "50980867",
-    "points": 832,
-    "comments": 231
+    "points": 846,
+    "comments": 240
    },
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
@@ -657,8 +941,8 @@
    "publishedAt": "2026-12-20T16:41:00.000Z",
    "hn": {
     "id": "50978627",
-    "points": 884,
-    "comments": 818
+    "points": 897,
+    "comments": 833
    },
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
@@ -672,8 +956,8 @@
    "publishedAt": "2026-12-20T15:06:01.000Z",
    "hn": {
     "id": "50977627",
-    "points": 742,
-    "comments": 1569
+    "points": 762,
+    "comments": 1624
    },
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
@@ -687,8 +971,8 @@
    "publishedAt": "2026-12-20T11:13:15.000Z",
    "hn": {
     "id": "50975635",
-    "points": 769,
-    "comments": 390
+    "points": 780,
+    "comments": 402
    },
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
@@ -702,8 +986,8 @@
    "publishedAt": "2026-12-20T10:44:11.000Z",
    "hn": {
     "id": "50975457",
-    "points": 367,
-    "comments": 195
+    "points": 372,
+    "comments": 198
    },
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
@@ -717,8 +1001,8 @@
    "publishedAt": "2026-12-20T09:50:06.000Z",
    "hn": {
     "id": "50975131",
-    "points": 475,
-    "comments": 209
+    "points": 480,
+    "comments": 211
    },
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
@@ -730,7 +1014,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-20T21:15:44.677Z",
-   "score": 53,
+   "score": 61,
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
   {
@@ -741,7 +1025,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-20T15:41:11.607Z",
-   "score": 45,
+   "score": 52,
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
   },
   {
@@ -765,8 +1049,8 @@
    "publishedAt": "2026-12-20T12:37:23.000Z",
    "hn": {
     "id": "50976255",
-    "points": 1613,
-    "comments": 650
+    "points": 1632,
+    "comments": 652
    },
    "firstSeenAt": "2026-12-20T15:11:02.641Z"
   },
@@ -780,7 +1064,7 @@
    "publishedAt": "2026-12-20T07:48:49.000Z",
    "hn": {
     "id": "50974454",
-    "points": 569,
+    "points": 576,
     "comments": 152
    },
    "firstSeenAt": "2026-12-20T15:11:02.641Z"
@@ -795,8 +1079,8 @@
    "publishedAt": "2026-12-20T02:44:21.000Z",
    "hn": {
     "id": "50972876",
-    "points": 472,
-    "comments": 233
+    "points": 473,
+    "comments": 234
    },
    "firstSeenAt": "2026-12-20T15:11:02.641Z"
   },
@@ -924,7 +1208,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-20T14:13:15.853Z",
-   "score": 79,
+   "score": 85,
    "firstSeenAt": "2026-12-20T15:11:02.641Z"
   },
   {
