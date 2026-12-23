@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T01:08:22.693Z",
+ "generatedAt": "2026-12-23T16:27:24.931Z",
  "items": [
   {
    "id": "945597f48594",
@@ -12,8 +12,8 @@
    "publishedAt": "2026-12-21T00:00:00.000Z",
    "hn": {
     "id": "50995718",
-    "points": 1284,
-    "comments": 1380
+    "points": 1289,
+    "comments": 1388
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
   },
@@ -29,8 +29,8 @@
    "firstSeenAt": "2026-12-22T02:35:42.958Z",
    "hn": {
     "id": "50999634",
-    "points": 701,
-    "comments": 111
+    "points": 710,
+    "comments": 114
    }
   },
   {
@@ -313,21 +313,314 @@
    }
   },
   {
-   "id": "a20a939e35b4",
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+   "id": "d42adcb803fc",
+   "title": "Undocumented Hacker News Features",
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
    "sources": [
-    "Hacker News",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T13:18:34.000Z",
+   "hn": {
+    "id": "51022690",
+    "points": 320,
+    "comments": 100
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "accfebce9b94",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T08:57:45.000Z",
+   "hn": {
+    "id": "51020354",
+    "points": 373,
+    "comments": 261
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "1dbe473a8056",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T08:07:08.000Z",
+   "hn": {
+    "id": "51019938",
+    "points": 1178,
+    "comments": 467
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "e73662f8cc69",
+   "title": "Moonshot Kimi 3.2 Flash",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T06:27:34.000Z",
+   "hn": {
+    "id": "51019176",
+    "points": 337,
+    "comments": 109
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "e3459f7714b3",
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T04:44:21.000Z",
+   "hn": {
+    "id": "51018472",
+    "points": 302,
+    "comments": 38
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "ca51326d986c",
+   "title": "Clint Eastwood has died",
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T01:42:43.000Z",
+   "hn": {
+    "id": "51017091",
+    "points": 846,
+    "comments": 200
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "1f2a872a86ba",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T00:28:03.000Z",
+   "hn": {
+    "id": "51016411",
+    "points": 724,
+    "comments": 88
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "b25022c8760d",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-22T22:02:33.000Z",
+   "hn": {
+    "id": "51014479",
+    "points": 391,
+    "comments": 111
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "bc5ac5f251f8",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-22T19:47:35.000Z",
+   "hn": {
+    "id": "51012173",
+    "points": 464,
+    "comments": 237
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "7b480c91428f",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-22T18:00:00.000Z",
+   "hn": {
+    "id": "51010557",
+    "points": 334,
+    "comments": 177
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "d2600c5dfa98",
+   "title": "Ask HN: Best book you read in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51008021",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-22T15:24:53.000Z",
+   "hn": {
+    "id": "51008021",
+    "points": 446,
+    "comments": 626
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "a1a229d1a96d",
+   "title": "New York governor vetoes threat to the open web",
+   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-21T22:11:36.000Z",
+   "hn": {
+    "id": "50998293",
+    "points": 478,
+    "comments": 122
+   },
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "b1fad9106545",
+   "title": "Please just email me security reports",
+   "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+   "sources": [
     "Lobsters"
    ],
-   "publishedAt": "2026-12-15T09:34:54.291Z",
-   "hn": {
-    "id": "50912948",
-    "points": 1024,
-    "comments": 335
-   },
-   "score": 36,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
+   "publishedAt": "2026-12-23T14:38:59.012Z",
+   "score": 30,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "866465beedc6",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-23T05:52:57.897Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "77dec5c236d4",
+   "title": "Fast ISO Week Date Algorithms",
+   "url": "https://www.benjoffe.com/fast-iso-week-date",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-23T03:05:40.539Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "958b0888a4c4",
+   "title": "Jiggle physics in Excel",
+   "url": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-22T19:23:25.726Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "f975c316058a",
+   "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+   "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-22T17:10:50.481Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "f81a521d2e68",
+   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "url": "https://huggingface.co/papers/2612.36899",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-21T19:00:00.000Z",
+   "score": 92,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "e93ddcf0737b",
+   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+   "url": "https://huggingface.co/papers/2612.37744",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-21T19:00:00.000Z",
+   "score": 35,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "a1546460aa4a",
+   "title": "Looping Can Improve LLM Self-Assessment",
+   "url": "https://huggingface.co/papers/2612.36998",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-21T19:00:00.000Z",
+   "score": 35,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "0bce0caa71f5",
+   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "url": "https://huggingface.co/papers/2612.37602",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-21T19:00:00.000Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "0267366d2ea1",
+   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+   "url": "https://huggingface.co/papers/2612.36271",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-21T19:00:00.000Z",
+   "score": 25,
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "15e44308b9b8",
+   "title": "[$] 25 years of iterables and iterators in Python",
+   "url": "https://lwn.net/Articles/1115141/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-23T14:38:37.000Z",
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
+  },
+  {
+   "id": "f825cde9755c",
+   "title": "The Pragmatic Engineer in 2026",
+   "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+   "sources": [
+    "Pragmatic Engineer"
+   ],
+   "publishedAt": "2026-12-23T13:02:41.000Z",
+   "firstSeenAt": "2026-12-23T16:27:24.931Z"
   },
   {
    "id": "c38f326ed670",
@@ -339,8 +632,8 @@
    "publishedAt": "2026-12-22T20:37:35.000Z",
    "hn": {
     "id": "51013015",
-    "points": 302,
-    "comments": 148
+    "points": 562,
+    "comments": 291
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -354,8 +647,8 @@
    "publishedAt": "2026-12-22T20:33:31.000Z",
    "hn": {
     "id": "51012951",
-    "points": 328,
-    "comments": 146
+    "points": 513,
+    "comments": 222
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -369,8 +662,8 @@
    "publishedAt": "2026-12-22T19:46:26.000Z",
    "hn": {
     "id": "51012156",
-    "points": 945,
-    "comments": 534
+    "points": 1624,
+    "comments": 905
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -384,8 +677,8 @@
    "publishedAt": "2026-12-22T19:28:08.000Z",
    "hn": {
     "id": "51011848",
-    "points": 373,
-    "comments": 165
+    "points": 473,
+    "comments": 235
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -399,8 +692,8 @@
    "publishedAt": "2026-12-22T18:13:58.000Z",
    "hn": {
     "id": "51010756",
-    "points": 476,
-    "comments": 478
+    "points": 516,
+    "comments": 524
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -414,8 +707,8 @@
    "publishedAt": "2026-12-22T17:21:32.000Z",
    "hn": {
     "id": "51009951",
-    "points": 618,
-    "comments": 266
+    "points": 655,
+    "comments": 276
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -429,8 +722,8 @@
    "publishedAt": "2026-12-22T16:16:01.000Z",
    "hn": {
     "id": "51008888",
-    "points": 427,
-    "comments": 48
+    "points": 974,
+    "comments": 110
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -444,8 +737,8 @@
    "publishedAt": "2026-12-22T15:58:09.000Z",
    "hn": {
     "id": "51008586",
-    "points": 1273,
-    "comments": 258
+    "points": 1539,
+    "comments": 322
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -459,8 +752,8 @@
    "publishedAt": "2026-12-22T14:08:25.000Z",
    "hn": {
     "id": "51006911",
-    "points": 485,
-    "comments": 160
+    "points": 537,
+    "comments": 190
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -474,8 +767,8 @@
    "publishedAt": "2026-12-22T11:36:06.000Z",
    "hn": {
     "id": "51005157",
-    "points": 465,
-    "comments": 245
+    "points": 491,
+    "comments": 264
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -489,8 +782,8 @@
    "publishedAt": "2026-12-22T09:46:26.000Z",
    "hn": {
     "id": "51004152",
-    "points": 353,
-    "comments": 155
+    "points": 360,
+    "comments": 163
    },
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
@@ -517,7 +810,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T18:05:54.924Z",
-   "score": 56,
+   "score": 101,
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
   {
@@ -528,7 +821,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T21:30:20.186Z",
-   "score": 19,
+   "score": 47,
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
   {
@@ -539,7 +832,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T17:46:14.382Z",
-   "score": 12,
+   "score": 24,
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
   {
@@ -550,7 +843,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T14:33:20.108Z",
-   "score": 17,
+   "score": 18,
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
   {
@@ -561,7 +854,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T14:51:38.553Z",
-   "score": 11,
+   "score": 14,
    "firstSeenAt": "2026-12-23T01:08:22.693Z"
   },
   {
@@ -634,8 +927,8 @@
    "publishedAt": "2026-12-22T13:38:26.000Z",
    "hn": {
     "id": "51006486",
-    "points": 738,
-    "comments": 628
+    "points": 851,
+    "comments": 706
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -649,8 +942,8 @@
    "publishedAt": "2026-12-22T09:36:14.000Z",
    "hn": {
     "id": "51004044",
-    "points": 1248,
-    "comments": 552
+    "points": 1295,
+    "comments": 575
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -664,8 +957,8 @@
    "publishedAt": "2026-12-22T07:34:38.000Z",
    "hn": {
     "id": "51002983",
-    "points": 1253,
-    "comments": 348
+    "points": 1289,
+    "comments": 356
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -679,8 +972,8 @@
    "publishedAt": "2026-12-22T07:21:28.000Z",
    "hn": {
     "id": "51002896",
-    "points": 1265,
-    "comments": 522
+    "points": 1347,
+    "comments": 539
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -694,8 +987,8 @@
    "publishedAt": "2026-12-22T06:05:14.000Z",
    "hn": {
     "id": "51002442",
-    "points": 1677,
-    "comments": 509
+    "points": 1724,
+    "comments": 517
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -709,8 +1002,8 @@
    "publishedAt": "2026-12-22T02:25:42.000Z",
    "hn": {
     "id": "51000903",
-    "points": 835,
-    "comments": 130
+    "points": 848,
+    "comments": 137
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -724,8 +1017,8 @@
    "publishedAt": "2026-12-22T02:18:16.000Z",
    "hn": {
     "id": "51000839",
-    "points": 1184,
-    "comments": 627
+    "points": 1210,
+    "comments": 643
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -739,8 +1032,8 @@
    "publishedAt": "2026-12-22T02:10:43.000Z",
    "hn": {
     "id": "51000756",
-    "points": 889,
-    "comments": 174
+    "points": 920,
+    "comments": 183
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -754,8 +1047,8 @@
    "publishedAt": "2026-12-21T23:59:00.000Z",
    "hn": {
     "id": "50999499",
-    "points": 700,
-    "comments": 141
+    "points": 709,
+    "comments": 143
    },
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
@@ -827,7 +1120,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T10:59:44.279Z",
-   "score": 43,
+   "score": 51,
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
   {
@@ -838,7 +1131,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T00:26:47.807Z",
-   "score": 80,
+   "score": 87,
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
   {
@@ -849,7 +1142,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T05:42:17.005Z",
-   "score": 36,
+   "score": 49,
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
   {
@@ -860,7 +1153,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-22T10:13:44.080Z",
-   "score": 34,
+   "score": 43,
    "firstSeenAt": "2026-12-22T16:36:49.620Z"
   },
   {
@@ -1002,8 +1295,8 @@
    "publishedAt": "2026-12-21T23:34:20.000Z",
    "hn": {
     "id": "50999227",
-    "points": 2823,
-    "comments": 779
+    "points": 2871,
+    "comments": 796
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
   },
@@ -1017,7 +1310,7 @@
    "publishedAt": "2026-12-21T20:45:25.000Z",
    "hn": {
     "id": "50997088",
-    "points": 814,
+    "points": 817,
     "comments": 6
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
@@ -1032,7 +1325,7 @@
    "publishedAt": "2026-12-21T19:52:37.000Z",
    "hn": {
     "id": "50996047",
-    "points": 928,
+    "points": 938,
     "comments": 267
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
@@ -1062,8 +1355,8 @@
    "publishedAt": "2026-12-21T18:04:34.000Z",
    "hn": {
     "id": "50994244",
-    "points": 662,
-    "comments": 351
+    "points": 664,
+    "comments": 353
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
   },
@@ -1077,7 +1370,7 @@
    "publishedAt": "2026-12-21T17:48:14.000Z",
    "hn": {
     "id": "50994007",
-    "points": 542,
+    "points": 545,
     "comments": 178
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
@@ -1092,8 +1385,8 @@
    "publishedAt": "2026-12-21T17:05:56.000Z",
    "hn": {
     "id": "50993391",
-    "points": 895,
-    "comments": 260
+    "points": 902,
+    "comments": 261
    },
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
   },
@@ -1157,7 +1450,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-21T23:11:01.739Z",
-   "score": 53,
+   "score": 57,
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
   },
   {
@@ -3784,393 +4077,6 @@
    ],
    "publishedAt": "2026-12-16T17:06:32.000Z",
    "firstSeenAt": "2026-12-16T19:23:39.036Z"
-  },
-  {
-   "id": "36c4e3a57063",
-   "title": "I figured out how to handle cell phones in my classroom",
-   "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-16T04:54:00.000Z",
-   "hn": {
-    "id": "50915069",
-    "points": 664,
-    "comments": 526
-   },
-   "firstSeenAt": "2026-12-16T09:27:30.400Z"
-  },
-  {
-   "id": "e04ac360ed23",
-   "title": "Gemini Decision 2",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T22:07:20.000Z",
-   "hn": {
-    "id": "50911482",
-    "points": 613,
-    "comments": 184
-   },
-   "firstSeenAt": "2026-12-16T09:27:30.400Z"
-  },
-  {
-   "id": "9ac42ff3e212",
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "url": "https://news.ycombinator.com/item?id=50908326",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T18:02:09.000Z",
-   "hn": {
-    "id": "50908326",
-    "points": 420,
-    "comments": 338
-   },
-   "firstSeenAt": "2026-12-16T09:27:30.400Z"
-  },
-  {
-   "id": "652e30043148",
-   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-   "url": "https://huggingface.co/papers/2612.24800",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 25,
-   "firstSeenAt": "2026-12-16T09:27:30.400Z"
-  },
-  {
-   "id": "de9ed562e885",
-   "title": "Finding scientific opportunities for artificial intelligence",
-   "url": "https://huggingface.co/papers/2612.23625",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-16T09:27:30.400Z"
-  },
-  {
-   "id": "cc28a62b65c2",
-   "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-   "url": "https://huggingface.co/papers/2612.24999",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-16T09:27:30.400Z"
-  },
-  {
-   "id": "99279744a8b4",
-   "title": "We call upon Congress to protect open source and open-weight A.I.",
-   "url": "https://openintelligence.foundation/protect-open-models/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-16T00:36:57.000Z",
-   "hn": {
-    "id": "50913048",
-    "points": 1223,
-    "comments": 409
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "dd4f3b58134a",
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "url": "https://www.health100.com/phr_privacy_policy",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T20:48:44.000Z",
-   "hn": {
-    "id": "50910525",
-    "points": 408,
-    "comments": 117
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "9665f5212c75",
-   "title": "OpenPilot 1.0",
-   "url": "https://blog.comma.ai/openpilot1.0/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T19:14:36.000Z",
-   "hn": {
-    "id": "50909348",
-    "points": 1115,
-    "comments": 440
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "f5e94a339d7a",
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T16:03:32.000Z",
-   "hn": {
-    "id": "50906571",
-    "points": 2503,
-    "comments": 1270
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "9a14ba09816f",
-   "title": "Ask HN: How do I stop getting dumber",
-   "url": "https://news.ycombinator.com/item?id=50906074",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T15:26:14.000Z",
-   "hn": {
-    "id": "50906074",
-    "points": 659,
-    "comments": 460
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "448d59bce58d",
-   "title": "Principles of Loop Engineering",
-   "url": "https://jonathannen.com/principles-of-loop-engineering/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-15T11:35:41.000Z",
-   "hn": {
-    "id": "50903585",
-    "points": 584,
-    "comments": 392
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "3c2b790e6b78",
-   "title": "Unauthorized access to the information system of France's Ministry of Finance",
-   "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-14T21:12:33.000Z",
-   "hn": {
-    "id": "50897197",
-    "points": 310,
-    "comments": 77
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "d56d88630d63",
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "url": "https://twitter.com/paulg/status/2132515722815316160",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-14T18:25:33.000Z",
-   "hn": {
-    "id": "50894420",
-    "points": 328,
-    "comments": 556
-   },
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "0726049fe539",
-   "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
-   "url": "https://luke8086.dev/neonterm/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T17:59:09.958Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "fad694a05740",
-   "title": "building a query system",
-   "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T17:05:19.472Z",
-   "score": 36,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "4036790f33aa",
-   "title": "FreeBSD 15.2",
-   "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T13:41:36.281Z",
-   "score": 48,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "caeb3f2e5ed9",
-   "title": "T+973 by p01",
-   "url": "http://www.p01.org/T%2B973/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T18:09:15.437Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "8b367eae2eff",
-   "title": "PSA: Upcoming changes to default text format in Qt",
-   "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T13:58:30.344Z",
-   "score": 21,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "907df8f64a99",
-   "title": "Better Software Conference 2026",
-   "url": "https://bettersoftwareconference.com",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T14:28:57.882Z",
-   "score": 17,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "3e5c0d3e4e1c",
-   "title": "Fast Software Rendered 3D Graphics in an Interpreted Language",
-   "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-15T14:53:50.296Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "c21225034e70",
-   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-   "url": "https://huggingface.co/papers/2612.11004",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 33,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "f3b4e4ab96ee",
-   "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-   "url": "https://huggingface.co/papers/2612.24835",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-14T19:00:00.000Z",
-   "score": 8,
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "497001d711c5",
-   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "sources": [
-    "Anthropic"
-   ],
-   "publishedAt": "2026-12-15T00:00:00.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "12a1b36de72c",
-   "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-   "sources": [
-    "Anthropic"
-   ],
-   "publishedAt": "2026-12-15T00:00:00.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "3234257a61f6",
-   "title": "The judgement bubble",
-   "url": "https://openai.com/index/the-judgement-bubble",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-15T18:00:00.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "4474ad40f155",
-   "title": "Dynamic Weird Machine Programming",
-   "url": "https://openai.com/index/dynamic-weird-machine-programming",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-15T18:00:00.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "b998739adf02",
-   "title": "How Meesho lets AI clear low-risk pull requests",
-   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-15T08:00:00.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "ae32fbd774cb",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-   "sources": [
-    "DeepMind"
-   ],
-   "publishedAt": "2026-12-15T18:01:30.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "175c6ba53705",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-   "sources": [
-    "DeepMind"
-   ],
-   "publishedAt": "2026-12-15T17:53:30.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "547eb3e54a83",
-   "title": "Gemini Decision 2: A frontier decision model",
-   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-   "sources": [
-    "DeepMind"
-   ],
-   "publishedAt": "2026-12-15T09:55:26.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
-  },
-  {
-   "id": "2ec4fe86c1d0",
-   "title": "One dev, a new language, three months: the story of Exact",
-   "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-15T17:37:25.000Z",
-   "firstSeenAt": "2026-12-16T04:14:47.942Z"
   }
  ]
 }
