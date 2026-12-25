@@ -1,6 +1,40 @@
 {
- "generatedAt": "2026-12-25T01:08:58.728Z",
+ "generatedAt": "2026-12-25T16:25:28.377Z",
  "items": [
+  {
+   "id": "a2c3e55d182c",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T21:42:31.000Z",
+   "hn": {
+    "id": "51043148",
+    "points": 400,
+    "comments": 117
+   },
+   "score": 13,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "ed71a8a4f38b",
+   "title": "backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-24T19:48:05.000Z",
+   "score": 144,
+   "firstSeenAt": "2026-12-25T01:08:58.728Z",
+   "hn": {
+    "id": "51041924",
+    "points": 659,
+    "comments": 252
+   }
+  },
   {
    "id": "11af01232ac1",
    "title": "A sonnet for another machine",
@@ -12,8 +46,8 @@
    "publishedAt": "2026-12-23T00:00:00.000Z",
    "hn": {
     "id": "51032133",
-    "points": 442,
-    "comments": 463
+    "points": 457,
+    "comments": 478
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -28,10 +62,10 @@
    "publishedAt": "2026-12-23T17:13:48.000Z",
    "hn": {
     "id": "51025885",
-    "points": 1338,
-    "comments": 164
+    "points": 1426,
+    "comments": 168
    },
-   "score": 116,
+   "score": 122,
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
   {
@@ -47,7 +81,7 @@
    "firstSeenAt": "2026-12-24T01:14:49.314Z",
    "hn": {
     "id": "51028780",
-    "points": 327,
+    "points": 333,
     "comments": 29
    }
   },
@@ -216,33 +250,204 @@
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
   },
   {
-   "id": "73fae637cedd",
-   "title": "[$] Git prepares for its 3.0 release",
-   "url": "https://lwn.net/Articles/1113183/",
+   "id": "576d73184ea2",
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
    "sources": [
-    "LWN",
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T14:53:37.000Z",
-   "firstSeenAt": "2026-12-18T15:41:33.130Z",
-   "score": 55
-  },
-  {
-   "id": "74e66f6ffe4d",
-   "title": "The irony behind Anna's Archive shutdown",
-   "url": "https://carette.xyz/posts/money_vs_justice/",
-   "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-18T12:27:33.000Z",
-   "score": 182,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z",
+   "publishedAt": "2026-12-25T13:35:44.000Z",
    "hn": {
-    "id": "50950493",
-    "points": 300,
-    "comments": 96
-   }
+    "id": "51049398",
+    "points": 310,
+    "comments": 95
+   },
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "744ea34796e7",
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-25T12:45:18.000Z",
+   "hn": {
+    "id": "51048937",
+    "points": 468,
+    "comments": 162
+   },
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "a68c0afeb0cd",
+   "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+   "url": "https://yle.fi/a/74-20264001",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-25T11:44:04.000Z",
+   "hn": {
+    "id": "51048515",
+    "points": 308,
+    "comments": 437
+   },
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "30ad5ba73d85",
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-25T05:34:38.000Z",
+   "hn": {
+    "id": "51046440",
+    "points": 1185,
+    "comments": 365
+   },
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "2f63042a3b98",
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-24T21:58:46.000Z",
+   "hn": {
+    "id": "51043296",
+    "points": 332,
+    "comments": 94
+   },
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "0412a1533ed2",
+   "title": "The hard problem of consciousness doesn't correlate with anything",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T23:50:16.000Z",
+   "hn": {
+    "id": "51030842",
+    "points": 311,
+    "comments": 531
+   },
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "3ce2a7f19ba4",
+   "title": "I Got an E-Ink Keychain Thing",
+   "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T22:47:48.600Z",
+   "score": 46,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "5a4befec21c4",
+   "title": "IRC docs and links",
+   "url": "https://ircdocs.horse/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-25T05:03:31.052Z",
+   "score": 22,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "f5353ef1c346",
+   "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+   "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-25T02:30:13.193Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "8647246f05fd",
+   "title": "Roc is sans-io",
+   "url": "https://arjunbajaj.com/roc-is-sans-io/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T23:17:34.887Z",
+   "score": 33,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "e08cea2690a7",
+   "title": "New Floating Point Parsing/Formatting Implementation",
+   "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T23:47:34.045Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "f7e09e7efffc",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://huggingface.co/papers/2612.41291",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-23T19:00:00.000Z",
+   "score": 86,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "257287419ed0",
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://huggingface.co/papers/2612.31967",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-23T19:00:00.000Z",
+   "score": 76,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "478721b0edcb",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "url": "https://huggingface.co/papers/2612.41368",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-23T19:00:00.000Z",
+   "score": 30,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "06d65145c251",
+   "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+   "url": "https://huggingface.co/papers/2612.41443",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-23T19:00:00.000Z",
+   "score": 24,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
+  },
+  {
+   "id": "a606fa3835d0",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "url": "https://huggingface.co/papers/2612.41450",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-23T19:00:00.000Z",
+   "score": 22,
+   "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
   {
    "id": "b37816112f40",
@@ -254,8 +459,8 @@
    "publishedAt": "2026-12-24T20:02:13.000Z",
    "hn": {
     "id": "51042083",
-    "points": 441,
-    "comments": 193
+    "points": 501,
+    "comments": 223
    },
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
@@ -269,8 +474,8 @@
    "publishedAt": "2026-12-24T15:58:26.000Z",
    "hn": {
     "id": "51039205",
-    "points": 809,
-    "comments": 262
+    "points": 1566,
+    "comments": 446
    },
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
@@ -284,8 +489,8 @@
    "publishedAt": "2026-12-24T15:42:51.000Z",
    "hn": {
     "id": "51039008",
-    "points": 403,
-    "comments": 195
+    "points": 536,
+    "comments": 237
    },
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
@@ -299,8 +504,8 @@
    "publishedAt": "2026-12-24T12:47:51.000Z",
    "hn": {
     "id": "51036911",
-    "points": 343,
-    "comments": 212
+    "points": 350,
+    "comments": 218
    },
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
@@ -314,8 +519,8 @@
    "publishedAt": "2026-12-24T11:23:22.000Z",
    "hn": {
     "id": "51036098",
-    "points": 660,
-    "comments": 1011
+    "points": 945,
+    "comments": 1120
    },
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
@@ -329,8 +534,8 @@
    "publishedAt": "2026-12-23T19:17:45.000Z",
    "hn": {
     "id": "51027595",
-    "points": 946,
-    "comments": 346
+    "points": 1814,
+    "comments": 637
    },
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
@@ -342,18 +547,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T15:44:49.332Z",
-   "score": 115,
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "ed71a8a4f38b",
-   "title": "backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T20:11:52.458Z",
-   "score": 74,
+   "score": 175,
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
   {
@@ -377,7 +571,7 @@
    "publishedAt": "2026-12-24T11:45:46.000Z",
    "hn": {
     "id": "51036267",
-    "points": 576,
+    "points": 581,
     "comments": 4
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
@@ -392,7 +586,7 @@
    "publishedAt": "2026-12-24T11:35:41.000Z",
    "hn": {
     "id": "51036197",
-    "points": 1193,
+    "points": 1207,
     "comments": 6
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
@@ -407,8 +601,8 @@
    "publishedAt": "2026-12-24T11:33:09.000Z",
    "hn": {
     "id": "51036170",
-    "points": 1073,
-    "comments": 652
+    "points": 1247,
+    "comments": 747
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -422,8 +616,8 @@
    "publishedAt": "2026-12-24T06:01:58.000Z",
    "hn": {
     "id": "51033885",
-    "points": 708,
-    "comments": 324
+    "points": 739,
+    "comments": 344
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -437,8 +631,8 @@
    "publishedAt": "2026-12-23T23:53:32.000Z",
    "hn": {
     "id": "51030873",
-    "points": 639,
-    "comments": 283
+    "points": 657,
+    "comments": 286
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -452,8 +646,8 @@
    "publishedAt": "2026-12-23T23:51:07.000Z",
    "hn": {
     "id": "51030851",
-    "points": 531,
-    "comments": 194
+    "points": 552,
+    "comments": 202
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -467,8 +661,8 @@
    "publishedAt": "2026-12-23T20:49:18.000Z",
    "hn": {
     "id": "51028704",
-    "points": 385,
-    "comments": 381
+    "points": 416,
+    "comments": 394
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -482,7 +676,7 @@
    "publishedAt": "2026-12-23T16:29:20.000Z",
    "hn": {
     "id": "51025260",
-    "points": 416,
+    "points": 423,
     "comments": 152
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
@@ -525,7 +719,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T11:49:05.130Z",
-   "score": 70,
+   "score": 82,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -536,7 +730,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T13:23:53.359Z",
-   "score": 54,
+   "score": 66,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -547,7 +741,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T15:13:31.758Z",
-   "score": 46,
+   "score": 54,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -569,7 +763,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T13:03:34.357Z",
-   "score": 31,
+   "score": 50,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -580,7 +774,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T08:18:22.371Z",
-   "score": 27,
+   "score": 32,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -690,8 +884,8 @@
    "publishedAt": "2026-12-23T19:26:21.000Z",
    "hn": {
     "id": "51027707",
-    "points": 560,
-    "comments": 229
+    "points": 570,
+    "comments": 231
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
@@ -705,7 +899,7 @@
    "publishedAt": "2026-12-23T17:46:50.000Z",
    "hn": {
     "id": "51026332",
-    "points": 486,
+    "points": 489,
     "comments": 241
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
@@ -3423,299 +3617,6 @@
    ],
    "publishedAt": "2026-12-18T16:45:08.000Z",
    "firstSeenAt": "2026-12-19T00:10:43.145Z"
-  },
-  {
-   "id": "3deb4702086e",
-   "title": "Long Live Anna's Archive",
-   "url": "https://murugappan.com/long-live-annas-archive/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-18T13:33:32.000Z",
-   "hn": {
-    "id": "50951237",
-    "points": 1275,
-    "comments": 333
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "1dfc551b8776",
-   "title": "Everything Is Shit Now",
-   "url": "https://enshittification.peng.ly/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-18T12:24:05.000Z",
-   "hn": {
-    "id": "50950460",
-    "points": 830,
-    "comments": 501
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "80f0109b675d",
-   "title": "IP address retention by ISPs approved in Germany",
-   "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-18T11:30:32.000Z",
-   "hn": {
-    "id": "50950000",
-    "points": 482,
-    "comments": 386
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "df185622f887",
-   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "url": "https://github.com/jonathanmuller/NoModem",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-18T05:40:48.000Z",
-   "hn": {
-    "id": "50947421",
-    "points": 714,
-    "comments": 188
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "33c883f1b4af",
-   "title": "The Hacker News community in your city",
-   "url": "https://meet.hn",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-18T04:55:30.000Z",
-   "hn": {
-    "id": "50947153",
-    "points": 863,
-    "comments": 293
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "b2038f33b676",
-   "title": "Keycloak authentication bypass/account takeover vulnerability",
-   "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T20:44:55.000Z",
-   "hn": {
-    "id": "50942394",
-    "points": 471,
-    "comments": 150
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "ea1cc6005f36",
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T17:43:42.000Z",
-   "hn": {
-    "id": "50939439",
-    "points": 571,
-    "comments": 286
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "0c408eb57745",
-   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-   "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T12:12:01.000Z",
-   "hn": {
-    "id": "50934614",
-    "points": 451,
-    "comments": 527
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "19e7f1c48a3a",
-   "title": "Gmail \"Send as\" for third-party accounts is staying",
-   "url": "https://support.google.com/mail/answer/17101213?hl=en",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T06:42:36.000Z",
-   "hn": {
-    "id": "50931799",
-    "points": 494,
-    "comments": 195
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "1345cb6fc985",
-   "title": "What's using all my System Data on iOS?",
-   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-16T16:00:10.000Z",
-   "hn": {
-    "id": "50921498",
-    "points": 308,
-    "comments": 94
-   },
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "f1f69316bfdb",
-   "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
-   "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T08:06:49.695Z",
-   "score": 47,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "a0778b881489",
-   "title": "8 years with Gleam",
-   "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T09:03:12.453Z",
-   "score": 56,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "f6137a23cd2b",
-   "title": "The ADHD simulator",
-   "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-18T11:40:34.844Z",
-   "score": 77,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "f8375194ede4",
-   "title": "macOS securityd hands the System keychain master key to any process",
-   "url": "https://seriot.ch/security/macos_securityd_system.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T22:02:08.841Z",
-   "score": 40,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "998f46048944",
-   "title": "5 years and 100Gb of offline web browsing",
-   "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T22:07:05.824Z",
-   "score": 35,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "bb158fc3f294",
-   "title": "Renovate celebrates its 10th anniversary",
-   "url": "https://www.mend.io/blog/mend-renovate-10th-anniversary/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T22:54:07.338Z",
-   "score": 10,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "d60b3a249589",
-   "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
-   "url": "https://go.dev/blog/go-256ecc-pqc",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T22:39:30.187Z",
-   "score": 18,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "f906cbd67b64",
-   "title": "Advent of Kludge",
-   "url": "https://aoeu.us/advent-of-kludge/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T21:36:31.709Z",
-   "score": 11,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "2e42b90dc685",
-   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-   "url": "https://huggingface.co/papers/2612.29160",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-17T12:08:15.000Z",
-   "score": 61,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "2ca744f51f82",
-   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-   "url": "https://huggingface.co/papers/2612.29238",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-17T12:43:42.000Z",
-   "score": 56,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "f312c33febee",
-   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-   "url": "https://huggingface.co/papers/2612.29132",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-17T11:56:37.000Z",
-   "score": 47,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "2c6e94035575",
-   "title": "PEAR-Go: Learning to Use Robots Efficiently",
-   "url": "https://huggingface.co/papers/2612.29072",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-17T11:26:37.000Z",
-   "score": 40,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "14edffff12ef",
-   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-   "url": "https://huggingface.co/papers/2612.29005",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-17T10:58:28.000Z",
-   "score": 37,
-   "firstSeenAt": "2026-12-18T15:41:33.130Z"
   }
  ]
 }
