@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T16:18:51.900Z",
+ "generatedAt": "2026-12-25T01:08:58.728Z",
  "items": [
   {
    "id": "11af01232ac1",
@@ -12,8 +12,8 @@
    "publishedAt": "2026-12-23T00:00:00.000Z",
    "hn": {
     "id": "51032133",
-    "points": 420,
-    "comments": 429
+    "points": 442,
+    "comments": 463
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -28,10 +28,10 @@
    "publishedAt": "2026-12-23T17:13:48.000Z",
    "hn": {
     "id": "51025885",
-    "points": 1236,
-    "comments": 160
+    "points": 1338,
+    "comments": 164
    },
-   "score": 105,
+   "score": 116,
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
   {
@@ -43,12 +43,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-23T19:59:45.412Z",
-   "score": 31,
+   "score": 40,
    "firstSeenAt": "2026-12-24T01:14:49.314Z",
    "hn": {
     "id": "51028780",
-    "points": 302,
-    "comments": 28
+    "points": 327,
+    "comments": 29
    }
   },
   {
@@ -245,37 +245,127 @@
    }
   },
   {
-   "id": "98485e87b11c",
-   "title": "Claude Conjectures",
-   "url": "https://www.anthropic.com/conjectures",
+   "id": "b37816112f40",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
    "sources": [
-    "Hacker News",
-    "Anthropic"
-   ],
-   "publishedAt": "2026-12-17T00:00:00.000Z",
-   "hn": {
-    "id": "50938868",
-    "points": 670,
-    "comments": 405
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "8b76ba3d5b90",
-   "title": "Magnolia, a free post-quantum CA operated in Europe",
-   "url": "https://blog.magnolia-ca.eu/hello/",
-   "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-17T20:21:14.363Z",
-   "score": 211,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z",
+   "publishedAt": "2026-12-24T20:02:13.000Z",
    "hn": {
-    "id": "50942178",
-    "points": 543,
-    "comments": 79
-   }
+    "id": "51042083",
+    "points": 441,
+    "comments": 193
+   },
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "9385db998b2e",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-24T15:58:26.000Z",
+   "hn": {
+    "id": "51039205",
+    "points": 809,
+    "comments": 262
+   },
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "c239d2e73714",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-24T15:42:51.000Z",
+   "hn": {
+    "id": "51039008",
+    "points": 403,
+    "comments": 195
+   },
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "136f15c289a8",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-24T12:47:51.000Z",
+   "hn": {
+    "id": "51036911",
+    "points": 343,
+    "comments": 212
+   },
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "1701629c505b",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-24T11:23:22.000Z",
+   "hn": {
+    "id": "51036098",
+    "points": 660,
+    "comments": 1011
+   },
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "026de195031c",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-23T19:17:45.000Z",
+   "hn": {
+    "id": "51027595",
+    "points": 946,
+    "comments": 346
+   },
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "3645bcad065d",
+   "title": "Happy Holidays to you and all of your folks",
+   "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T15:44:49.332Z",
+   "score": 115,
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "ed71a8a4f38b",
+   "title": "backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T20:11:52.458Z",
+   "score": 74,
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
+  },
+  {
+   "id": "8868b47bc081",
+   "title": "Rendering HTML with SXML and GNU Guile (2015)",
+   "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-24T13:05:37.274Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-25T01:08:58.728Z"
   },
   {
    "id": "c0a3720a89ed",
@@ -287,8 +377,8 @@
    "publishedAt": "2026-12-24T11:45:46.000Z",
    "hn": {
     "id": "51036267",
-    "points": 504,
-    "comments": 89
+    "points": 576,
+    "comments": 4
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -302,8 +392,8 @@
    "publishedAt": "2026-12-24T11:35:41.000Z",
    "hn": {
     "id": "51036197",
-    "points": 993,
-    "comments": 508
+    "points": 1193,
+    "comments": 6
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -317,8 +407,8 @@
    "publishedAt": "2026-12-24T11:33:09.000Z",
    "hn": {
     "id": "51036170",
-    "points": 605,
-    "comments": 377
+    "points": 1073,
+    "comments": 652
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -332,8 +422,8 @@
    "publishedAt": "2026-12-24T06:01:58.000Z",
    "hn": {
     "id": "51033885",
-    "points": 579,
-    "comments": 274
+    "points": 708,
+    "comments": 324
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -347,8 +437,8 @@
    "publishedAt": "2026-12-23T23:53:32.000Z",
    "hn": {
     "id": "51030873",
-    "points": 577,
-    "comments": 272
+    "points": 639,
+    "comments": 283
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -362,8 +452,8 @@
    "publishedAt": "2026-12-23T23:51:07.000Z",
    "hn": {
     "id": "51030851",
-    "points": 453,
-    "comments": 163
+    "points": 531,
+    "comments": 194
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -377,8 +467,8 @@
    "publishedAt": "2026-12-23T20:49:18.000Z",
    "hn": {
     "id": "51028704",
-    "points": 349,
-    "comments": 339
+    "points": 385,
+    "comments": 381
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -392,8 +482,8 @@
    "publishedAt": "2026-12-23T16:29:20.000Z",
    "hn": {
     "id": "51025260",
-    "points": 405,
-    "comments": 148
+    "points": 416,
+    "comments": 152
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -407,8 +497,8 @@
    "publishedAt": "2026-12-23T13:43:24.000Z",
    "hn": {
     "id": "51022963",
-    "points": 327,
-    "comments": 98
+    "points": 333,
+    "comments": 108
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -422,8 +512,8 @@
    "publishedAt": "2026-12-23T02:59:09.000Z",
    "hn": {
     "id": "51017768",
-    "points": 303,
-    "comments": 184
+    "points": 305,
+    "comments": 185
    },
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
@@ -435,7 +525,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T11:49:05.130Z",
-   "score": 37,
+   "score": 70,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -446,7 +536,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T13:23:53.359Z",
-   "score": 21,
+   "score": 54,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -457,7 +547,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T15:13:31.758Z",
-   "score": 11,
+   "score": 46,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -468,7 +558,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T05:58:33.983Z",
-   "score": 25,
+   "score": 36,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -479,7 +569,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T13:03:34.357Z",
-   "score": 11,
+   "score": 31,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -490,7 +580,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-24T08:18:22.371Z",
-   "score": 13,
+   "score": 27,
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
@@ -600,8 +690,8 @@
    "publishedAt": "2026-12-23T19:26:21.000Z",
    "hn": {
     "id": "51027707",
-    "points": 550,
-    "comments": 216
+    "points": 560,
+    "comments": 229
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
@@ -615,8 +705,8 @@
    "publishedAt": "2026-12-23T17:46:50.000Z",
    "hn": {
     "id": "51026332",
-    "points": 473,
-    "comments": 222
+    "points": 486,
+    "comments": 241
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
@@ -630,7 +720,7 @@
    "publishedAt": "2026-12-23T14:42:01.000Z",
    "hn": {
     "id": "51023701",
-    "points": 342,
+    "points": 345,
     "comments": 69
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
@@ -645,8 +735,8 @@
    "publishedAt": "2026-12-23T14:00:19.000Z",
    "hn": {
     "id": "51023153",
-    "points": 341,
-    "comments": 393
+    "points": 347,
+    "comments": 407
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
@@ -660,8 +750,8 @@
    "publishedAt": "2026-12-23T13:19:20.000Z",
    "hn": {
     "id": "51022703",
-    "points": 590,
-    "comments": 186
+    "points": 593,
+    "comments": 187
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
@@ -675,8 +765,8 @@
    "publishedAt": "2026-12-23T07:10:24.000Z",
    "hn": {
     "id": "51019482",
-    "points": 368,
-    "comments": 180
+    "points": 374,
+    "comments": 183
    },
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
@@ -688,7 +778,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-23T17:31:31.250Z",
-   "score": 81,
+   "score": 84,
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
   {
@@ -699,7 +789,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-23T18:58:47.715Z",
-   "score": 44,
+   "score": 49,
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
   {
@@ -710,7 +800,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-23T21:12:05.737Z",
-   "score": 49,
+   "score": 61,
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
   {
@@ -721,7 +811,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-23T14:20:08.598Z",
-   "score": 22,
+   "score": 28,
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
   },
   {
@@ -797,8 +887,8 @@
    "publishedAt": "2026-12-23T13:18:34.000Z",
    "hn": {
     "id": "51022690",
-    "points": 589,
-    "comments": 170
+    "points": 602,
+    "comments": 171
    },
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
   },
@@ -812,8 +902,8 @@
    "publishedAt": "2026-12-23T08:57:45.000Z",
    "hn": {
     "id": "51020354",
-    "points": 531,
-    "comments": 434
+    "points": 533,
+    "comments": 438
    },
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
   },
@@ -827,8 +917,8 @@
    "publishedAt": "2026-12-23T08:07:08.000Z",
    "hn": {
     "id": "51019938",
-    "points": 1621,
-    "comments": 730
+    "points": 1630,
+    "comments": 736
    },
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
   },
@@ -842,8 +932,8 @@
    "publishedAt": "2026-12-23T06:27:34.000Z",
    "hn": {
     "id": "51019176",
-    "points": 527,
-    "comments": 185
+    "points": 531,
+    "comments": 190
    },
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
   },
@@ -857,7 +947,7 @@
    "publishedAt": "2026-12-23T04:44:21.000Z",
    "hn": {
     "id": "51018472",
-    "points": 359,
+    "points": 362,
     "comments": 50
    },
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
@@ -872,7 +962,7 @@
    "publishedAt": "2026-12-23T01:42:43.000Z",
    "hn": {
     "id": "51017091",
-    "points": 918,
+    "points": 924,
     "comments": 219
    },
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
@@ -975,7 +1065,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-23T14:38:59.012Z",
-   "score": 160,
+   "score": 170,
    "firstSeenAt": "2026-12-23T16:27:24.931Z"
   },
   {
@@ -3626,238 +3716,6 @@
    "publishedAt": "2026-12-17T10:58:28.000Z",
    "score": 37,
    "firstSeenAt": "2026-12-18T15:41:33.130Z"
-  },
-  {
-   "id": "329aa057841b",
-   "title": "Mistral 5 Nano and Flash",
-   "url": "https://mistral.ai/news/mistral-5/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T18:33:57.000Z",
-   "hn": {
-    "id": "50940325",
-    "points": 1664,
-    "comments": 392
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "773bfe3304b7",
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T16:45:43.000Z",
-   "hn": {
-    "id": "50938539",
-    "points": 459,
-    "comments": 199
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "4f282129605c",
-   "title": "Mistral 5 Flash and Nano",
-   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T16:05:10.000Z",
-   "hn": {
-    "id": "50937919",
-    "points": 309,
-    "comments": 9
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "883d468a9108",
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "url": "https://opencode.ai/changelog/v2.6.0",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T15:01:06.000Z",
-   "hn": {
-    "id": "50936753",
-    "points": 1031,
-    "comments": 622
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "2dca75d021ad",
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "url": "https://news.ycombinator.com/item?id=50936177",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T14:24:41.000Z",
-   "hn": {
-    "id": "50936177",
-    "points": 760,
-    "comments": 319
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "e3d04393efb3",
-   "title": "Reflections on xkcd's “Internet Friends”",
-   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T05:55:27.000Z",
-   "hn": {
-    "id": "50931374",
-    "points": 563,
-    "comments": 393
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "247363c2e219",
-   "title": "Unshredding the Epstein Files",
-   "url": "https://thijs.net/posts/epstein-files-unshredded",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T04:44:07.000Z",
-   "hn": {
-    "id": "50930817",
-    "points": 924,
-    "comments": 354
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "c0c6a7683368",
-   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T04:20:49.000Z",
-   "hn": {
-    "id": "50930674",
-    "points": 327,
-    "comments": 355
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "fc4e8e19a6cb",
-   "title": "Google Search now forcing login after 30 results",
-   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-17T00:17:40.000Z",
-   "hn": {
-    "id": "50928360",
-    "points": 564,
-    "comments": 300
-   },
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "9b1c96872e57",
-   "title": "Former VirtualBox Developers Looking At Creating A Fork",
-   "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T17:19:20.807Z",
-   "score": 59,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "2dabe2302d18",
-   "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
-   "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T16:31:14.160Z",
-   "score": 51,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "9892a29e1a88",
-   "title": "Offpunk, an offline-first command-line browser",
-   "url": "https://offpunk.net/index.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-17T20:06:27.244Z",
-   "score": 57,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "e0b3e19d9e73",
-   "title": "Implicit Neural Tokenizers",
-   "url": "https://huggingface.co/papers/2612.26601",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-16T08:53:58.000Z",
-   "score": 6,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "38e79ea7aadc",
-   "title": "Fast Weight External Memory",
-   "url": "https://huggingface.co/papers/2612.27029",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-16T12:37:31.000Z",
-   "score": 2,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "dfcd0a180e48",
-   "title": "Online Context Distillation: Learning from a Single Forward Pass",
-   "url": "https://huggingface.co/papers/2612.26372",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-16T06:09:37.000Z",
-   "score": 2,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "3aece7464610",
-   "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-   "url": "https://huggingface.co/papers/2612.26861",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-16T11:05:24.000Z",
-   "score": 1,
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "7379159793ef",
-   "title": "Global post-election report",
-   "url": "https://openai.com/index/global-post-election-report",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-17T17:00:00.000Z",
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
-  },
-  {
-   "id": "e5556e6553d5",
-   "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
-   "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-17T18:23:06.000Z",
-   "firstSeenAt": "2026-12-18T00:18:30.479Z"
   }
  ]
 }
