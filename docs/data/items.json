@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-12-27T00:26:05.548Z",
+ "generatedAt": "2026-12-27T15:59:17.892Z",
  "items": [
+  {
+   "id": "5c897c082b3b",
+   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T19:56:57.124Z",
+   "score": 97,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z",
+   "hn": {
+    "id": "51065904",
+    "points": 462,
+    "comments": 34
+   }
+  },
   {
    "id": "32346b4cda59",
    "title": "Freenet 1.0",
@@ -12,11 +29,11 @@
    "publishedAt": "2026-12-25T18:01:56.000Z",
    "hn": {
     "id": "51052051",
-    "points": 1380,
-    "comments": 542
+    "points": 1401,
+    "comments": 574
    },
    "firstSeenAt": "2026-12-26T00:58:44.680Z",
-   "score": 33
+   "score": 35
   },
   {
    "id": "a2c3e55d182c",
@@ -184,6 +201,186 @@
    }
   },
   {
+   "id": "8fa88aba7f82",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T16:42:17.000Z",
+   "hn": {
+    "id": "51063238",
+    "points": 327,
+    "comments": 309
+   },
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "c0e7367c6d10",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T14:51:39.000Z",
+   "hn": {
+    "id": "51061657",
+    "points": 442,
+    "comments": 438
+   },
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "fdd0c2b65654",
+   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T00:31:37.000Z",
+   "hn": {
+    "id": "51055663",
+    "points": 349,
+    "comments": 82
+   },
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "e44bb5a5b96e",
+   "title": "Roughly Here: Finds where you are from network delay alone",
+   "url": "https://roughlyhere.com/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-25T20:55:43.000Z",
+   "hn": {
+    "id": "51053815",
+    "points": 342,
+    "comments": 145
+   },
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "53fdb9ebe7e8",
+   "title": "Asahi Linux Progress Report: Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T09:33:17.051Z",
+   "score": 44,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "5d319c603a69",
+   "title": "conflagrate.software",
+   "url": "https://conflagrate.software",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T10:43:16.492Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "18ac9562055d",
+   "title": "\"Goodbye, World!\" A funeral for coding",
+   "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T13:49:48.789Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "7fc22c94836f",
+   "title": "40C3: Model Citizens Streaming",
+   "url": "https://streaming.media.ccc.de/40c3",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T12:36:57.472Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "08948c92f42a",
+   "title": "News/Merry Christmas 2026! NEVER SEEN",
+   "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T01:05:41.078Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "936ec27989c7",
+   "title": "Rust’s LLM policy doesn’t work",
+   "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T08:19:01.995Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "e206bb37fc23",
+   "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+   "url": "https://sic.pm/about/purpose/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T01:47:06.963Z",
+   "score": 18,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "8f98beb8c4d2",
+   "title": "A protocol for malleable software",
+   "url": "https://stevekrouse.com/fabric",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T19:28:34.176Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "d0682df28156",
+   "title": "How BART works",
+   "url": "https://gaissmai.github.io/bart/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T14:38:31.532Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "0c3f17008bae",
+   "title": "10-411: Compilers for Machine Learning",
+   "url": "https://10-411.com/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T11:55:25.899Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
+   "id": "0f1ee0be9447",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "sources": [
+    "DeepMind"
+   ],
+   "publishedAt": "2026-12-27T14:50:31.000Z",
+   "firstSeenAt": "2026-12-27T15:59:17.892Z"
+  },
+  {
    "id": "a9af9ae6594c",
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -193,8 +390,8 @@
    "publishedAt": "2026-12-26T16:19:19.000Z",
    "hn": {
     "id": "51062875",
-    "points": 730,
-    "comments": 309
+    "points": 1120,
+    "comments": 440
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -208,8 +405,8 @@
    "publishedAt": "2026-12-26T15:33:02.000Z",
    "hn": {
     "id": "51062162",
-    "points": 503,
-    "comments": 248
+    "points": 609,
+    "comments": 313
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -223,8 +420,8 @@
    "publishedAt": "2026-12-26T15:10:46.000Z",
    "hn": {
     "id": "51061881",
-    "points": 1216,
-    "comments": 892
+    "points": 1747,
+    "comments": 1265
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -238,8 +435,8 @@
    "publishedAt": "2026-12-26T13:08:10.000Z",
    "hn": {
     "id": "51060641",
-    "points": 313,
-    "comments": 156
+    "points": 358,
+    "comments": 191
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -253,8 +450,8 @@
    "publishedAt": "2026-12-26T13:05:59.000Z",
    "hn": {
     "id": "51060623",
-    "points": 308,
-    "comments": 330
+    "points": 328,
+    "comments": 353
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -281,18 +478,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T15:02:29.873Z",
-   "score": 25,
-   "firstSeenAt": "2026-12-27T00:26:05.548Z"
-  },
-  {
-   "id": "5c897c082b3b",
-   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-26T19:56:57.124Z",
-   "score": 22,
+   "score": 45,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -303,7 +489,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T15:50:37.612Z",
-   "score": 24,
+   "score": 51,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -314,7 +500,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T16:40:00.695Z",
-   "score": 14,
+   "score": 23,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -325,7 +511,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T10:22:50.246Z",
-   "score": 14,
+   "score": 18,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -336,7 +522,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T04:50:51.913Z",
-   "score": 17,
+   "score": 19,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -360,8 +546,8 @@
    "publishedAt": "2026-12-25T21:29:57.000Z",
    "hn": {
     "id": "51054158",
-    "points": 948,
-    "comments": 792
+    "points": 1006,
+    "comments": 827
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -375,8 +561,8 @@
    "publishedAt": "2026-12-25T19:58:31.000Z",
    "hn": {
     "id": "51053188",
-    "points": 463,
-    "comments": 289
+    "points": 471,
+    "comments": 298
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -390,8 +576,8 @@
    "publishedAt": "2026-12-25T19:53:20.000Z",
    "hn": {
     "id": "51053147",
-    "points": 611,
-    "comments": 892
+    "points": 627,
+    "comments": 924
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -448,7 +634,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T13:41:39.316Z",
-   "score": 52,
+   "score": 69,
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
   {
@@ -3019,255 +3205,6 @@
    "publishedAt": "2026-12-20T14:37:38.019Z",
    "score": 13,
    "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "293a93e68933",
-   "title": "Block Anthropic traffic from your websites",
-   "url": "https://github.com/LEXUGE/robotic",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T12:37:23.000Z",
-   "hn": {
-    "id": "50976255",
-    "points": 1632,
-    "comments": 652
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "6d89e8592c1d",
-   "title": "TypeScript's new Content Mapper API is a big deal",
-   "url": "https://colinhacks.com/essays/typescript-content-mappers",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T07:48:49.000Z",
-   "hn": {
-    "id": "50974454",
-    "points": 576,
-    "comments": 152
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "63cf05c9cb3f",
-   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T02:44:21.000Z",
-   "hn": {
-    "id": "50972876",
-    "points": 473,
-    "comments": 234
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "ad133227789f",
-   "title": "Claudnt: A chatbot that refuses every request",
-   "url": "https://www.daniellitt.com/research-preview/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T02:16:33.000Z",
-   "hn": {
-    "id": "50972693",
-    "points": 390,
-    "comments": 73
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "53b2031ed341",
-   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T00:59:15.000Z",
-   "hn": {
-    "id": "50972208",
-    "points": 384,
-    "comments": 291
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "7bbd39d1de25",
-   "title": "Don't pay Claude API rates",
-   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T22:47:07.000Z",
-   "hn": {
-    "id": "50971112",
-    "points": 981,
-    "comments": 448
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "16f0ef0ed4e7",
-   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T15:58:33.000Z",
-   "hn": {
-    "id": "50966333",
-    "points": 339,
-    "comments": 106
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "73562f1d93a2",
-   "title": "1Password to stop using Linux devices after fake job interview led to breach",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T15:15:45.000Z",
-   "hn": {
-    "id": "50965782",
-    "points": 462,
-    "comments": 428
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "6ef56e4d176b",
-   "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-   "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T03:48:35.000Z",
-   "hn": {
-    "id": "50961166",
-    "points": 428,
-    "comments": 234
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "6fd4ea654686",
-   "title": "Gitlab.com now supports post-quantum SSH keys",
-   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T03:32:27.000Z",
-   "hn": {
-    "id": "50961089",
-    "points": 314,
-    "comments": 45
-   },
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "50cf4992409c",
-   "title": "Adobe Must Die",
-   "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T04:13:26.955Z",
-   "score": 93,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "f4d602856026",
-   "title": "The idea was so cool, I just had to try it",
-   "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T14:13:15.853Z",
-   "score": 85,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "980d65e96ff4",
-   "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-   "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T05:42:33.240Z",
-   "score": 37,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "87d4c1d0e8ff",
-   "title": "Pwning the Wii: Contentbomb",
-   "url": "https://layle.me/posts/contentbomb/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T08:49:29.883Z",
-   "score": 37,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "2c39a11c4d8d",
-   "title": "Brilliant Computer Chip Diné Weaving",
-   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T00:07:26.216Z",
-   "score": 36,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "2ce1932697b2",
-   "title": "Is this a pigeon? (×300)",
-   "url": "https://johnlian.net/posts/wingdex/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T02:30:47.427Z",
-   "score": 36,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "a73a9e3abfb3",
-   "title": "Nitrokey is now  FIDO Level 2 certified",
-   "url": "https://www.nitrokey.com/blog/2026/nitrokey-3-firmware-v20",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T21:14:39.370Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "8eeea7a52172",
-   "title": "Semantic Versioning is Dead",
-   "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T15:55:05.626Z",
-   "score": 21,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "741e62b38933",
-   "title": "Linear scan register allocation in Datalog",
-   "url": "https://bernsteinbear.com/blog/lsra-datalog/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T17:59:56.415Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-20T15:11:02.641Z"
   }
  ]
 }
