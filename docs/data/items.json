@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T15:37:14.720Z",
+ "generatedAt": "2026-12-27T00:26:05.548Z",
  "items": [
   {
    "id": "32346b4cda59",
@@ -12,11 +12,11 @@
    "publishedAt": "2026-12-25T18:01:56.000Z",
    "hn": {
     "id": "51052051",
-    "points": 1297,
-    "comments": 462
+    "points": 1380,
+    "comments": 542
    },
    "firstSeenAt": "2026-12-26T00:58:44.680Z",
-   "score": 25
+   "score": 33
   },
   {
    "id": "a2c3e55d182c",
@@ -184,6 +184,173 @@
    }
   },
   {
+   "id": "a9af9ae6594c",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T16:19:19.000Z",
+   "hn": {
+    "id": "51062875",
+    "points": 730,
+    "comments": 309
+   },
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "677732794104",
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T15:33:02.000Z",
+   "hn": {
+    "id": "51062162",
+    "points": 503,
+    "comments": 248
+   },
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "76ae0a6247fe",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T15:10:46.000Z",
+   "hn": {
+    "id": "51061881",
+    "points": 1216,
+    "comments": 892
+   },
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "b9becafbf723",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "url": "https://namios.dev/#",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T13:08:10.000Z",
+   "hn": {
+    "id": "51060641",
+    "points": 313,
+    "comments": 156
+   },
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "885238e4d948",
+   "title": "Lost our home in Georgia to eminent domain for a data center",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-26T13:05:59.000Z",
+   "hn": {
+    "id": "51060623",
+    "points": 308,
+    "comments": 330
+   },
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "abd38badb614",
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-25T14:24:43.000Z",
+   "hn": {
+    "id": "51049880",
+    "points": 303,
+    "comments": 127
+   },
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "ec3e9f9e102f",
+   "title": "Glibc cbrt is not monotonic",
+   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T15:02:29.873Z",
+   "score": 25,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "5c897c082b3b",
+   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T19:56:57.124Z",
+   "score": 22,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "c8175efde256",
+   "title": "Moonotype, a font that runs Lua",
+   "url": "https://moonotype.jross.dev/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T15:50:37.612Z",
+   "score": 24,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "975068d68d41",
+   "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+   "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T16:40:00.695Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "98b98d20aca4",
+   "title": "Static site hosting, only slightly overengineered",
+   "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T10:22:50.246Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "e8acf3af58e3",
+   "title": "Comparing parallel functional array languages: Programming and performance",
+   "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-26T04:50:51.913Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
+   "id": "30a87791c703",
+   "title": "Dev Mystery Hunt",
+   "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-25T18:02:55.971Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-27T00:26:05.548Z"
+  },
+  {
    "id": "dee40b7f206d",
    "title": "End of an Era",
    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
@@ -193,8 +360,8 @@
    "publishedAt": "2026-12-25T21:29:57.000Z",
    "hn": {
     "id": "51054158",
-    "points": 723,
-    "comments": 613
+    "points": 948,
+    "comments": 792
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -208,8 +375,8 @@
    "publishedAt": "2026-12-25T19:58:31.000Z",
    "hn": {
     "id": "51053188",
-    "points": 431,
-    "comments": 273
+    "points": 463,
+    "comments": 289
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -223,8 +390,8 @@
    "publishedAt": "2026-12-25T19:53:20.000Z",
    "hn": {
     "id": "51053147",
-    "points": 528,
-    "comments": 767
+    "points": 611,
+    "comments": 892
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -238,8 +405,8 @@
    "publishedAt": "2026-12-25T15:49:54.000Z",
    "hn": {
     "id": "51050669",
-    "points": 405,
-    "comments": 138
+    "points": 425,
+    "comments": 143
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -253,8 +420,8 @@
    "publishedAt": "2026-12-25T15:34:21.000Z",
    "hn": {
     "id": "51050528",
-    "points": 336,
-    "comments": 227
+    "points": 348,
+    "comments": 239
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -268,8 +435,8 @@
    "publishedAt": "2026-12-25T04:38:21.000Z",
    "hn": {
     "id": "51046184",
-    "points": 310,
-    "comments": 151
+    "points": 362,
+    "comments": 179
    },
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
@@ -281,7 +448,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T13:41:39.316Z",
-   "score": 15,
+   "score": 52,
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
   {
@@ -292,7 +459,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T15:02:41.977Z",
-   "score": 21,
+   "score": 27,
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
   {
@@ -303,7 +470,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T16:41:37.992Z",
-   "score": 11,
+   "score": 13,
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
   {
@@ -316,8 +483,8 @@
    "publishedAt": "2026-12-25T14:59:10.000Z",
    "hn": {
     "id": "51050196",
-    "points": 617,
-    "comments": 491
+    "points": 627,
+    "comments": 508
    },
    "firstSeenAt": "2026-12-26T00:58:44.680Z"
   },
@@ -329,7 +496,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T15:10:08.055Z",
-   "score": 49,
+   "score": 53,
    "firstSeenAt": "2026-12-26T00:58:44.680Z"
   },
   {
@@ -340,7 +507,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T08:41:55.519Z",
-   "score": 27,
+   "score": 39,
    "firstSeenAt": "2026-12-26T00:58:44.680Z"
   },
   {
@@ -351,7 +518,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T13:56:29.694Z",
-   "score": 25,
+   "score": 29,
    "firstSeenAt": "2026-12-26T00:58:44.680Z"
   },
   {
@@ -419,8 +586,8 @@
    "publishedAt": "2026-12-25T13:35:44.000Z",
    "hn": {
     "id": "51049398",
-    "points": 710,
-    "comments": 220
+    "points": 735,
+    "comments": 223
    },
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
@@ -434,8 +601,8 @@
    "publishedAt": "2026-12-25T12:45:18.000Z",
    "hn": {
     "id": "51048937",
-    "points": 881,
-    "comments": 399
+    "points": 904,
+    "comments": 411
    },
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
@@ -449,8 +616,8 @@
    "publishedAt": "2026-12-25T11:44:04.000Z",
    "hn": {
     "id": "51048515",
-    "points": 357,
-    "comments": 564
+    "points": 360,
+    "comments": 582
    },
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
@@ -464,8 +631,8 @@
    "publishedAt": "2026-12-25T05:34:38.000Z",
    "hn": {
     "id": "51046440",
-    "points": 1473,
-    "comments": 470
+    "points": 1514,
+    "comments": 480
    },
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
@@ -518,7 +685,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T05:03:31.052Z",
-   "score": 46,
+   "score": 53,
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
   {
@@ -3101,173 +3268,6 @@
    "publishedAt": "2026-12-19T17:59:56.415Z",
    "score": 15,
    "firstSeenAt": "2026-12-20T15:11:02.641Z"
-  },
-  {
-   "id": "d28a5b66f5ed",
-   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-   "url": "https://news.ycombinator.com/item?id=50968901",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T19:18:21.000Z",
-   "hn": {
-    "id": "50968901",
-    "points": 857,
-    "comments": 143
-   },
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "dbac23fc743d",
-   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-   "url": "https://news.ycombinator.com/item?id=50968353",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T18:29:30.000Z",
-   "hn": {
-    "id": "50968353",
-    "points": 1819,
-    "comments": 541
-   },
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "d608a5b0482f",
-   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-   "url": "https://github.com/the-shop/mitnc",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T16:14:51.000Z",
-   "hn": {
-    "id": "50966598",
-    "points": 2075,
-    "comments": 503
-   },
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "c8674f293dc3",
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "url": "https://twitter.com/mark_k/status/2134189805395120497",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T14:06:24.000Z",
-   "hn": {
-    "id": "50965083",
-    "points": 2849,
-    "comments": 939
-   },
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "4980d15ecb35",
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T13:39:22.000Z",
-   "hn": {
-    "id": "50964854",
-    "points": 347,
-    "comments": 220
-   },
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "617b105302e2",
-   "title": "The wastefulness of tech",
-   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-19T13:30:02.000Z",
-   "hn": {
-    "id": "50964784",
-    "points": 457,
-    "comments": 305
-   },
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "6d0aa04fdb47",
-   "title": "Are we over Electron yet?",
-   "url": "https://areweoverelectronyet.com",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T17:56:52.295Z",
-   "score": 49,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "2db2c8cac90f",
-   "title": "Now you can change GNOME default terminal",
-   "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T11:16:40.355Z",
-   "score": 39,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "059e2e5ff050",
-   "title": "Deploying a payphone on a tiny Pacific Island for fun and zero profit",
-   "url": "https://nickvsnetworking.com/deploying-a-payphone-on-a-tiny-pacific-island-for-fun-and-zero-profit/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T19:15:33.259Z",
-   "score": 26,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "f1512f6a9363",
-   "title": "XMPP Channel Binding",
-   "url": "https://blog.prosody.im/channel-binding/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T10:50:04.257Z",
-   "score": 22,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "43fbed713bc5",
-   "title": "Progress on Fearless SIMD since v1.0",
-   "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T13:32:48.208Z",
-   "score": 22,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "f9ba1654410c",
-   "title": "The internet didn't get worse, you just got old",
-   "url": "https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T07:54:43.395Z",
-   "score": 18,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
-  },
-  {
-   "id": "7f410c813295",
-   "title": "OpenWrt: Changes to the Security Support Policy",
-   "url": "https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-19T02:05:49.207Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-19T23:46:31.647Z"
   }
  ]
 }
