@@ -1,6 +1,40 @@
 {
- "generatedAt": "2026-12-27T15:59:17.892Z",
+ "generatedAt": "2026-12-28T00:45:18.833Z",
  "items": [
+  {
+   "id": "9544241178be",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T11:10:56.000Z",
+   "hn": {
+    "id": "51072633",
+    "points": 539,
+    "comments": 167
+   },
+   "score": 17,
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "53fdb9ebe7e8",
+   "title": "Asahi Linux Progress Report: Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T09:33:17.051Z",
+   "score": 79,
+   "firstSeenAt": "2026-12-27T15:59:17.892Z",
+   "hn": {
+    "id": "51072336",
+    "points": 443,
+    "comments": 178
+   }
+  },
   {
    "id": "5c897c082b3b",
    "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
@@ -10,12 +44,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-26T19:56:57.124Z",
-   "score": 97,
+   "score": 123,
    "firstSeenAt": "2026-12-27T00:26:05.548Z",
    "hn": {
     "id": "51065904",
-    "points": 462,
-    "comments": 34
+    "points": 587,
+    "comments": 46
    }
   },
   {
@@ -201,6 +235,140 @@
    }
   },
   {
+   "id": "e63f087357f1",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T16:51:00.000Z",
+   "hn": {
+    "id": "51075712",
+    "points": 439,
+    "comments": 86
+   },
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "4d1fe06858b5",
+   "title": "Pulling Up the Ladder, Locking Down the Future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T15:02:38.000Z",
+   "hn": {
+    "id": "51074546",
+    "points": 949,
+    "comments": 438
+   },
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "15b8576198c4",
+   "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+   "url": "https://tinyapps.org/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T13:45:12.000Z",
+   "hn": {
+    "id": "51073734",
+    "points": 317,
+    "comments": 60
+   },
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "2439b5d51133",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T13:29:24.000Z",
+   "hn": {
+    "id": "51073598",
+    "points": 344,
+    "comments": 272
+   },
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "9d0eca2e244b",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T12:48:39.000Z",
+   "hn": {
+    "id": "51073273",
+    "points": 362,
+    "comments": 374
+   },
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "d796101a6526",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T09:16:39.000Z",
+   "hn": {
+    "id": "51072023",
+    "points": 503,
+    "comments": 249
+   },
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "53084d857203",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+   "url": "https://chunkofcoal.com/posts/gpu-json/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T16:49:14.828Z",
+   "score": 16,
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "995d396526e7",
+   "title": "Windows 3.1 source code leaked",
+   "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T16:16:47.637Z",
+   "score": 27,
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "ef49ddc4c90a",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T18:09:04.835Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
+   "id": "c15c34ef0fca",
+   "title": "Dither Programming Language",
+   "url": "https://dither-lang.netlify.app/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T21:14:02.320Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-28T00:45:18.833Z"
+  },
+  {
    "id": "8fa88aba7f82",
    "title": "Ask HN: What is with the whole stop reading code posts?",
    "url": "https://news.ycombinator.com/item?id=51063238",
@@ -210,8 +378,8 @@
    "publishedAt": "2026-12-26T16:42:17.000Z",
    "hn": {
     "id": "51063238",
-    "points": 327,
-    "comments": 309
+    "points": 347,
+    "comments": 322
    },
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
@@ -225,8 +393,8 @@
    "publishedAt": "2026-12-26T14:51:39.000Z",
    "hn": {
     "id": "51061657",
-    "points": 442,
-    "comments": 438
+    "points": 462,
+    "comments": 481
    },
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
@@ -261,17 +429,6 @@
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
-   "id": "53fdb9ebe7e8",
-   "title": "Asahi Linux Progress Report: Linux 7.4",
-   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-27T09:33:17.051Z",
-   "score": 44,
-   "firstSeenAt": "2026-12-27T15:59:17.892Z"
-  },
-  {
    "id": "5d319c603a69",
    "title": "conflagrate.software",
    "url": "https://conflagrate.software",
@@ -279,7 +436,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T10:43:16.492Z",
-   "score": 13,
+   "score": 24,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -290,7 +447,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T13:49:48.789Z",
-   "score": 18,
+   "score": 45,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -301,7 +458,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T12:36:57.472Z",
-   "score": 12,
+   "score": 20,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -312,7 +469,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T01:05:41.078Z",
-   "score": 21,
+   "score": 27,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -323,7 +480,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T08:19:01.995Z",
-   "score": 21,
+   "score": 33,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -334,7 +491,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T01:47:06.963Z",
-   "score": 18,
+   "score": 23,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -345,7 +502,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T19:28:34.176Z",
-   "score": 12,
+   "score": 13,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -390,8 +547,8 @@
    "publishedAt": "2026-12-26T16:19:19.000Z",
    "hn": {
     "id": "51062875",
-    "points": 1120,
-    "comments": 440
+    "points": 1170,
+    "comments": 463
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -405,8 +562,8 @@
    "publishedAt": "2026-12-26T15:33:02.000Z",
    "hn": {
     "id": "51062162",
-    "points": 609,
-    "comments": 313
+    "points": 623,
+    "comments": 322
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -420,8 +577,8 @@
    "publishedAt": "2026-12-26T15:10:46.000Z",
    "hn": {
     "id": "51061881",
-    "points": 1747,
-    "comments": 1265
+    "points": 1824,
+    "comments": 1314
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -435,8 +592,8 @@
    "publishedAt": "2026-12-26T13:08:10.000Z",
    "hn": {
     "id": "51060641",
-    "points": 358,
-    "comments": 191
+    "points": 363,
+    "comments": 201
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -450,8 +607,8 @@
    "publishedAt": "2026-12-26T13:05:59.000Z",
    "hn": {
     "id": "51060623",
-    "points": 328,
-    "comments": 353
+    "points": 334,
+    "comments": 366
    },
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
@@ -478,7 +635,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T15:02:29.873Z",
-   "score": 45,
+   "score": 48,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -489,7 +646,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T15:50:37.612Z",
-   "score": 51,
+   "score": 59,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -500,7 +657,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T16:40:00.695Z",
-   "score": 23,
+   "score": 27,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -511,7 +668,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T10:22:50.246Z",
-   "score": 18,
+   "score": 20,
    "firstSeenAt": "2026-12-27T00:26:05.548Z"
   },
   {
@@ -634,7 +791,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-26T13:41:39.316Z",
-   "score": 69,
+   "score": 74,
    "firstSeenAt": "2026-12-26T15:37:14.720Z"
   },
   {
@@ -3082,129 +3239,6 @@
    ],
    "publishedAt": "2026-12-21T14:00:00.000Z",
    "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "a0e914825c36",
-   "title": "I got a live feed of everyone's Gemini chat titles",
-   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T19:52:05.000Z",
-   "hn": {
-    "id": "50980867",
-    "points": 848,
-    "comments": 241
-   },
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "9cd9f5edad64",
-   "title": "It's already too late",
-   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T16:41:00.000Z",
-   "hn": {
-    "id": "50978627",
-    "points": 916,
-    "comments": 859
-   },
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "ea9b65c77c6b",
-   "title": "Ask HN: What are your predictions for 2027?",
-   "url": "https://news.ycombinator.com/item?id=50977627",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T15:06:01.000Z",
-   "hn": {
-    "id": "50977627",
-    "points": 762,
-    "comments": 1624
-   },
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "fb54b814ab50",
-   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T11:13:15.000Z",
-   "hn": {
-    "id": "50975635",
-    "points": 780,
-    "comments": 402
-   },
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "446ec20471af",
-   "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-   "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T10:44:11.000Z",
-   "hn": {
-    "id": "50975457",
-    "points": 372,
-    "comments": 198
-   },
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "d8bb5bc31996",
-   "title": "Show HN: A web browser for going down rabbit holes",
-   "url": "https://news.ycombinator.com/item?id=50975131",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T09:50:06.000Z",
-   "hn": {
-    "id": "50975131",
-    "points": 480,
-    "comments": 211
-   },
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "5461152841ec",
-   "title": "We have protobuf at home",
-   "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T21:15:44.677Z",
-   "score": 65,
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "bb7fdb0f8c13",
-   "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-   "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T15:41:11.607Z",
-   "score": 52,
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
-  },
-  {
-   "id": "ef6df3da0514",
-   "title": "You can tell",
-   "url": "https://asciipr0n.com/bonnie/art.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T14:37:38.019Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-21T00:16:22.410Z"
   }
  ]
 }
