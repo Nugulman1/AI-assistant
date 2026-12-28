@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-12-28T00:45:18.833Z",
+ "generatedAt": "2026-12-28T19:56:15.601Z",
  "items": [
+  {
+   "id": "b3a5f02cf741",
+   "title": "OpenSSH 10.7",
+   "url": "https://www.openssh.org/releasenotes.html",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T13:41:43.000Z",
+   "hn": {
+    "id": "51087429",
+    "points": 421,
+    "comments": 101
+   },
+   "score": 15,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
   {
    "id": "9544241178be",
    "title": "New Collision Attacks on SHA-512",
@@ -12,10 +29,10 @@
    "publishedAt": "2026-12-27T11:10:56.000Z",
    "hn": {
     "id": "51072633",
-    "points": 539,
-    "comments": 167
+    "points": 647,
+    "comments": 199
    },
-   "score": 17,
+   "score": 26,
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
   {
@@ -27,12 +44,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-27T09:33:17.051Z",
-   "score": 79,
+   "score": 92,
    "firstSeenAt": "2026-12-27T15:59:17.892Z",
    "hn": {
     "id": "51072336",
-    "points": 443,
-    "comments": 178
+    "points": 542,
+    "comments": 227
    }
   },
   {
@@ -48,8 +65,8 @@
    "firstSeenAt": "2026-12-27T00:26:05.548Z",
    "hn": {
     "id": "51065904",
-    "points": 587,
-    "comments": 46
+    "points": 629,
+    "comments": 49
    }
   },
   {
@@ -186,53 +203,338 @@
    }
   },
   {
-   "id": "6c6bf9729b70",
-   "title": "OpenAI Voyager",
-   "url": "https://openai.com/index/voyager/",
+   "id": "3fc564507c07",
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
    "sources": [
-    "Hacker News",
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-21T13:58:01.000Z",
-   "hn": {
-    "id": "50990681",
-    "points": 640,
-    "comments": 423
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "dc72f6f5cde0",
-   "title": "Working on Servo and improving the web platform for everyone",
-   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-   "sources": [
-    "Hacker News",
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T09:47:28.000Z",
-   "hn": {
-    "id": "50988234",
-    "points": 449,
-    "comments": 158
-   },
-   "score": 96,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "161319e6b534",
-   "title": "GPT-Ada helps physicists make progress on decades-old problems",
-   "url": "https://openai.com/index/gpt-ada-physics",
-   "sources": [
-    "OpenAI",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-21T06:00:00.000Z",
-   "firstSeenAt": "2026-12-21T18:49:12.177Z",
+   "publishedAt": "2026-12-28T16:52:49.000Z",
    "hn": {
-    "id": "50990663",
-    "points": 361,
-    "comments": 170
-   }
+    "id": "51090336",
+    "points": 337,
+    "comments": 74
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "3afe6d22ea6d",
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T12:39:41.000Z",
+   "hn": {
+    "id": "51086663",
+    "points": 352,
+    "comments": 162
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "b5ded3646b57",
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T12:36:17.000Z",
+   "hn": {
+    "id": "51086611",
+    "points": 1385,
+    "comments": 438
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "92a15eaca05a",
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T11:09:37.000Z",
+   "hn": {
+    "id": "51085572",
+    "points": 345,
+    "comments": 98
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "8c631c8e7bd1",
+   "title": "I Give Up on Games",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T10:49:57.000Z",
+   "hn": {
+    "id": "51085372",
+    "points": 427,
+    "comments": 407
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "00b3e1b238e3",
+   "title": "U.S. has launched military strike on Cuba",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T09:09:05.000Z",
+   "hn": {
+    "id": "51084326",
+    "points": 872,
+    "comments": 35
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "174b930821be",
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T07:39:31.000Z",
+   "hn": {
+    "id": "51083354",
+    "points": 587,
+    "comments": 1590
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "d026d5f2b16f",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T07:38:47.000Z",
+   "hn": {
+    "id": "51083345",
+    "points": 1944,
+    "comments": 804
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "5885f4111c95",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T02:59:06.000Z",
+   "hn": {
+    "id": "51081074",
+    "points": 762,
+    "comments": 183
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "522784e822cb",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T02:37:09.000Z",
+   "hn": {
+    "id": "51080871",
+    "points": 326,
+    "comments": 105
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "5837efec41d7",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T02:32:15.000Z",
+   "hn": {
+    "id": "51080837",
+    "points": 2490,
+    "comments": 690
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "9622b49c6e40",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-28T00:56:44.000Z",
+   "hn": {
+    "id": "51080048",
+    "points": 729,
+    "comments": 352
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "594b78570a58",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T23:05:55.000Z",
+   "hn": {
+    "id": "51079241",
+    "points": 563,
+    "comments": 408
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "c17a49148f65",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T18:46:34.000Z",
+   "hn": {
+    "id": "51076855",
+    "points": 401,
+    "comments": 147
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "eb0e15b1f066",
+   "title": "He was one of the world’s most wanted men, so he bought a west African country",
+   "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-27T10:48:46.000Z",
+   "hn": {
+    "id": "51072509",
+    "points": 382,
+    "comments": 203
+   },
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "57dfde052218",
+   "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+   "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T11:08:43.931Z",
+   "score": 59,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "7ef0fda18596",
+   "title": "30 years on Linux, and where I'm going from there",
+   "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T05:02:39.349Z",
+   "score": 43,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "99ba3674da2d",
+   "title": "youre telling me a QR coded this?",
+   "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T13:42:12.820Z",
+   "score": 27,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "20b8d2ea5ff1",
+   "title": "Game of Trees moves into OpenBSD base, port removed",
+   "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T10:19:54.775Z",
+   "score": 32,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "1f714b4e0082",
+   "title": "40c3 lobste.rs meetup",
+   "url": "https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T15:55:34.990Z",
+   "score": 19,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "2eb995eadeb1",
+   "title": "What are you doing this week?",
+   "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T10:19:09.831Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "21c4d14e6093",
+   "title": "FM Radio Cartridge for Game Boy",
+   "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T06:20:18.423Z",
+   "score": 30,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "ca258285d4ec",
+   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+   "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T18:10:59.371Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "fa5bb7cd5707",
+   "title": "Spooky False Sharing at a Distance",
+   "url": "https://orlp.net/blog/spooky-false-sharing/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-27T17:05:54.825Z",
+   "score": 14,
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "b5298dc3fac0",
+   "title": "[$] File descriptors with strings attached",
+   "url": "https://lwn.net/Articles/1114754/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-28T16:15:06.000Z",
+   "firstSeenAt": "2026-12-28T19:56:15.601Z"
   },
   {
    "id": "e63f087357f1",
@@ -244,8 +546,8 @@
    "publishedAt": "2026-12-27T16:51:00.000Z",
    "hn": {
     "id": "51075712",
-    "points": 439,
-    "comments": 86
+    "points": 645,
+    "comments": 110
    },
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
@@ -259,8 +561,8 @@
    "publishedAt": "2026-12-27T15:02:38.000Z",
    "hn": {
     "id": "51074546",
-    "points": 949,
-    "comments": 438
+    "points": 1623,
+    "comments": 674
    },
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
@@ -274,8 +576,8 @@
    "publishedAt": "2026-12-27T13:45:12.000Z",
    "hn": {
     "id": "51073734",
-    "points": 317,
-    "comments": 60
+    "points": 424,
+    "comments": 89
    },
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
@@ -289,8 +591,8 @@
    "publishedAt": "2026-12-27T13:29:24.000Z",
    "hn": {
     "id": "51073598",
-    "points": 344,
-    "comments": 272
+    "points": 431,
+    "comments": 337
    },
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
@@ -304,8 +606,8 @@
    "publishedAt": "2026-12-27T12:48:39.000Z",
    "hn": {
     "id": "51073273",
-    "points": 362,
-    "comments": 374
+    "points": 434,
+    "comments": 456
    },
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
@@ -319,8 +621,8 @@
    "publishedAt": "2026-12-27T09:16:39.000Z",
    "hn": {
     "id": "51072023",
-    "points": 503,
-    "comments": 249
+    "points": 565,
+    "comments": 276
    },
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
@@ -332,7 +634,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T16:49:14.828Z",
-   "score": 16,
+   "score": 33,
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
   {
@@ -343,7 +645,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T16:16:47.637Z",
-   "score": 27,
+   "score": 52,
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
   {
@@ -354,7 +656,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T18:09:04.835Z",
-   "score": 15,
+   "score": 35,
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
   {
@@ -365,7 +667,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T21:14:02.320Z",
-   "score": 10,
+   "score": 35,
    "firstSeenAt": "2026-12-28T00:45:18.833Z"
   },
   {
@@ -436,7 +738,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T10:43:16.492Z",
-   "score": 24,
+   "score": 35,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -447,7 +749,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T13:49:48.789Z",
-   "score": 45,
+   "score": 50,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -458,7 +760,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-27T12:36:57.472Z",
-   "score": 20,
+   "score": 33,
    "firstSeenAt": "2026-12-27T15:59:17.892Z"
   },
   {
@@ -2965,280 +3267,6 @@
    ],
    "publishedAt": "2026-12-21T20:38:00.000Z",
    "firstSeenAt": "2026-12-22T02:35:42.958Z"
-  },
-  {
-   "id": "72623fe19413",
-   "title": "I hope Anthropic don’t bring an end to our luck",
-   "url": "https://simmsreeve.com/blog/lucky/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T14:47:45.000Z",
-   "hn": {
-    "id": "50991352",
-    "points": 915,
-    "comments": 475
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "27448f7f45e7",
-   "title": "Meta Spies on Muse Conversations",
-   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T12:23:01.000Z",
-   "hn": {
-    "id": "50989599",
-    "points": 501,
-    "comments": 178
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "61da5091a3f2",
-   "title": "Not a great way for paying back what you learned from others",
-   "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T09:32:34.000Z",
-   "hn": {
-    "id": "50988103",
-    "points": 1368,
-    "comments": 572
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "afd572105817",
-   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T01:58:31.000Z",
-   "hn": {
-    "id": "50984235",
-    "points": 342,
-    "comments": 223
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "eeec5d9c8556",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T01:30:52.000Z",
-   "hn": {
-    "id": "50984048",
-    "points": 568,
-    "comments": 134
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "708d1046f034",
-   "title": "Anthropic's developer backlash has officially broken a GitHub record",
-   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T00:50:08.000Z",
-   "hn": {
-    "id": "50983734",
-    "points": 583,
-    "comments": 281
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "eac6358bcb59",
-   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T00:41:17.000Z",
-   "hn": {
-    "id": "50983657",
-    "points": 603,
-    "comments": 219
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "35e85e644809",
-   "title": "Goodbye, Anthropic",
-   "url": "https://verne.sh/goodbye-anthropic/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T23:50:36.000Z",
-   "hn": {
-    "id": "50983207",
-    "points": 1771,
-    "comments": 909
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "1cdcc8fd3a4b",
-   "title": "Unexpected goal drift during use of an internal model",
-   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-20T23:00:07.000Z",
-   "hn": {
-    "id": "50982847",
-    "points": 580,
-    "comments": 618
-   },
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "a00534085ebd",
-   "title": "I want to write good documentation, how do I become a better technical writer?",
-   "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T10:44:11.821Z",
-   "score": 91,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "6c93c0b9960c",
-   "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-   "url": "https://words.filippo.io/yubikey-agent-pqc/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T01:56:05.121Z",
-   "score": 48,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "afe8d4033d92",
-   "title": "Guix deployed on Top-500 supercomputer Adastra",
-   "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T10:47:39.081Z",
-   "score": 53,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "4b16ff882915",
-   "title": "Pattern Matching for C++29",
-   "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T05:25:36.825Z",
-   "score": 21,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "f5b57f601e1c",
-   "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
-   "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T09:56:42.867Z",
-   "score": 23,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "4451089c4a7f",
-   "title": "How I made a custom game engine and released my first indie game",
-   "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T23:53:22.463Z",
-   "score": 20,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "bc8a75898d9a",
-   "title": "A 17 year old macOS bug",
-   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-20T17:59:44.304Z",
-   "score": 27,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "fd95a49a6410",
-   "title": "The Invisible Prison",
-   "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T04:19:21.997Z",
-   "score": 14,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "81992ab89843",
-   "title": "We're probably looking at the end of running \"stable versions\"",
-   "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-21T02:13:03.715Z",
-   "score": 32,
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "ab58cf1a1316",
-   "title": "Updating Claude’s constitution",
-   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-   "sources": [
-    "Anthropic"
-   ],
-   "publishedAt": "2026-12-21T00:00:00.000Z",
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "f63c4d8b71c5",
-   "title": "The next generation of game development",
-   "url": "https://openai.com/index/next-generation-game-development",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-21T05:44:00.000Z",
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "a9ce33fc0798",
-   "title": "[$] Some 7.4 kernel development statistics",
-   "url": "https://lwn.net/Articles/1114209/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-21T15:19:30.000Z",
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
-  },
-  {
-   "id": "1ad1d7163ec8",
-   "title": "Introducing global rate limiting",
-   "url": "https://blog.cloudflare.com/global-rate-limiting/",
-   "sources": [
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-21T14:00:00.000Z",
-   "firstSeenAt": "2026-12-21T18:49:12.177Z"
   }
  ]
 }
