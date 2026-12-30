@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:47:33.333Z",
+ "generatedAt": "2026-12-30T16:55:32.575Z",
  "items": [
   {
    "id": "8aff43deddca",
@@ -12,11 +12,28 @@
    "publishedAt": "2026-12-29T20:01:30.000Z",
    "hn": {
     "id": "51109070",
-    "points": 731,
-    "comments": 280
+    "points": 1318,
+    "comments": 584
    },
-   "score": 15,
+   "score": 44,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
+  },
+  {
+   "id": "cacf6fd1e1cf",
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "sources": [
+    "Lobsters",
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-29T15:20:08.359Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-30T01:47:33.333Z",
+   "hn": {
+    "id": "51105149",
+    "points": 376,
+    "comments": 253
+   }
   },
   {
    "id": "3222956589fe",
@@ -29,8 +46,8 @@
    "publishedAt": "2026-12-28T22:13:22.000Z",
    "hn": {
     "id": "51095312",
-    "points": 380,
-    "comments": 80
+    "points": 386,
+    "comments": 85
    },
    "score": 38,
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
@@ -46,11 +63,11 @@
    "publishedAt": "2026-12-29T14:16:35.000Z",
    "hn": {
     "id": "51104011",
-    "points": 1531,
-    "comments": 761
+    "points": 1726,
+    "comments": 859
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z",
-   "score": 18
+   "score": 27
   },
   {
    "id": "e462367be38a",
@@ -63,10 +80,10 @@
    "publishedAt": "2026-12-28T20:16:25.000Z",
    "hn": {
     "id": "51093501",
-    "points": 989,
-    "comments": 449
+    "points": 998,
+    "comments": 454
    },
-   "score": 148,
+   "score": 163,
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
   {
@@ -85,6 +102,18 @@
    },
    "score": 46,
    "firstSeenAt": "2026-12-28T19:56:15.601Z"
+  },
+  {
+   "id": "b5298dc3fac0",
+   "title": "[$] File descriptors with strings attached",
+   "url": "https://lwn.net/Articles/1114754/",
+   "sources": [
+    "LWN",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-28T16:15:06.000Z",
+   "firstSeenAt": "2026-12-28T19:56:15.601Z",
+   "score": 12
   },
   {
    "id": "9544241178be",
@@ -239,6 +268,270 @@
    }
   },
   {
+   "id": "5d15ba3af120",
+   "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T04:39:27.000Z",
+   "hn": {
+    "id": "51114459",
+    "points": 1090,
+    "comments": 478
+   },
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "1c432229f396",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-29T23:33:38.000Z",
+   "hn": {
+    "id": "51111927",
+    "points": 352,
+    "comments": 31
+   },
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "48fe7c8261a1",
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-29T22:09:08.000Z",
+   "hn": {
+    "id": "51110905",
+    "points": 651,
+    "comments": 460
+   },
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "81e160dd4034",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-29T20:50:58.000Z",
+   "hn": {
+    "id": "51109767",
+    "points": 733,
+    "comments": 490
+   },
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "afa079acf892",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-29T17:06:32.000Z",
+   "hn": {
+    "id": "51106581",
+    "points": 379,
+    "comments": 61
+   },
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "3c3a2a6cb5dc",
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-29T11:58:22.000Z",
+   "hn": {
+    "id": "51102377",
+    "points": 330,
+    "comments": 217
+   },
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "484ac36f9545",
+   "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+   "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T13:00:26.295Z",
+   "score": 41,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "f467265f8f4a",
+   "title": "Upgrading SSH keys",
+   "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T12:03:40.875Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "cf17c55451e1",
+   "title": "I'm Leaving GitHub, Personally",
+   "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T01:32:46.780Z",
+   "score": 30,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "a69f9aa24e2b",
+   "title": "The story of my reward check from Don Knuth",
+   "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T10:58:40.048Z",
+   "score": 20,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "7340904876aa",
+   "title": "Why I love Julia",
+   "url": "https://blog.ofdisorder.de/blogs/006.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T08:26:57.129Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "5f3bfd0ce70c",
+   "title": "String operations are evil (2025)",
+   "url": "https://boppreh.com/strings",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T03:20:37.234Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "bf0067a8e875",
+   "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T06:40:17.487Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "7b9242645923",
+   "title": "The Birth of 386BSD",
+   "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-29T20:24:40.504Z",
+   "score": 10,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "9905f7f1ec9b",
+   "title": "Modem Citizens: Unleashing Qualcomm's Hidden RF Capabilities",
+   "url": "https://media.ccc.de/v/40c3-3915-modem-citizens-unleashing-qualcomm-s-hidden-rf-capabilities",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-29T23:36:59.125Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "26fc2914e417",
+   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+   "url": "https://huggingface.co/papers/2612.43893",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-28T19:00:00.000Z",
+   "score": 32,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "4959001a79a5",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "https://huggingface.co/papers/2612.47147",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-28T19:00:00.000Z",
+   "score": 19,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "78ce597c98bb",
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "url": "https://huggingface.co/papers/2612.46746",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-28T19:00:00.000Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "95ec6a4068ab",
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "url": "https://huggingface.co/papers/2612.45943",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-28T19:00:00.000Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "79baf1ac9c9f",
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "url": "https://huggingface.co/papers/2612.32781",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-28T19:00:00.000Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "b8e7a23e2247",
+   "title": "[$] Paperless-ngx: a document-management system",
+   "url": "https://lwn.net/Articles/1107829/",
+   "sources": [
+    "LWN"
+   ],
+   "publishedAt": "2026-12-30T14:55:28.000Z",
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
+   "id": "ec69a2bf5050",
+   "title": "Creating your own luck in the tech industry with swyx",
+   "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "sources": [
+    "Pragmatic Engineer"
+   ],
+   "publishedAt": "2026-12-30T16:11:37.000Z",
+   "firstSeenAt": "2026-12-30T16:55:32.575Z"
+  },
+  {
    "id": "316265e313d8",
    "title": "Why Anthropic is a bad company",
    "url": "https://osano.ai/words/anthropic-is-evil",
@@ -248,8 +541,8 @@
    "publishedAt": "2026-12-29T18:35:08.000Z",
    "hn": {
     "id": "51107845",
-    "points": 629,
-    "comments": 280
+    "points": 755,
+    "comments": 352
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -263,8 +556,8 @@
    "publishedAt": "2026-12-29T16:56:17.000Z",
    "hn": {
     "id": "51106419",
-    "points": 587,
-    "comments": 239
+    "points": 851,
+    "comments": 394
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -278,8 +571,8 @@
    "publishedAt": "2026-12-29T15:45:09.000Z",
    "hn": {
     "id": "51105330",
-    "points": 448,
-    "comments": 115
+    "points": 578,
+    "comments": 147
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -293,8 +586,8 @@
    "publishedAt": "2026-12-29T14:34:50.000Z",
    "hn": {
     "id": "51104263",
-    "points": 362,
-    "comments": 116
+    "points": 460,
+    "comments": 3
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -308,8 +601,8 @@
    "publishedAt": "2026-12-29T10:54:19.000Z",
    "hn": {
     "id": "51101836",
-    "points": 325,
-    "comments": 69
+    "points": 347,
+    "comments": 78
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -323,20 +616,9 @@
    "publishedAt": "2026-12-28T19:28:44.000Z",
    "hn": {
     "id": "51092820",
-    "points": 301,
-    "comments": 260
+    "points": 308,
+    "comments": 268
    },
-   "firstSeenAt": "2026-12-30T01:47:33.333Z"
-  },
-  {
-   "id": "cacf6fd1e1cf",
-   "title": "The next wave of software innovation will come from removing layers",
-   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-29T15:20:08.359Z",
-   "score": 18,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -347,7 +629,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T17:00:23.473Z",
-   "score": 35,
+   "score": 64,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -358,7 +640,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T13:14:05.057Z",
-   "score": 19,
+   "score": 26,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -369,7 +651,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T17:08:16.547Z",
-   "score": 15,
+   "score": 26,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -380,7 +662,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T22:02:02.004Z",
-   "score": 12,
+   "score": 22,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -391,7 +673,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T16:55:25.729Z",
-   "score": 14,
+   "score": 25,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -456,8 +738,8 @@
    "publishedAt": "2026-12-29T14:26:54.000Z",
    "hn": {
     "id": "51104148",
-    "points": 901,
-    "comments": 401
+    "points": 994,
+    "comments": 438
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -471,8 +753,8 @@
    "publishedAt": "2026-12-29T11:37:46.000Z",
    "hn": {
     "id": "51102198",
-    "points": 693,
-    "comments": 392
+    "points": 716,
+    "comments": 419
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -486,8 +768,8 @@
    "publishedAt": "2026-12-29T11:12:53.000Z",
    "hn": {
     "id": "51101985",
-    "points": 626,
-    "comments": 247
+    "points": 657,
+    "comments": 261
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -501,8 +783,8 @@
    "publishedAt": "2026-12-29T04:13:21.000Z",
    "hn": {
     "id": "51098769",
-    "points": 459,
-    "comments": 234
+    "points": 470,
+    "comments": 238
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -516,8 +798,8 @@
    "publishedAt": "2026-12-29T01:30:04.000Z",
    "hn": {
     "id": "51097527",
-    "points": 697,
-    "comments": 237
+    "points": 717,
+    "comments": 246
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -531,8 +813,8 @@
    "publishedAt": "2026-12-29T01:18:53.000Z",
    "hn": {
     "id": "51097445",
-    "points": 1088,
-    "comments": 759
+    "points": 1108,
+    "comments": 774
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -546,8 +828,8 @@
    "publishedAt": "2026-12-29T01:13:50.000Z",
    "hn": {
     "id": "51097400",
-    "points": 337,
-    "comments": 129
+    "points": 344,
+    "comments": 131
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -589,7 +871,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T10:21:24.917Z",
-   "score": 66,
+   "score": 93,
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
   {
@@ -689,8 +971,8 @@
    "publishedAt": "2026-12-28T20:39:57.000Z",
    "hn": {
     "id": "51093899",
-    "points": 527,
-    "comments": 116
+    "points": 533,
+    "comments": 117
    },
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
@@ -704,8 +986,8 @@
    "publishedAt": "2026-12-28T20:36:56.000Z",
    "hn": {
     "id": "51093851",
-    "points": 1128,
-    "comments": 383
+    "points": 1145,
+    "comments": 392
    },
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
@@ -719,8 +1001,8 @@
    "publishedAt": "2026-12-28T20:36:07.000Z",
    "hn": {
     "id": "51093837",
-    "points": 2024,
-    "comments": 517
+    "points": 2055,
+    "comments": 522
    },
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
@@ -734,8 +1016,8 @@
    "publishedAt": "2026-12-28T19:51:59.000Z",
    "hn": {
     "id": "51093131",
-    "points": 871,
-    "comments": 414
+    "points": 893,
+    "comments": 424
    },
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
@@ -749,8 +1031,8 @@
    "publishedAt": "2026-12-28T19:39:32.000Z",
    "hn": {
     "id": "51092981",
-    "points": 591,
-    "comments": 231
+    "points": 597,
+    "comments": 232
    },
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
@@ -764,8 +1046,8 @@
    "publishedAt": "2026-12-28T17:00:54.000Z",
    "hn": {
     "id": "51090466",
-    "points": 648,
-    "comments": 187
+    "points": 655,
+    "comments": 192
    },
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
@@ -777,7 +1059,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-28T17:51:01.660Z",
-   "score": 68,
+   "score": 74,
    "firstSeenAt": "2026-12-29T03:31:05.434Z"
   },
   {
@@ -1135,16 +1417,6 @@
    ],
    "publishedAt": "2026-12-27T17:05:54.825Z",
    "score": 14,
-   "firstSeenAt": "2026-12-28T19:56:15.601Z"
-  },
-  {
-   "id": "b5298dc3fac0",
-   "title": "[$] File descriptors with strings attached",
-   "url": "https://lwn.net/Articles/1114754/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-28T16:15:06.000Z",
    "firstSeenAt": "2026-12-28T19:56:15.601Z"
   },
   {
@@ -2653,316 +2925,6 @@
    ],
    "publishedAt": "2026-12-23T20:11:04.000Z",
    "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "d42adcb803fc",
-   "title": "Undocumented Hacker News Features",
-   "url": "https://github.com/minimaxir/hacker-news-undocumented",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T13:18:34.000Z",
-   "hn": {
-    "id": "51022690",
-    "points": 602,
-    "comments": 171
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "accfebce9b94",
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "url": "https://news.ycombinator.com/item?id=51020354",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T08:57:45.000Z",
-   "hn": {
-    "id": "51020354",
-    "points": 533,
-    "comments": 438
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "1dbe473a8056",
-   "title": "Tell HN: Claude Is Stopping My Everything",
-   "url": "https://news.ycombinator.com/item?id=51019938",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T08:07:08.000Z",
-   "hn": {
-    "id": "51019938",
-    "points": 1630,
-    "comments": 736
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "e73662f8cc69",
-   "title": "Moonshot Kimi 3.2 Flash",
-   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T06:27:34.000Z",
-   "hn": {
-    "id": "51019176",
-    "points": 531,
-    "comments": 190
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "e3459f7714b3",
-   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-   "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T04:44:21.000Z",
-   "hn": {
-    "id": "51018472",
-    "points": 362,
-    "comments": 50
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "ca51326d986c",
-   "title": "Clint Eastwood has died",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T01:42:43.000Z",
-   "hn": {
-    "id": "51017091",
-    "points": 924,
-    "comments": 219
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "1f2a872a86ba",
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "url": "https://news.ycombinator.com/item?id=51016411",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T00:28:03.000Z",
-   "hn": {
-    "id": "51016411",
-    "points": 829,
-    "comments": 114
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "b25022c8760d",
-   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-   "url": "https://mistral.ai/pricing/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-22T22:02:33.000Z",
-   "hn": {
-    "id": "51014479",
-    "points": 412,
-    "comments": 128
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "bc5ac5f251f8",
-   "title": "Google got Gemini back to the frontier",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-22T19:47:35.000Z",
-   "hn": {
-    "id": "51012173",
-    "points": 486,
-    "comments": 255
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "7b480c91428f",
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "url": "https://news.ycombinator.com/item?id=51010557",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-22T18:00:00.000Z",
-   "hn": {
-    "id": "51010557",
-    "points": 353,
-    "comments": 186
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "d2600c5dfa98",
-   "title": "Ask HN: Best book you read in 2026?",
-   "url": "https://news.ycombinator.com/item?id=51008021",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-22T15:24:53.000Z",
-   "hn": {
-    "id": "51008021",
-    "points": 466,
-    "comments": 656
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "a1a229d1a96d",
-   "title": "New York governor vetoes threat to the open web",
-   "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-21T22:11:36.000Z",
-   "hn": {
-    "id": "50998293",
-    "points": 478,
-    "comments": 122
-   },
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "b1fad9106545",
-   "title": "Please just email me security reports",
-   "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T14:38:59.012Z",
-   "score": 170,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "866465beedc6",
-   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T05:52:57.897Z",
-   "score": 33,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "77dec5c236d4",
-   "title": "Fast ISO Week Date Algorithms",
-   "url": "https://www.benjoffe.com/fast-iso-week-date",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T03:05:40.539Z",
-   "score": 20,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "958b0888a4c4",
-   "title": "Jiggle physics in Excel",
-   "url": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-22T19:23:25.726Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "f975c316058a",
-   "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
-   "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-22T17:10:50.481Z",
-   "score": 16,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "f81a521d2e68",
-   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-   "url": "https://huggingface.co/papers/2612.36899",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "score": 92,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "e93ddcf0737b",
-   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-   "url": "https://huggingface.co/papers/2612.37744",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "score": 35,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "a1546460aa4a",
-   "title": "Looping Can Improve LLM Self-Assessment",
-   "url": "https://huggingface.co/papers/2612.36998",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "score": 35,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "0bce0caa71f5",
-   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-   "url": "https://huggingface.co/papers/2612.37602",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "score": 26,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "0267366d2ea1",
-   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-   "url": "https://huggingface.co/papers/2612.36271",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-21T19:00:00.000Z",
-   "score": 25,
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "15e44308b9b8",
-   "title": "[$] 25 years of iterables and iterators in Python",
-   "url": "https://lwn.net/Articles/1115141/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-23T14:38:37.000Z",
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
-  },
-  {
-   "id": "f825cde9755c",
-   "title": "The Pragmatic Engineer in 2026",
-   "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
-   "sources": [
-    "Pragmatic Engineer"
-   ],
-   "publishedAt": "2026-12-23T13:02:41.000Z",
-   "firstSeenAt": "2026-12-23T16:27:24.931Z"
   }
  ]
 }
