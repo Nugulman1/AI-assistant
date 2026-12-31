@@ -1,6 +1,23 @@
 {
- "generatedAt": "2026-12-31T01:32:24.179Z",
+ "generatedAt": "2026-12-31T17:04:48.545Z",
  "items": [
+  {
+   "id": "b3d738b4e099",
+   "title": "Cryptographic Algorithm Transitions",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T22:47:32.000Z",
+   "hn": {
+    "id": "51125724",
+    "points": 664,
+    "comments": 420
+   },
+   "score": 15,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
   {
    "id": "8aff43deddca",
    "title": "A 26-year-old glibc bug that gives you root without a password",
@@ -12,8 +29,8 @@
    "publishedAt": "2026-12-29T20:01:30.000Z",
    "hn": {
     "id": "51109070",
-    "points": 1397,
-    "comments": 632
+    "points": 1426,
+    "comments": 642
    },
    "score": 44,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
@@ -218,20 +235,308 @@
    }
   },
   {
-   "id": "11af01232ac1",
-   "title": "A sonnet for another machine",
-   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "id": "4ec137916908",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
    "sources": [
-    "Hacker News",
-    "OpenAI"
+    "Hacker News"
    ],
-   "publishedAt": "2026-12-23T00:00:00.000Z",
+   "publishedAt": "2026-12-31T15:01:25.000Z",
    "hn": {
-    "id": "51032133",
-    "points": 462,
-    "comments": 483
+    "id": "51133672",
+    "points": 536,
+    "comments": 212
    },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "1808b015ce3e",
+   "title": "4chan has now banned real pornography site-wide",
+   "url": "https://news.ycombinator.com/item?id=51131916",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T12:31:39.000Z",
+   "hn": {
+    "id": "51131916",
+    "points": 300,
+    "comments": 409
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "b261d60ae7cd",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T10:11:24.000Z",
+   "hn": {
+    "id": "51130763",
+    "points": 454,
+    "comments": 162
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "25f6a5942fc5",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T09:16:33.000Z",
+   "hn": {
+    "id": "51130327",
+    "points": 400,
+    "comments": 412
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "30ad3e9051d1",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T08:50:46.000Z",
+   "hn": {
+    "id": "51130170",
+    "points": 1078,
+    "comments": 392
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "f847ca2923b3",
+   "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+   "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T06:05:35.000Z",
+   "hn": {
+    "id": "51129195",
+    "points": 407,
+    "comments": 147
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "33f483510b3a",
+   "title": "Computer, Please",
+   "url": "https://computerplease.dev/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T01:19:32.000Z",
+   "hn": {
+    "id": "51127216",
+    "points": 304,
+    "comments": 101
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "e65bed38376c",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T01:14:32.000Z",
+   "hn": {
+    "id": "51127182",
+    "points": 580,
+    "comments": 145
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "0c281c74326e",
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T17:52:33.000Z",
+   "hn": {
+    "id": "51121758",
+    "points": 356,
+    "comments": 301
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "250f6ed88829",
+   "title": "Vegetables are now half as nutritious than 60 years ago?",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T16:38:42.000Z",
+   "hn": {
+    "id": "51120890",
+    "points": 451,
+    "comments": 222
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "8dde67482cfa",
+   "title": "I send HTML email, and you probably should, too",
+   "url": "https://roblillack.net/write-html-email",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T13:38:29.387Z",
+   "score": 15,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "9850b68c763e",
+   "title": "I just stole $960 from the lemmy.1095.me spambots",
+   "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T00:07:36.455Z",
+   "score": 91,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "d1da8a168b51",
+   "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+   "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T07:19:44.707Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "e466802c392d",
+   "title": "Lobsters Interview with Doug Moen",
+   "url": "https://alexalejandre.com/interviews/doug-moen/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T10:02:48.212Z",
+   "score": 17,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "d674c6ddb831",
+   "title": "How to install Anubis on SteamOS",
+   "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T23:09:34.485Z",
+   "score": 26,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "f2adfbbc3930",
+   "title": "permacomputing 101 (2025)",
+   "url": "https://100r.co/site/permacomputing_101.html",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T07:19:40.414Z",
+   "score": 21,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "010b8128aa4f",
+   "title": "Drawing 2D SDFs as if they were vector shapes",
+   "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T22:52:05.418Z",
+   "score": 13,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "499d0fcde744",
+   "title": "Where to find me",
+   "url": "https://fasterthanli.me/articles/where-to-find-me-2027",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T12:34:56.172Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "a7328be18e13",
+   "title": "What's under VLC's Santa Hat?",
+   "url": "https://priyavr.at/blog/vlc-santa-hat/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T01:31:20.893Z",
+   "score": 12,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "6bde4231d722",
+   "title": "Omni Agents' Last Exam",
+   "url": "https://huggingface.co/papers/2612.48994",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-29T19:00:00.000Z",
+   "score": 89,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "5b5d2259cbab",
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "url": "https://huggingface.co/papers/2612.47620",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-29T19:00:00.000Z",
+   "score": 67,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "bc28f0d12d73",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "url": "https://huggingface.co/papers/2612.48821",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-29T19:00:00.000Z",
+   "score": 47,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "6721465e5ec5",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "url": "https://huggingface.co/papers/2612.48633",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-29T19:00:00.000Z",
+   "score": 39,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "80aa29dd13a8",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "url": "https://huggingface.co/papers/2612.48479",
+   "sources": [
+    "HF Papers"
+   ],
+   "publishedAt": "2026-12-29T19:00:00.000Z",
+   "score": 23,
+   "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
    "id": "0b0c51291f08",
@@ -243,8 +548,8 @@
    "publishedAt": "2026-12-30T20:12:23.000Z",
    "hn": {
     "id": "51123718",
-    "points": 314,
-    "comments": 123
+    "points": 462,
+    "comments": 196
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -258,8 +563,8 @@
    "publishedAt": "2026-12-30T18:09:34.000Z",
    "hn": {
     "id": "51121955",
-    "points": 451,
-    "comments": 383
+    "points": 549,
+    "comments": 437
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -273,8 +578,8 @@
    "publishedAt": "2026-12-30T17:21:28.000Z",
    "hn": {
     "id": "51121362",
-    "points": 309,
-    "comments": 186
+    "points": 500,
+    "comments": 298
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -288,8 +593,8 @@
    "publishedAt": "2026-12-30T16:50:14.000Z",
    "hn": {
     "id": "51120999",
-    "points": 906,
-    "comments": 449
+    "points": 1253,
+    "comments": 572
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -303,8 +608,8 @@
    "publishedAt": "2026-12-30T16:38:29.000Z",
    "hn": {
     "id": "51120884",
-    "points": 730,
-    "comments": 162
+    "points": 1104,
+    "comments": 234
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -318,8 +623,8 @@
    "publishedAt": "2026-12-30T16:34:35.000Z",
    "hn": {
     "id": "51120843",
-    "points": 392,
-    "comments": 128
+    "points": 673,
+    "comments": 185
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -333,8 +638,8 @@
    "publishedAt": "2026-12-30T14:15:09.000Z",
    "hn": {
     "id": "51119124",
-    "points": 526,
-    "comments": 278
+    "points": 587,
+    "comments": 304
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -348,8 +653,8 @@
    "publishedAt": "2026-12-30T10:37:45.000Z",
    "hn": {
     "id": "51117176",
-    "points": 369,
-    "comments": 224
+    "points": 390,
+    "comments": 236
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -363,8 +668,8 @@
    "publishedAt": "2026-12-30T06:35:19.000Z",
    "hn": {
     "id": "51115249",
-    "points": 315,
-    "comments": 97
+    "points": 325,
+    "comments": 100
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -389,8 +694,8 @@
    "publishedAt": "2026-12-30T04:39:27.000Z",
    "hn": {
     "id": "51114459",
-    "points": 1364,
-    "comments": 580
+    "points": 1413,
+    "comments": 604
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -404,7 +709,7 @@
    "publishedAt": "2026-12-29T23:33:38.000Z",
    "hn": {
     "id": "51111927",
-    "points": 376,
+    "points": 381,
     "comments": 32
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
@@ -419,8 +724,8 @@
    "publishedAt": "2026-12-29T22:09:08.000Z",
    "hn": {
     "id": "51110905",
-    "points": 677,
-    "comments": 484
+    "points": 688,
+    "comments": 498
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -434,8 +739,8 @@
    "publishedAt": "2026-12-29T20:50:58.000Z",
    "hn": {
     "id": "51109767",
-    "points": 820,
-    "comments": 535
+    "points": 850,
+    "comments": 547
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -449,7 +754,7 @@
    "publishedAt": "2026-12-29T17:06:32.000Z",
    "hn": {
     "id": "51106581",
-    "points": 395,
+    "points": 400,
     "comments": 67
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
@@ -477,7 +782,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T13:00:26.295Z",
-   "score": 85,
+   "score": 98,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -488,7 +793,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T12:03:40.875Z",
-   "score": 30,
+   "score": 37,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -510,7 +815,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T10:58:40.048Z",
-   "score": 42,
+   "score": 55,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -521,7 +826,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T08:26:57.129Z",
-   "score": 25,
+   "score": 31,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -653,8 +958,8 @@
    "publishedAt": "2026-12-29T18:35:08.000Z",
    "hn": {
     "id": "51107845",
-    "points": 776,
-    "comments": 362
+    "points": 788,
+    "comments": 368
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -2527,319 +2832,6 @@
    "publishedAt": "2026-12-24T13:05:37.274Z",
    "score": 10,
    "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "c0a3720a89ed",
-   "title": "Meta Glasses Banned in the Netherlands",
-   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T11:45:46.000Z",
-   "hn": {
-    "id": "51036267",
-    "points": 581,
-    "comments": 4
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "7e080304ea3d",
-   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T11:35:41.000Z",
-   "hn": {
-    "id": "51036197",
-    "points": 1208,
-    "comments": 6
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "d259095bd86a",
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T11:33:09.000Z",
-   "hn": {
-    "id": "51036170",
-    "points": 1270,
-    "comments": 748
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "99e5b6940ba1",
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "url": "https://www.fermionresearch.com/research/neutrino-2/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T06:01:58.000Z",
-   "hn": {
-    "id": "51033885",
-    "points": 745,
-    "comments": 350
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "73a1428e1633",
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T23:53:32.000Z",
-   "hn": {
-    "id": "51030873",
-    "points": 657,
-    "comments": 286
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "6c91f7592eaf",
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "url": "https://devin.ai/blog/neon-vs-opus",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T23:51:07.000Z",
-   "hn": {
-    "id": "51030851",
-    "points": 552,
-    "comments": 202
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "b25b0c7bdc80",
-   "title": "Ask HN: Books where one page holds what took you years to learn?",
-   "url": "https://news.ycombinator.com/item?id=51028704",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T20:49:18.000Z",
-   "hn": {
-    "id": "51028704",
-    "points": 416,
-    "comments": 394
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "e1a3f745aceb",
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T16:29:20.000Z",
-   "hn": {
-    "id": "51025260",
-    "points": 423,
-    "comments": 152
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "caf11fb46704",
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "url": "https://github.com/erfanzar/inferrex",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T13:43:24.000Z",
-   "hn": {
-    "id": "51022963",
-    "points": 333,
-    "comments": 108
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "8593d6d7ccea",
-   "title": "The bitter lesson is still upon us",
-   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T02:59:09.000Z",
-   "hn": {
-    "id": "51017768",
-    "points": 305,
-    "comments": 185
-   },
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "5e22eef442c2",
-   "title": "Futhark 1.0 released",
-   "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T11:49:05.130Z",
-   "score": 86,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "9a38f5947425",
-   "title": "Gram 3.8.0 released",
-   "url": "https://gram-editor.com/posts/release-3.8.0/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T13:23:53.359Z",
-   "score": 69,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "9647fb78edb3",
-   "title": "Announcing Rust 1.101.0",
-   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T15:13:31.758Z",
-   "score": 62,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "248827a19488",
-   "title": "Hundreds of papers include randomly generated data (follow-up)",
-   "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T05:58:33.983Z",
-   "score": 36,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "3561558317fa",
-   "title": "mGBA 0.11.0",
-   "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T13:03:34.357Z",
-   "score": 51,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "d34f31a8c0f1",
-   "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-   "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T08:18:22.371Z",
-   "score": 32,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "85402616a244",
-   "title": "If You Give a Module a Subtype",
-   "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T01:50:45.679Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "782bd294b79f",
-   "title": "Idno 2.0: A community platform for the modern open web",
-   "url": "https://werd.io/introducing-idno-2-0/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T02:10:27.971Z",
-   "score": 11,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "bafb9f67477b",
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "url": "https://huggingface.co/papers/2612.39766",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-22T19:00:00.000Z",
-   "score": 129,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "354f1418ab76",
-   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-   "url": "https://huggingface.co/papers/2612.39625",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-22T19:00:00.000Z",
-   "score": 51,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "e8a10b4eeaa1",
-   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-   "url": "https://huggingface.co/papers/2612.38306",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-22T19:00:00.000Z",
-   "score": 30,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "62e1938a51d8",
-   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-   "url": "https://huggingface.co/papers/2612.39200",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-22T19:00:00.000Z",
-   "score": 22,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "92a6fdbf6f67",
-   "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-   "url": "https://huggingface.co/papers/2612.38455",
-   "sources": [
-    "HF Papers"
-   ],
-   "publishedAt": "2026-12-22T19:00:00.000Z",
-   "score": 19,
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "dacad5ffa76b",
-   "title": "[$] The beginning of the 7.5 merge window",
-   "url": "https://lwn.net/Articles/1115624/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-24T14:26:02.000Z",
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "899287fd8f97",
-   "title": "[$] LWN.net Weekly Edition for December 24, 2026",
-   "url": "https://lwn.net/Articles/1114481/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-24T02:04:13.000Z",
-   "firstSeenAt": "2026-12-24T16:18:51.900Z"
   }
  ]
 }
