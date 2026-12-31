@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:55:32.575Z",
+ "generatedAt": "2026-12-31T01:32:24.179Z",
  "items": [
   {
    "id": "8aff43deddca",
@@ -12,8 +12,8 @@
    "publishedAt": "2026-12-29T20:01:30.000Z",
    "hn": {
     "id": "51109070",
-    "points": 1318,
-    "comments": 584
+    "points": 1397,
+    "comments": 632
    },
    "score": 44,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
@@ -27,12 +27,12 @@
     "Hacker News"
    ],
    "publishedAt": "2026-12-29T15:20:08.359Z",
-   "score": 26,
+   "score": 28,
    "firstSeenAt": "2026-12-30T01:47:33.333Z",
    "hn": {
     "id": "51105149",
-    "points": 376,
-    "comments": 253
+    "points": 413,
+    "comments": 278
    }
   },
   {
@@ -63,8 +63,8 @@
    "publishedAt": "2026-12-29T14:16:35.000Z",
    "hn": {
     "id": "51104011",
-    "points": 1726,
-    "comments": 859
+    "points": 1759,
+    "comments": 871
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z",
    "score": 27
@@ -113,7 +113,7 @@
    ],
    "publishedAt": "2026-12-28T16:15:06.000Z",
    "firstSeenAt": "2026-12-28T19:56:15.601Z",
-   "score": 12
+   "score": 16
   },
   {
    "id": "9544241178be",
@@ -234,38 +234,150 @@
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
   },
   {
-   "id": "5bd99d32468b",
-   "title": "Shellvetica",
-   "url": "https://eieio.games/shellvetica/",
+   "id": "0b0c51291f08",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
    "sources": [
-    "Hacker News",
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T17:13:48.000Z",
-   "hn": {
-    "id": "51025885",
-    "points": 1426,
-    "comments": 168
-   },
-   "score": 122,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "c6aedf67deb0",
-   "title": "Paged Out! Issue #10",
-   "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-23T19:59:45.412Z",
-   "score": 40,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z",
+   "publishedAt": "2026-12-30T20:12:23.000Z",
    "hn": {
-    "id": "51028780",
-    "points": 333,
-    "comments": 29
-   }
+    "id": "51123718",
+    "points": 314,
+    "comments": 123
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "e8489d1ec8db",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T18:09:34.000Z",
+   "hn": {
+    "id": "51121955",
+    "points": 451,
+    "comments": 383
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "df0751f97066",
+   "title": "Down the USB-C rabbit hole",
+   "url": "https://chuck.is/usb-c/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T17:21:28.000Z",
+   "hn": {
+    "id": "51121362",
+    "points": 309,
+    "comments": 186
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "b612e2aaf432",
+   "title": "Ladybird is now available for Windows",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T16:50:14.000Z",
+   "hn": {
+    "id": "51120999",
+    "points": 906,
+    "comments": 449
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "0b300c489c09",
+   "title": "How LLMs work, an intuitive and visual guide",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T16:38:29.000Z",
+   "hn": {
+    "id": "51120884",
+    "points": 730,
+    "comments": 162
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "6396aec831b3",
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T16:34:35.000Z",
+   "hn": {
+    "id": "51120843",
+    "points": 392,
+    "comments": 128
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "4507f02488c9",
+   "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+   "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T14:15:09.000Z",
+   "hn": {
+    "id": "51119124",
+    "points": 526,
+    "comments": 278
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "7b68585d969e",
+   "title": "A list of websites that are closed for the holidays",
+   "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T10:37:45.000Z",
+   "hn": {
+    "id": "51117176",
+    "points": 369,
+    "comments": 224
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "575dae7545d7",
+   "title": "Beating Neural Nets with Code",
+   "url": "https://trinkle23897.github.io/beating-neural-nets/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-30T06:35:19.000Z",
+   "hn": {
+    "id": "51115249",
+    "points": 315,
+    "comments": 97
+   },
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
+  },
+  {
+   "id": "881f5fe17402",
+   "title": "London meetup - 24th Jan 2027",
+   "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-30T14:19:12.039Z",
+   "score": 11,
+   "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
   {
    "id": "5d15ba3af120",
@@ -277,8 +389,8 @@
    "publishedAt": "2026-12-30T04:39:27.000Z",
    "hn": {
     "id": "51114459",
-    "points": 1090,
-    "comments": 478
+    "points": 1364,
+    "comments": 580
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -292,8 +404,8 @@
    "publishedAt": "2026-12-29T23:33:38.000Z",
    "hn": {
     "id": "51111927",
-    "points": 352,
-    "comments": 31
+    "points": 376,
+    "comments": 32
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -307,8 +419,8 @@
    "publishedAt": "2026-12-29T22:09:08.000Z",
    "hn": {
     "id": "51110905",
-    "points": 651,
-    "comments": 460
+    "points": 677,
+    "comments": 484
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -322,8 +434,8 @@
    "publishedAt": "2026-12-29T20:50:58.000Z",
    "hn": {
     "id": "51109767",
-    "points": 733,
-    "comments": 490
+    "points": 820,
+    "comments": 535
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -337,8 +449,8 @@
    "publishedAt": "2026-12-29T17:06:32.000Z",
    "hn": {
     "id": "51106581",
-    "points": 379,
-    "comments": 61
+    "points": 395,
+    "comments": 67
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -352,8 +464,8 @@
    "publishedAt": "2026-12-29T11:58:22.000Z",
    "hn": {
     "id": "51102377",
-    "points": 330,
-    "comments": 217
+    "points": 334,
+    "comments": 218
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -365,7 +477,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T13:00:26.295Z",
-   "score": 41,
+   "score": 85,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -376,7 +488,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T12:03:40.875Z",
-   "score": 15,
+   "score": 30,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -387,7 +499,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T01:32:46.780Z",
-   "score": 30,
+   "score": 36,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -398,7 +510,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T10:58:40.048Z",
-   "score": 20,
+   "score": 42,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -409,7 +521,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T08:26:57.129Z",
-   "score": 17,
+   "score": 25,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -420,7 +532,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T03:20:37.234Z",
-   "score": 21,
+   "score": 35,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -431,7 +543,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T06:40:17.487Z",
-   "score": 12,
+   "score": 21,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -541,8 +653,8 @@
    "publishedAt": "2026-12-29T18:35:08.000Z",
    "hn": {
     "id": "51107845",
-    "points": 755,
-    "comments": 352
+    "points": 776,
+    "comments": 362
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -556,8 +668,8 @@
    "publishedAt": "2026-12-29T16:56:17.000Z",
    "hn": {
     "id": "51106419",
-    "points": 851,
-    "comments": 394
+    "points": 894,
+    "comments": 419
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -571,8 +683,8 @@
    "publishedAt": "2026-12-29T15:45:09.000Z",
    "hn": {
     "id": "51105330",
-    "points": 578,
-    "comments": 147
+    "points": 595,
+    "comments": 159
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -586,7 +698,7 @@
    "publishedAt": "2026-12-29T14:34:50.000Z",
    "hn": {
     "id": "51104263",
-    "points": 460,
+    "points": 461,
     "comments": 3
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
@@ -601,8 +713,8 @@
    "publishedAt": "2026-12-29T10:54:19.000Z",
    "hn": {
     "id": "51101836",
-    "points": 347,
-    "comments": 78
+    "points": 352,
+    "comments": 82
    },
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
@@ -629,7 +741,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T17:00:23.473Z",
-   "score": 64,
+   "score": 68,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -662,7 +774,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T22:02:02.004Z",
-   "score": 22,
+   "score": 26,
    "firstSeenAt": "2026-12-30T01:47:33.333Z"
   },
   {
@@ -738,8 +850,8 @@
    "publishedAt": "2026-12-29T14:26:54.000Z",
    "hn": {
     "id": "51104148",
-    "points": 994,
-    "comments": 438
+    "points": 1025,
+    "comments": 448
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -753,8 +865,8 @@
    "publishedAt": "2026-12-29T11:37:46.000Z",
    "hn": {
     "id": "51102198",
-    "points": 716,
-    "comments": 419
+    "points": 721,
+    "comments": 423
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -768,8 +880,8 @@
    "publishedAt": "2026-12-29T11:12:53.000Z",
    "hn": {
     "id": "51101985",
-    "points": 657,
-    "comments": 261
+    "points": 661,
+    "comments": 265
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -783,8 +895,8 @@
    "publishedAt": "2026-12-29T04:13:21.000Z",
    "hn": {
     "id": "51098769",
-    "points": 470,
-    "comments": 238
+    "points": 474,
+    "comments": 243
    },
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
@@ -871,7 +983,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-29T10:21:24.917Z",
-   "score": 93,
+   "score": 102,
    "firstSeenAt": "2026-12-29T17:04:45.112Z"
   },
   {
@@ -2728,203 +2840,6 @@
    ],
    "publishedAt": "2026-12-24T02:04:13.000Z",
    "firstSeenAt": "2026-12-24T16:18:51.900Z"
-  },
-  {
-   "id": "a2b4d40c2b16",
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "url": "https://news.ycombinator.com/item?id=51027707",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T19:26:21.000Z",
-   "hn": {
-    "id": "51027707",
-    "points": 570,
-    "comments": 231
-   },
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "dece009a35fa",
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T17:46:50.000Z",
-   "hn": {
-    "id": "51026332",
-    "points": 489,
-    "comments": 241
-   },
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "8d83c6f157ba",
-   "title": "GLM-5.4 Weights Released",
-   "url": "https://huggingface.co/zai-org/GLM-5.4",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T14:42:01.000Z",
-   "hn": {
-    "id": "51023701",
-    "points": 345,
-    "comments": 69
-   },
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "4f9090b57bd9",
-   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-   "url": "https://yle.fi/a/74-20263893",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T14:00:19.000Z",
-   "hn": {
-    "id": "51023153",
-    "points": 347,
-    "comments": 407
-   },
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "838522de5eff",
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T13:19:20.000Z",
-   "hn": {
-    "id": "51022703",
-    "points": 593,
-    "comments": 187
-   },
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "7b84f4fb2018",
-   "title": "Baldur's Gate II",
-   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T07:10:24.000Z",
-   "hn": {
-    "id": "51019482",
-    "points": 374,
-    "comments": 183
-   },
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "e2f4c2f7ddb3",
-   "title": "What the hell happened to SkyMall's IP addresses?",
-   "url": "https://quin.fyi/posts/skymall.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T17:31:31.250Z",
-   "score": 84,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "c045a8a349c5",
-   "title": "Radicle 1.11.0",
-   "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T18:58:47.715Z",
-   "score": 49,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "915eb601cd4b",
-   "title": "Migrating off Gmail in 14 easy steps",
-   "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T21:12:05.737Z",
-   "score": 61,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "0afa40e2197c",
-   "title": "Predictive store forwarding on Zen 3",
-   "url": "https://hexrat.cc/pages/blog/2026_12_23",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T14:20:08.598Z",
-   "score": 28,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "90fcee43f94c",
-   "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
-   "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T05:12:05.906Z",
-   "score": 14,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "e2d07242e3dd",
-   "title": "Executable PNGs for bare-metal Piet programs",
-   "url": "https://goliath32.com/blog/piet.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T03:02:59.752Z",
-   "score": 14,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "758298aff491",
-   "title": "Bloom: a (wip) design language for agentic development",
-   "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-23T05:29:27.125Z",
-   "score": 12,
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "47c8b3394061",
-   "title": "Animating worlds",
-   "url": "https://openai.com/index/animating-worlds",
-   "sources": [
-    "OpenAI"
-   ],
-   "publishedAt": "2026-12-23T00:00:00.000Z",
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "c6832c3c1c01",
-   "title": "[$] LWN's 2026 retrospective",
-   "url": "https://lwn.net/Articles/1113188/",
-   "sources": [
-    "LWN"
-   ],
-   "publishedAt": "2026-12-23T17:30:02.000Z",
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
-  },
-  {
-   "id": "004b0485ead9",
-   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-   "sources": [
-    "Cloudflare"
-   ],
-   "publishedAt": "2026-12-23T20:11:04.000Z",
-   "firstSeenAt": "2026-12-24T01:14:49.314Z"
   }
  ]
 }
