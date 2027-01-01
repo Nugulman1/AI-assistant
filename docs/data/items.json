@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:04:48.545Z",
+ "generatedAt": "2027-01-01T01:49:11.408Z",
  "items": [
   {
    "id": "b3d738b4e099",
@@ -12,11 +12,28 @@
    "publishedAt": "2026-12-30T22:47:32.000Z",
    "hn": {
     "id": "51125724",
-    "points": 664,
-    "comments": 420
+    "points": 696,
+    "comments": 438
    },
-   "score": 15,
+   "score": 17,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
+  },
+  {
+   "id": "4ec137916908",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "sources": [
+    "Hacker News",
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T15:01:25.000Z",
+   "hn": {
+    "id": "51133672",
+    "points": 1312,
+    "comments": 467
+   },
+   "firstSeenAt": "2026-12-31T17:04:48.545Z",
+   "score": 16
   },
   {
    "id": "8aff43deddca",
@@ -218,36 +235,174 @@
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
   },
   {
-   "id": "ed71a8a4f38b",
-   "title": "backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "id": "ba74a8e8f408",
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "url": "https://twitter.com/thdxr/status/2138493207973376212",
    "sources": [
-    "Lobsters",
     "Hacker News"
    ],
-   "publishedAt": "2026-12-24T19:48:05.000Z",
-   "score": 177,
-   "firstSeenAt": "2026-12-25T01:08:58.728Z",
+   "publishedAt": "2026-12-31T21:12:35.000Z",
    "hn": {
-    "id": "51041924",
-    "points": 723,
-    "comments": 291
-   }
+    "id": "51138850",
+    "points": 337,
+    "comments": 129
+   },
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
-   "id": "4ec137916908",
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "id": "bf63ea3e0bc6",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
    "sources": [
     "Hacker News"
    ],
-   "publishedAt": "2026-12-31T15:01:25.000Z",
+   "publishedAt": "2026-12-31T20:43:39.000Z",
    "hn": {
-    "id": "51133672",
-    "points": 536,
-    "comments": 212
+    "id": "51138528",
+    "points": 690,
+    "comments": 490
    },
-   "firstSeenAt": "2026-12-31T17:04:48.545Z"
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "d4ba8511066d",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T19:00:34.000Z",
+   "hn": {
+    "id": "51137223",
+    "points": 306,
+    "comments": 173
+   },
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "90f724a692a3",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T18:35:42.000Z",
+   "hn": {
+    "id": "51136885",
+    "points": 571,
+    "comments": 140
+   },
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "e9123203131f",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "url": "https://awfulaitools.com/blog",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T17:22:05.000Z",
+   "hn": {
+    "id": "51135759",
+    "points": 435,
+    "comments": 216
+   },
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "7d747892f22d",
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T14:48:13.000Z",
+   "hn": {
+    "id": "51133483",
+    "points": 408,
+    "comments": 273
+   },
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "3359edddece3",
+   "title": "Performance Prompts",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2026-12-31T12:15:39.000Z",
+   "hn": {
+    "id": "51131787",
+    "points": 310,
+    "comments": 55
+   },
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "bcecdb603786",
+   "title": "Sysadmins: Just use RSA-4096 and stop caring",
+   "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T16:04:45.632Z",
+   "score": 27,
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "5edd6562c4af",
+   "title": "The Mac I Want is Linux",
+   "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T22:35:04.681Z",
+   "score": 18,
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "ede25ddc6400",
+   "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+   "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T16:48:41.905Z",
+   "score": 25,
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "e2eeb1e8746f",
+   "title": "Building a tiny proof checker",
+   "url": "https://bernsteinbear.com/blog/tiny-proof/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T17:51:55.083Z",
+   "score": 28,
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "84bd6aec3151",
+   "title": "Maybe We're All A Bit Liable?",
+   "url": "https://leejo.github.io/2026/12/31/liability/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T14:24:59.465Z",
+   "score": 25,
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
+  },
+  {
+   "id": "8b75178096b7",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "sources": [
+    "Simon Willison"
+   ],
+   "publishedAt": "2026-12-31T23:33:36.000Z",
+   "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
    "id": "1808b015ce3e",
@@ -259,8 +414,8 @@
    "publishedAt": "2026-12-31T12:31:39.000Z",
    "hn": {
     "id": "51131916",
-    "points": 300,
-    "comments": 409
+    "points": 447,
+    "comments": 715
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -274,8 +429,8 @@
    "publishedAt": "2026-12-31T10:11:24.000Z",
    "hn": {
     "id": "51130763",
-    "points": 454,
-    "comments": 162
+    "points": 722,
+    "comments": 249
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -289,8 +444,8 @@
    "publishedAt": "2026-12-31T09:16:33.000Z",
    "hn": {
     "id": "51130327",
-    "points": 400,
-    "comments": 412
+    "points": 494,
+    "comments": 509
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -304,8 +459,8 @@
    "publishedAt": "2026-12-31T08:50:46.000Z",
    "hn": {
     "id": "51130170",
-    "points": 1078,
-    "comments": 392
+    "points": 1342,
+    "comments": 2
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -319,8 +474,8 @@
    "publishedAt": "2026-12-31T06:05:35.000Z",
    "hn": {
     "id": "51129195",
-    "points": 407,
-    "comments": 147
+    "points": 439,
+    "comments": 161
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -334,8 +489,8 @@
    "publishedAt": "2026-12-31T01:19:32.000Z",
    "hn": {
     "id": "51127216",
-    "points": 304,
-    "comments": 101
+    "points": 331,
+    "comments": 111
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -349,8 +504,8 @@
    "publishedAt": "2026-12-31T01:14:32.000Z",
    "hn": {
     "id": "51127182",
-    "points": 580,
-    "comments": 145
+    "points": 601,
+    "comments": 160
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -364,8 +519,8 @@
    "publishedAt": "2026-12-30T17:52:33.000Z",
    "hn": {
     "id": "51121758",
-    "points": 356,
-    "comments": 301
+    "points": 364,
+    "comments": 317
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -379,8 +534,8 @@
    "publishedAt": "2026-12-30T16:38:42.000Z",
    "hn": {
     "id": "51120890",
-    "points": 451,
-    "comments": 222
+    "points": 471,
+    "comments": 242
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -392,7 +547,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T13:38:29.387Z",
-   "score": 15,
+   "score": 37,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -403,7 +558,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T00:07:36.455Z",
-   "score": 91,
+   "score": 102,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -414,7 +569,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T07:19:44.707Z",
-   "score": 26,
+   "score": 46,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -425,7 +580,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T10:02:48.212Z",
-   "score": 17,
+   "score": 23,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -436,7 +591,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T23:09:34.485Z",
-   "score": 26,
+   "score": 27,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -447,7 +602,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T07:19:40.414Z",
-   "score": 21,
+   "score": 35,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -458,7 +613,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T22:52:05.418Z",
-   "score": 13,
+   "score": 16,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -469,7 +624,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T12:34:56.172Z",
-   "score": 11,
+   "score": 16,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -548,8 +703,8 @@
    "publishedAt": "2026-12-30T20:12:23.000Z",
    "hn": {
     "id": "51123718",
-    "points": 462,
-    "comments": 196
+    "points": 475,
+    "comments": 207
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -563,8 +718,8 @@
    "publishedAt": "2026-12-30T18:09:34.000Z",
    "hn": {
     "id": "51121955",
-    "points": 549,
-    "comments": 437
+    "points": 559,
+    "comments": 444
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -578,8 +733,8 @@
    "publishedAt": "2026-12-30T17:21:28.000Z",
    "hn": {
     "id": "51121362",
-    "points": 500,
-    "comments": 298
+    "points": 508,
+    "comments": 313
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -593,8 +748,8 @@
    "publishedAt": "2026-12-30T16:50:14.000Z",
    "hn": {
     "id": "51120999",
-    "points": 1253,
-    "comments": 572
+    "points": 1264,
+    "comments": 593
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -608,8 +763,8 @@
    "publishedAt": "2026-12-30T16:38:29.000Z",
    "hn": {
     "id": "51120884",
-    "points": 1104,
-    "comments": 234
+    "points": 1126,
+    "comments": 238
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -623,8 +778,8 @@
    "publishedAt": "2026-12-30T16:34:35.000Z",
    "hn": {
     "id": "51120843",
-    "points": 673,
-    "comments": 185
+    "points": 700,
+    "comments": 187
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -638,8 +793,8 @@
    "publishedAt": "2026-12-30T14:15:09.000Z",
    "hn": {
     "id": "51119124",
-    "points": 587,
-    "comments": 304
+    "points": 609,
+    "comments": 305
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
   },
@@ -668,7 +823,7 @@
    "publishedAt": "2026-12-30T06:35:19.000Z",
    "hn": {
     "id": "51115249",
-    "points": 325,
+    "points": 327,
     "comments": 100
    },
    "firstSeenAt": "2026-12-31T01:32:24.179Z"
@@ -694,8 +849,8 @@
    "publishedAt": "2026-12-30T04:39:27.000Z",
    "hn": {
     "id": "51114459",
-    "points": 1413,
-    "comments": 604
+    "points": 1426,
+    "comments": 606
    },
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
@@ -782,7 +937,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-30T13:00:26.295Z",
-   "score": 98,
+   "score": 100,
    "firstSeenAt": "2026-12-30T16:55:32.575Z"
   },
   {
@@ -2720,118 +2875,6 @@
    "publishedAt": "2026-12-23T19:00:00.000Z",
    "score": 22,
    "firstSeenAt": "2026-12-25T16:25:28.377Z"
-  },
-  {
-   "id": "b37816112f40",
-   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-   "url": "https://github.com/openai/codex/issues/70477",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T20:02:13.000Z",
-   "hn": {
-    "id": "51042083",
-    "points": 525,
-    "comments": 231
-   },
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "9385db998b2e",
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T15:58:26.000Z",
-   "hn": {
-    "id": "51039205",
-    "points": 1638,
-    "comments": 473
-   },
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "c239d2e73714",
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T15:42:51.000Z",
-   "hn": {
-    "id": "51039008",
-    "points": 554,
-    "comments": 243
-   },
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "136f15c289a8",
-   "title": "OpenAI has banned composing music in Codex",
-   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T12:47:51.000Z",
-   "hn": {
-    "id": "51036911",
-    "points": 354,
-    "comments": 222
-   },
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "1701629c505b",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-24T11:23:22.000Z",
-   "hn": {
-    "id": "51036098",
-    "points": 980,
-    "comments": 1133
-   },
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "026de195031c",
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-23T19:17:45.000Z",
-   "hn": {
-    "id": "51027595",
-    "points": 1814,
-    "comments": 637
-   },
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "3645bcad065d",
-   "title": "Happy Holidays to you and all of your folks",
-   "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T15:44:49.332Z",
-   "score": 214,
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
-  },
-  {
-   "id": "8868b47bc081",
-   "title": "Rendering HTML with SXML and GNU Guile (2015)",
-   "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T13:05:37.274Z",
-   "score": 10,
-   "firstSeenAt": "2026-12-25T01:08:58.728Z"
   }
  ]
 }
