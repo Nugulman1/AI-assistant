@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T17:15:23.651Z",
+ "generatedAt": "2027-01-02T01:51:22.845Z",
  "items": [
   {
    "id": "b3d738b4e099",
@@ -29,11 +29,11 @@
    "publishedAt": "2026-12-31T15:01:25.000Z",
    "hn": {
     "id": "51133672",
-    "points": 1444,
-    "comments": 493
+    "points": 1481,
+    "comments": 738
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z",
-   "score": 26
+   "score": 32
   },
   {
    "id": "8aff43deddca",
@@ -201,21 +201,148 @@
    }
   },
   {
-   "id": "32346b4cda59",
-   "title": "Freenet 1.0",
-   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "id": "cf0de158900a",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
    "sources": [
-    "Hacker News",
+    "Hacker News"
+   ],
+   "publishedAt": "2027-01-01T18:48:35.000Z",
+   "hn": {
+    "id": "51150413",
+    "points": 324,
+    "comments": 86
+   },
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "f74c9ceea52e",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2027-01-01T17:06:58.000Z",
+   "hn": {
+    "id": "51148915",
+    "points": 683,
+    "comments": 230
+   },
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "8430610fe0ae",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2027-01-01T15:43:02.000Z",
+   "hn": {
+    "id": "51147917",
+    "points": 473,
+    "comments": 452
+   },
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "c988cf4f6af0",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2027-01-01T15:04:49.000Z",
+   "hn": {
+    "id": "51147543",
+    "points": 434,
+    "comments": 387
+   },
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "a4b09ac8ea2b",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2027-01-01T13:04:49.000Z",
+   "hn": {
+    "id": "51146328",
+    "points": 413,
+    "comments": 867
+   },
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "5149b68ba3af",
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "sources": [
+    "Hacker News"
+   ],
+   "publishedAt": "2027-01-01T08:13:18.000Z",
+   "hn": {
+    "id": "51144190",
+    "points": 334,
+    "comments": 114
+   },
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "4a1db507098e",
+   "title": "Agents Don’t Hallucinate",
+   "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+   "sources": [
     "Lobsters"
    ],
-   "publishedAt": "2026-12-25T18:01:56.000Z",
-   "hn": {
-    "id": "51052051",
-    "points": 1401,
-    "comments": 574
-   },
-   "firstSeenAt": "2026-12-26T00:58:44.680Z",
-   "score": 35
+   "publishedAt": "2027-01-01T15:22:21.831Z",
+   "score": 46,
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "77b58f8f3bb1",
+   "title": "Qubes virtio-gpu Technical Preview",
+   "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2027-01-01T15:49:15.881Z",
+   "score": 18,
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "8988798a00d9",
+   "title": "Functor, Applicative, Monad",
+   "url": "https://vitez.me/functor-applicative-monad",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2027-01-01T14:13:39.752Z",
+   "score": 16,
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "2950a44449e0",
+   "title": "Contributing to Firefox in 2026",
+   "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+   "sources": [
+    "Lobsters"
+   ],
+   "publishedAt": "2026-12-31T21:55:45.074Z",
+   "score": 15,
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
+  },
+  {
+   "id": "ca07ed9e350d",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "sources": [
+    "Simon Willison"
+   ],
+   "publishedAt": "2027-01-01T23:58:18.000Z",
+   "firstSeenAt": "2027-01-02T01:51:22.845Z"
   },
   {
    "id": "095f8c565d73",
@@ -227,8 +354,8 @@
    "publishedAt": "2027-01-01T12:46:10.000Z",
    "hn": {
     "id": "51146184",
-    "points": 493,
-    "comments": 109
+    "points": 884,
+    "comments": 199
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -242,8 +369,8 @@
    "publishedAt": "2027-01-01T12:02:37.000Z",
    "hn": {
     "id": "51145835",
-    "points": 309,
-    "comments": 201
+    "points": 416,
+    "comments": 276
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -257,8 +384,8 @@
    "publishedAt": "2027-01-01T07:21:10.000Z",
    "hn": {
     "id": "51143884",
-    "points": 932,
-    "comments": 235
+    "points": 972,
+    "comments": 2
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -272,8 +399,8 @@
    "publishedAt": "2027-01-01T05:54:22.000Z",
    "hn": {
     "id": "51143406",
-    "points": 465,
-    "comments": 153
+    "points": 607,
+    "comments": 224
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -287,8 +414,8 @@
    "publishedAt": "2026-12-31T23:45:18.000Z",
    "hn": {
     "id": "51140369",
-    "points": 350,
-    "comments": 316
+    "points": 364,
+    "comments": 342
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -302,8 +429,8 @@
    "publishedAt": "2026-12-31T22:33:02.000Z",
    "hn": {
     "id": "51139671",
-    "points": 850,
-    "comments": 598
+    "points": 891,
+    "comments": 645
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -317,8 +444,8 @@
    "publishedAt": "2026-12-31T22:05:00.000Z",
    "hn": {
     "id": "51139409",
-    "points": 504,
-    "comments": 313
+    "points": 536,
+    "comments": 347
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -332,8 +459,8 @@
    "publishedAt": "2026-12-31T19:19:02.000Z",
    "hn": {
     "id": "51137492",
-    "points": 915,
-    "comments": 196
+    "points": 1032,
+    "comments": 229
    },
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
@@ -360,7 +487,7 @@
     "Lobsters"
    ],
    "publishedAt": "2027-01-01T00:34:36.366Z",
-   "score": 22,
+   "score": 32,
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
   {
@@ -371,7 +498,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T20:13:39.373Z",
-   "score": 14,
+   "score": 15,
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
   {
@@ -382,7 +509,7 @@
     "Lobsters"
    ],
    "publishedAt": "2027-01-01T08:33:43.065Z",
-   "score": 12,
+   "score": 20,
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
   {
@@ -393,7 +520,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T19:55:40.971Z",
-   "score": 17,
+   "score": 23,
    "firstSeenAt": "2027-01-01T17:15:23.651Z"
   },
   {
@@ -472,8 +599,8 @@
    "publishedAt": "2026-12-31T21:12:35.000Z",
    "hn": {
     "id": "51138850",
-    "points": 404,
-    "comments": 161
+    "points": 410,
+    "comments": 164
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -487,8 +614,8 @@
    "publishedAt": "2026-12-31T20:43:39.000Z",
    "hn": {
     "id": "51138528",
-    "points": 1170,
-    "comments": 813
+    "points": 1203,
+    "comments": 842
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -502,8 +629,8 @@
    "publishedAt": "2026-12-31T19:00:34.000Z",
    "hn": {
     "id": "51137223",
-    "points": 330,
-    "comments": 176
+    "points": 338,
+    "comments": 177
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -517,8 +644,8 @@
    "publishedAt": "2026-12-31T18:35:42.000Z",
    "hn": {
     "id": "51136885",
-    "points": 996,
-    "comments": 252
+    "points": 1083,
+    "comments": 263
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -532,8 +659,8 @@
    "publishedAt": "2026-12-31T17:22:05.000Z",
    "hn": {
     "id": "51135759",
-    "points": 465,
-    "comments": 236
+    "points": 473,
+    "comments": 243
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -547,8 +674,8 @@
    "publishedAt": "2026-12-31T14:48:13.000Z",
    "hn": {
     "id": "51133483",
-    "points": 438,
-    "comments": 302
+    "points": 442,
+    "comments": 313
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -562,8 +689,8 @@
    "publishedAt": "2026-12-31T12:15:39.000Z",
    "hn": {
     "id": "51131787",
-    "points": 354,
-    "comments": 62
+    "points": 362,
+    "comments": 63
    },
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
@@ -575,7 +702,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T16:04:45.632Z",
-   "score": 46,
+   "score": 51,
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
@@ -586,7 +713,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T22:35:04.681Z",
-   "score": 69,
+   "score": 90,
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
@@ -597,7 +724,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T16:48:41.905Z",
-   "score": 37,
+   "score": 39,
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
@@ -608,7 +735,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T17:51:55.083Z",
-   "score": 44,
+   "score": 50,
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
@@ -619,7 +746,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T14:24:59.465Z",
-   "score": 33,
+   "score": 37,
    "firstSeenAt": "2027-01-01T01:49:11.408Z"
   },
   {
@@ -642,8 +769,8 @@
    "publishedAt": "2026-12-31T12:31:39.000Z",
    "hn": {
     "id": "51131916",
-    "points": 486,
-    "comments": 769
+    "points": 496,
+    "comments": 784
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -657,8 +784,8 @@
    "publishedAt": "2026-12-31T10:11:24.000Z",
    "hn": {
     "id": "51130763",
-    "points": 747,
-    "comments": 260
+    "points": 751,
+    "comments": 262
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -672,8 +799,8 @@
    "publishedAt": "2026-12-31T09:16:33.000Z",
    "hn": {
     "id": "51130327",
-    "points": 526,
-    "comments": 542
+    "points": 529,
+    "comments": 548
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -687,7 +814,7 @@
    "publishedAt": "2026-12-31T08:50:46.000Z",
    "hn": {
     "id": "51130170",
-    "points": 1358,
+    "points": 1363,
     "comments": 2
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
@@ -702,8 +829,8 @@
    "publishedAt": "2026-12-31T06:05:35.000Z",
    "hn": {
     "id": "51129195",
-    "points": 453,
-    "comments": 165
+    "points": 457,
+    "comments": 168
    },
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
@@ -775,7 +902,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T13:38:29.387Z",
-   "score": 46,
+   "score": 53,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -797,7 +924,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T07:19:44.707Z",
-   "score": 51,
+   "score": 52,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -808,7 +935,7 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-31T10:02:48.212Z",
-   "score": 31,
+   "score": 33,
    "firstSeenAt": "2026-12-31T17:04:48.545Z"
   },
   {
@@ -2798,111 +2925,8 @@
     "Lobsters"
    ],
    "publishedAt": "2026-12-25T16:41:37.992Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-26T15:37:14.720Z"
-  },
-  {
-   "id": "c61199643eed",
-   "title": "Found a backdoor on my NixOS laptop",
-   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-   "sources": [
-    "Hacker News"
-   ],
-   "publishedAt": "2026-12-25T14:59:10.000Z",
-   "hn": {
-    "id": "51050196",
-    "points": 627,
-    "comments": 508
-   },
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "2f7888b38015",
-   "title": "The Grug Brained AI-Developer: An LLM appendix",
-   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-25T15:10:08.055Z",
-   "score": 53,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "05af6583e1d2",
-   "title": "My vibe-coded Go WiFi supplicant gets me online",
-   "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-25T08:41:55.519Z",
-   "score": 39,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "3fdb2c3bbd76",
-   "title": "Ruby 4.1.0 Released",
-   "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-25T13:56:29.694Z",
-   "score": 29,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "b29f424f7a36",
-   "title": "Distrobox 2.0.0 released (rewritten in Go)",
-   "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-25T12:41:56.281Z",
    "score": 14,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "ea88f6ee3ba0",
-   "title": "What if I told you Matrix can be 100% metadata private?",
-   "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T22:39:19.840Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "023a82b0be10",
-   "title": "Scheme Index (R7RS large + SRFIs)",
-   "url": "https://scheme-index.aartaka.me/r7rs_all.html",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-25T03:20:52.380Z",
-   "score": 18,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "faa5679bdaee",
-   "title": "Writing an ASan Runtime in Zig #0",
-   "url": "https://dzfrias.dev/blog/asan-zig-0/",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-25T04:55:09.562Z",
-   "score": 15,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
-  },
-  {
-   "id": "dcf7074a0638",
-   "title": "AI agents look a lot like malware",
-   "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-   "sources": [
-    "Lobsters"
-   ],
-   "publishedAt": "2026-12-24T22:23:47.621Z",
-   "score": 13,
-   "firstSeenAt": "2026-12-26T00:58:44.680Z"
+   "firstSeenAt": "2026-12-26T15:37:14.720Z"
   }
  ]
 }
